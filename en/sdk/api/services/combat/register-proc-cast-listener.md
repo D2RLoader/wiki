@@ -1,0 +1,46 @@
+---
+title: CombatService.registerProcCastListener
+description: >-
+  Registers a listener that can cancel an item skill proc and receive its
+  result.
+published: true
+date: '2026-12-06T22:23:24.547Z'
+tags:
+  - sdk-generated
+editor: markdown
+dateCreated: '2026-12-06T22:23:24.547Z'
+---
+
+<div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/combat/result">Result</a> registerProcCastListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/combat/proc-cast-listener">const ProcCastListener*</a> listener, <a class="d2rl-type" href="/en/sdk/api/types/combat">ListenerHandle*</a> handle )</div>
+
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+
+<p>This covers handlers 20 (on hit or attack), 21 (when struck), and 30 (on death). After a successful roll and before the cast, result is Pending. Set action to Cancel to stop the cast and the rest of the Pending callbacks. The second event reports Cast, Failed, or Cancelled. It also reaches registered listeners that missed Pending because a listener cancelled the cast. D2RLoader ignores changes in the second event.</p>
+
+<p>Cast means skill setup and start handlers ran, even if the skill has no effect. The caster owns the item stat unless the skill uses ItemTgtDo. Then the target casts it. An ItemTgtDo proc without a target sends no event.</p>
+
+<h2>Arguments</h2>
+
+<div class="d2rl-args">
+<div><span class="d2rl-n">1</span><div><a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context<br>The plugin context.</div></div>
+<div><span class="d2rl-n">2</span><div><a class="d2rl-type" href="/en/sdk/api/types/combat/proc-cast-listener">const ProcCastListener*</a> listener<br>The listener to copy. Set structSize to ProcCastListenerSize and set flags and reserved to zero.</div></div>
+<div><span class="d2rl-n">3</span><div><a class="d2rl-type" href="/en/sdk/api/types/combat">ListenerHandle*</a> handle<br>Receives the listener handle on success.</div></div>
+</div>
+
+<h2>Returns</h2>
+
+<div class="d2rl-args">
+<div><span class="d2rl-n">1</span><div><a class="d2rl-type" href="/en/sdk/api/types/combat/result">Result</a> <br>One of these values:</div></div>
+</div>
+
+<table class="d2rl-results"><thead><tr><th>Value</th><th>When</th></tr></thead><tbody>
+<tr><td><span class="d2rl-type">Success</span></td><td>D2RLoader registered the listener and wrote its handle.</td></tr>
+<tr><td><span class="d2rl-type">Unsupported</span></td><td>flags or reserved is not zero.</td></tr>
+<tr><td><span class="d2rl-type">InvalidArgument</span></td><td>listener, its callback, or handle is null, or structSize is too small.</td></tr>
+<tr><td><span class="d2rl-type">OwnerInactive</span></td><td>context is null or unknown, the plugin is not loading or active, or its lease failed.</td></tr>
+<tr><td><span class="d2rl-type">Unavailable</span></td><td>D2RLoader caught an exception while creating or saving the registration.</td></tr>
+<tr><td><span class="d2rl-type">CallbackFault</span></td><td>D2RLoader caught a fault, for example when reading listener or writing handle.</td></tr>
+</tbody></table>
+
+<p class="d2rl-up"><a href="/en/sdk/api/services/combat">All functions of CombatService</a></p>
+
