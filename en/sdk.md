@@ -2,7 +2,7 @@
 title: Plugin SDK
 description: Guides and reference pages for plugin developers.
 published: true
-date: '2026-10-13T05:03:40.243Z'
+date: '2026-12-06T07:05:57.237Z'
 tags: []
 editor: markdown
 dateCreated: '2026-10-13T05:03:34.134Z'
@@ -16,8 +16,8 @@ Use the public SDK contracts rather than game addresses or private loader detail
 ## Start here
 
 - [API Reference](/en/sdk/api)
-- [DataTableService](/en/sdk/api/services/data-tables)
-- [getTable](/en/sdk/api/services/data-tables/get-table)
+- [DataTableService](/en/sdk/api/services/data-table)
+- [getTable](/en/sdk/api/services/data-table/get-table)
 - [Contributing](/en/contributing)
 
 The SDK includes a complete data-table sample in `examples/data-tables`.
