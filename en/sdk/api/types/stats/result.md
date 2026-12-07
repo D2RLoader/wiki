@@ -2,7 +2,7 @@
 title: Stats::Result
 description: Reports the outcome of a StatService call.
 published: true
-date: '2026-12-07T01:03:02.448Z'
+date: '2026-12-07T01:38:15.165Z'
 tags:
   - sdk-generated
 editor: markdown
