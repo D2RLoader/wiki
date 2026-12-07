@@ -4,14 +4,14 @@ description: >-
   Holds the aura choices after decideAura. D2RLoader fills it with the request's
   choices before the callback.
 published: true
-date: '2026-12-06T23:08:39.842Z'
+date: '2026-12-07T01:01:00.060Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:39.842Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/encounters.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/encounters.h</span></div>
 
 <p>Change the choices and return Success to use them. An invalid choice or a different result keeps the initial choices if play continues. The decision pointer is valid only during the callback.</p>
 
