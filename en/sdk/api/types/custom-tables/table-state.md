@@ -2,7 +2,7 @@
 title: CustomTables::TableState
 description: Reports the registration or load state of one bank in TableInfo.
 published: true
-date: '2026-12-07T01:00:53.297Z'
+date: '2026-12-07T01:37:41.987Z'
 tags:
   - sdk-generated
 editor: markdown
