@@ -4,7 +4,7 @@ description: >-
   Validates and applies all staged operations in a transaction. A transaction
   can enter commit only once.
 published: true
-date: '2026-12-06T23:08:12.529Z'
+date: '2026-12-07T00:59:44.608Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,11 +13,11 @@ dateCreated: '2026-12-06T23:08:12.529Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/mutations/result">Result</a> commit( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/mutations">TransactionHandle</a> transaction, <a class="d2rl-type" href="/en/sdk/api/types/mutations/commit-result">CommitResult*</a> result )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/mutations.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.3.0</span><span>D2RLPlugin/mutations.h</span></div>
 
-<p>While the plugin loads, a commit with a staged inline hook must come from the thread that loads the plugin. A call from a different thread returns Unsupported in this case.</p>
+<p>Check both the return value and the CommitResult. If an operation fails during application, D2RLoader tries to restore the changes, and rollback can fail. A relay slot keeps its bytes after rollback once D2RLoader starts writing it. Cancel the failed transaction to release it and retry any cleanup that is still necessary.</p>
 
-<p>Check both the return value and the CommitResult. If an operation fails during application, D2RLoader tries to restore the changes. Rollback can fail. A relay slot keeps its bytes after rollback once D2RLoader starts writing it. Cancel the failed transaction to release it and retry any cleanup that is still necessary.</p>
+<p>While the plugin loads, a commit with a staged inline hook must come from the thread that loads the plugin.</p>
 
 <h2>Arguments</h2>
 
