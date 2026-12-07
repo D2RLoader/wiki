@@ -2,7 +2,7 @@
 title: ItemService.createItem
 description: Creates an item for a player and places it at the requested destination.
 published: true
-date: '2026-12-06T23:08:08.702Z'
+date: '2026-12-07T00:59:33.860Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:08:08.702Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/item/result">Result</a> createItem( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/handles">PlayerHandle</a> player, <a class="d2rl-type" href="/en/sdk/api/types/item/item-create-spec">const ItemCreateSpec*</a> spec, <a class="d2rl-type" href="/en/sdk/api/types/handles">ItemHandle*</a> item )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/item.h</span></div>
 
 <p>Queue the call with ThreadService::runOnGameThread. It does not require Native Hooks. Destinations include inventory, Cube, personal stash, shared stash, the current custom page, cursor, and ground. Check SharedStashWrite before using an active normal shared-stash tab. Tab numbers start at zero. Use the current sizes for both spec and its destination when writing to a shared-stash tab.</p>
 
