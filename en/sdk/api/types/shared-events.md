@@ -4,7 +4,7 @@ description: >-
   The types of D2RLPlugin/shared_events.h: 8 structs, 8 enums, 4 callback types,
   1 handle.
 published: true
-date: '2026-12-06T23:09:15.606Z'
+date: '2026-12-07T01:02:53.979Z'
 tags:
   - sdk-generated
 editor: markdown
