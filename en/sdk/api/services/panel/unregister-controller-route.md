@@ -5,7 +5,7 @@ description: >-
   longer staged, this call also closes the panel. If the route was selected,
   this call closes the controller UI switcher.
 published: true
-date: '2026-12-07T01:00:04.452Z'
+date: '2026-12-07T01:37:26.200Z'
 tags:
   - sdk-generated
 editor: markdown
