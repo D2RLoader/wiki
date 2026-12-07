@@ -4,14 +4,14 @@ description: >-
   Defines a rule that can change the destination town. The plugin fills this
   structure before registerTownRule.
 published: true
-date: '2026-12-06T23:08:42.350Z'
+date: '2026-12-07T01:01:08.200Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:42.350Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/game_rules.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.5.0</span><span>D2RLPlugin/game_rules.h</span></div>
 
 <h2>Fields</h2>
 
