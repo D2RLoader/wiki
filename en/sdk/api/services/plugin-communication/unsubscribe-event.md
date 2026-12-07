@@ -2,7 +2,7 @@
 title: PluginCommunicationService.unsubscribeEvent
 description: Removes a subscription created by subscribeEvent.
 published: true
-date: '2026-12-07T01:00:07.684Z'
+date: '2026-12-07T01:37:27.233Z'
 tags:
   - sdk-generated
 editor: markdown
