@@ -2,7 +2,7 @@
 title: InputService.registerKeyListener
 description: Registers a listener for key presses and releases on the local client.
 published: true
-date: '2026-12-06T23:08:05.283Z'
+date: '2026-12-07T00:59:24.589Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,9 @@ dateCreated: '2026-12-06T23:08:05.283Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/input/result">Result</a> registerKeyListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/input/key-listener-registration">const KeyListenerRegistration*</a> registration, <a class="d2rl-type" href="/en/sdk/api/types/input">KeyListenerHandle*</a> listener )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Load only</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/input.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Load only</span><span>API v0.4.0</span><span>D2RLPlugin/input.h</span></div>
+
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasInputServiceField(service, InputServiceRegisterKeyListenerFieldEnd)</code> is true.</p>
 
 <p>The listener becomes active when the plugin finishes loading. On the key-down path, listeners run before plugin actions and D2R key bindings. Return Block to stop later listeners and consume the event on the listener path. Blocking a key-up event does not stop releases for plugin actions that were already pressed. A separate key-up path can release pressed plugin actions and call the native key-up handler without the listeners.</p>
 
@@ -33,7 +35,7 @@ dateCreated: '2026-12-06T23:08:05.283Z'
 <tr><td><span class="d2rl-type">Success</span></td><td>listener has the new handle.</td></tr>
 <tr><td><span class="d2rl-type">Unsupported</span></td><td>flags is not zero.</td></tr>
 <tr><td><span class="d2rl-type">InvalidArgument</span></td><td>A required pointer is null or structSize is less than KeyListenerRegistrationRequiredSize.</td></tr>
-<tr><td><span class="d2rl-type">Busy</span></td><td>The plugin is active. Register a listener while the plugin loads.</td></tr>
+<tr><td><span class="d2rl-type">Busy</span></td><td>The plugin is already active.</td></tr>
 <tr><td><span class="d2rl-type">OwnerInactive</span></td><td>D2RLoader could not grant access to the plugin context for registration.</td></tr>
 <tr><td><span class="d2rl-type">Unavailable</span></td><td>An exception prevented D2RLoader from storing the listener.</td></tr>
 <tr><td><span class="d2rl-type">CallbackFault</span></td><td>D2RLoader caught a structured exception, for example when it read or wrote plugin memory. If the final write of the handle fails, the listener remains registered.</td></tr>
