@@ -4,7 +4,7 @@ description: >-
   Copies all compiled rows of one Ready bank into a buffer owned by the calling
   plugin.
 published: true
-date: '2026-12-07T00:59:12.046Z'
+date: '2026-12-07T01:37:10.780Z'
 tags:
   - sdk-generated
 editor: markdown
