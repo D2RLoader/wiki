@@ -2,7 +2,7 @@
 title: Lifecycle::MonsterDeathCallback
 description: Observes a monster death after D2R processes the normal drop.
 published: true
-date: '2026-12-07T01:02:04.488Z'
+date: '2026-12-07T01:37:59.418Z'
 tags:
   - sdk-generated
 editor: markdown
