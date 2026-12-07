@@ -2,7 +2,7 @@
 title: Types of handles.h
 description: 'The types of D2RLPlugin/handles.h: 2 handles.'
 published: true
-date: '2026-12-06T23:08:42.782Z'
+date: '2026-12-07T01:01:09.866Z'
 tags:
   - sdk-generated
 editor: markdown
