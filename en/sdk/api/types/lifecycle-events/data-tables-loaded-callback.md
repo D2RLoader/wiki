@@ -4,7 +4,7 @@ description: >-
   Receives notice that D2RLoader finished loading and processing the data
   tables.
 published: true
-date: '2026-12-07T01:02:00.787Z'
+date: '2026-12-07T01:37:58.645Z'
 tags:
   - sdk-generated
 editor: markdown
