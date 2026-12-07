@@ -4,7 +4,7 @@ description: >-
   Acquires a function table from another plugin by provider plugin ID and
   service name.
 published: true
-date: '2026-12-07T01:00:05.686Z'
+date: '2026-12-07T01:37:26.588Z'
 tags:
   - sdk-generated
 editor: markdown
