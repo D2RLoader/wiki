@@ -4,7 +4,7 @@ description: >-
   Registers a listener that can change the cost of a player's skill during Check
   and Payment.
 published: true
-date: '2026-12-07T00:59:10.455Z'
+date: '2026-12-07T01:37:10.268Z'
 tags:
   - sdk-generated
 editor: markdown
