@@ -4,7 +4,7 @@ description: >-
   Describes the state of a page registration, separate from whether its grid is
   configured.
 published: true
-date: '2026-12-07T01:01:29.462Z'
+date: '2026-12-07T01:37:50.935Z'
 tags:
   - sdk-generated
 editor: markdown
