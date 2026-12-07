@@ -2,7 +2,7 @@
 title: DataTableService
 description: The 4 functions of DataTableService, declared in D2RLPlugin/data_tables.h.
 published: true
-date: '2026-12-07T00:59:13.637Z'
+date: '2026-12-07T01:37:11.350Z'
 tags:
   - sdk-generated
 editor: markdown
