@@ -4,14 +4,14 @@ description: >-
   Identifies whether an affix is a prefix or suffix, or allows either when
   choosing a random affix.
 published: true
-date: '2026-12-06T23:08:50.576Z'
+date: '2026-12-07T01:01:35.377Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:50.576Z'
 ---
 
-<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/item.h</span></div>
 
 <h2>Values</h2>
 
