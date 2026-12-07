@@ -4,14 +4,14 @@ description: >-
   Describes one operation that the plugin requests on an existing item. It keeps
   the item's handle and native identity.
 published: true
-date: '2026-12-06T23:08:51.420Z'
+date: '2026-12-07T01:01:37.967Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:51.420Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/item.h</span></div>
 
 <p>Debit and Edit accept stored items or items on the cursor. Move accepts items in an inventory, Cube, personal stash, shared stash, or the current custom page. It rejects moves involving equipment, the cursor, the belt, trade, a corpse, or the ground before mutation. Shared stash moves require SharedStashWrite.</p>
 
