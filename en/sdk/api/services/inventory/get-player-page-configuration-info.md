@@ -2,7 +2,7 @@
 title: InventoryService.getPlayerPageConfigurationInfo
 description: Reads a custom page's dimensions, configuration revision, and state.
 published: true
-date: '2026-12-07T00:59:29.818Z'
+date: '2026-12-07T01:37:16.147Z'
 tags:
   - sdk-generated
 editor: markdown
