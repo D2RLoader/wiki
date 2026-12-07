@@ -2,16 +2,16 @@
 title: InlineHookRegistration
 description: Describes an inline hook that a plugin requests at an address in D2R.exe.
 published: true
-date: '2026-12-06T23:08:43.121Z'
+date: '2026-12-07T01:01:11.124Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:43.121Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/hooks.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/hooks.h</span></div>
 
-<p>Fill this structure before calling installInlineHook. The plugin must opt in to Native Hooks.</p>
+<p>Fill this structure before you call installInlineHook. The plugin must set the NativeHooks flag in PluginInfo.</p>
 
 <h2>Fields</h2>
 
