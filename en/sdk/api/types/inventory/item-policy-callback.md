@@ -2,7 +2,7 @@
 title: Inventory::ItemPolicyCallback
 description: Decides whether a custom player page accepts an item.
 published: true
-date: '2026-12-07T01:01:25.486Z'
+date: '2026-12-07T01:37:49.895Z'
 tags:
   - sdk-generated
 editor: markdown
