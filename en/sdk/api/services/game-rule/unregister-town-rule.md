@@ -4,7 +4,7 @@ description: >-
   Removes a town rule owned by this plugin. A rule can remove itself from its
   callback.
 published: true
-date: '2026-12-07T00:59:21.751Z'
+date: '2026-12-07T01:37:13.733Z'
 tags:
   - sdk-generated
 editor: markdown
