@@ -4,7 +4,7 @@ description: >-
   Lets a plugin change the proposed effective value of a stat during its
   calculation.
 published: true
-date: '2026-12-07T01:03:03.222Z'
+date: '2026-12-07T01:38:15.400Z'
 tags:
   - sdk-generated
 editor: markdown
