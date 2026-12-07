@@ -4,7 +4,7 @@ description: >-
   Chooses changes for a natural monster spawn in an active Terror Zone with a
   positive Herald tier. The host also calls it for HeraldBossGroup tests.
 published: true
-date: '2026-12-06T23:08:40.550Z'
+date: '2026-12-07T01:01:02.576Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T23:08:40.550Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/encounters/result">Result</a> Encounters::DecideBossFn( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/encounters/boss-request">const BossRequest*</a> request, <a class="d2rl-type" href="/en/sdk/api/types/encounters/boss-decision">BossDecision*</a> decision, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/encounters.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/encounters.h</span></div>
 
-<p>A failure leaves a natural spawn unchanged and rejects a HeraldBossGroup test. D2RLoader does not check the calling thread on the natural spawn path.</p>
+<p>A failure leaves a natural spawn unchanged and rejects a HeraldBossGroup test.</p>
 
 <h2>Arguments</h2>
 
