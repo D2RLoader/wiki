@@ -4,7 +4,7 @@ description: >-
   Registers a callback for events from a named publisher. The publisher does not
   have to be loaded yet.
 published: true
-date: '2026-12-07T01:00:07.266Z'
+date: '2026-12-07T01:37:27.104Z'
 tags:
   - sdk-generated
 editor: markdown
