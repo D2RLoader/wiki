@@ -4,7 +4,7 @@ description: >-
   Observes a client command after the host finishes processing it, including
   commands that it drops or ignores.
 published: true
-date: '2026-12-07T01:02:16.685Z'
+date: '2026-12-07T01:38:02.223Z'
 tags:
   - sdk-generated
 editor: markdown
