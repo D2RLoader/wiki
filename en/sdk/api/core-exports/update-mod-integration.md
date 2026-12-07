@@ -4,7 +4,7 @@ description: >-
   Adds the missing D2RLoader files to the d2rloader folder of a mod. The console
   command "d2rl update" does the same.
 published: true
-date: '2026-12-07T01:03:10.003Z'
+date: '2026-12-07T01:38:17.862Z'
 tags:
   - sdk-generated
 editor: markdown
