@@ -4,7 +4,7 @@ description: >-
   Reports the creation of a new character. D2RLoader fills this structure for
   the listener. The event pointer is valid only until the listener returns.
 published: true
-date: '2026-12-07T01:01:59.700Z'
+date: '2026-12-07T01:37:58.413Z'
 tags:
   - sdk-generated
 editor: markdown
