@@ -4,7 +4,7 @@ description: >-
   The types of D2RLPlugin/item_interactions.h: 2 structs, 5 enums, 1 callback
   type, 1 handle.
 published: true
-date: '2026-12-06T23:08:55.730Z'
+date: '2026-12-07T01:01:51.413Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -31,7 +31,7 @@ dateCreated: '2026-12-06T23:08:55.730Z'
 <h2>Callback types</h2>
 
 <table class="d2rl-functions"><thead><tr><th>Type</th><th>What it is</th><th>Since</th></tr></thead><tbody>
-<tr><td><a href="/en/sdk/api/types/item-interactions/item-interaction-callback">ItemInteractions::ItemInteractionCallback</a></td><td>Receives an item activation on the UI thread before normal handling.</td><td>0.2.0</td></tr>
+<tr><td><a href="/en/sdk/api/types/item-interactions/item-interaction-callback">ItemInteractions::ItemInteractionCallback</a></td><td>Receives an item activation before normal handling. D2RLoader calls listeners from the highest priority to the lowest, and listeners with the same priority in registration order.</td><td>0.2.0</td></tr>
 </tbody></table>
 
 <h2>Handles</h2>
