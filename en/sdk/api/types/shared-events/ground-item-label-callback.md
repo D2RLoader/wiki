@@ -2,7 +2,7 @@
 title: SharedEvents::GroundItemLabelCallback
 description: Edits the text or color of a ground item label before the game measures it.
 published: true
-date: '2026-12-07T01:02:54.750Z'
+date: '2026-12-07T01:38:12.828Z'
 tags:
   - sdk-generated
 editor: markdown
