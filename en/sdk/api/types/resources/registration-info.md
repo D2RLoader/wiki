@@ -4,7 +4,7 @@ description: >-
   Holds read-only metadata for one resource registration. D2RLoader fills it for
   the plugin that owns the handle.
 published: true
-date: '2026-12-07T01:02:49.361Z'
+date: '2026-12-07T01:38:11.236Z'
 tags:
   - sdk-generated
 editor: markdown
