@@ -4,14 +4,14 @@ description: >-
   Requests a change to the player's advanced stash, which holds gems, runes, and
   materials. The command has 25 bytes.
 published: true
-date: '2026-12-06T23:08:27.997Z'
+date: '2026-12-07T01:00:30.206Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:27.997Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/client_commands.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>API v0.5.0</span><span>D2RLPlugin/client_commands.h</span></div>
 
 <p>The game client sets param0, param1, and param2 to zero for a move from inventory. The host returns 1 for a refusal. Example: subcommand 1, itemId 412, stashId 90, and param0 1 ask to take one rune from stack 412 into the inventory.</p>
 
