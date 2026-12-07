@@ -4,7 +4,7 @@ description: >-
   Reads the bounds of a widget. The coordinates are local to the parent of the
   widget.
 published: true
-date: '2026-12-07T01:00:21.516Z'
+date: '2026-12-07T01:37:31.460Z'
 tags:
   - sdk-generated
 editor: markdown
