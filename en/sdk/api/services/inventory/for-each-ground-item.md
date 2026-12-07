@@ -4,7 +4,7 @@ description: >-
   Lists ground items in the rooms near a player. It searches the same rooms as a
   stock pickup click.
 published: true
-date: '2026-12-06T23:08:06.486Z'
+date: '2026-12-07T00:59:27.862Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,11 @@ dateCreated: '2026-12-06T23:08:06.486Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/inventory/result">Result</a> forEachGroundItem( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/handles">PlayerHandle</a> player, <a class="d2rl-type" href="/en/sdk/api/types/inventory/item-filter">const ItemFilter*</a> filter, <a class="d2rl-type" href="/en/sdk/api/types/inventory/item-callback">ItemCallback</a> callback, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>After load</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/inventory.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>After load</span><span>API v0.5.0</span><span>D2RLPlugin/inventory.h</span></div>
 
-<p>The game thread reads server units. The UI thread reads client units. The callback runs on the calling thread. Each ItemInfo has container Ground and its x and y give the ground position. A listed item can be too far for pickUpGroundItem. This field is optional. Check InventoryServiceGroundItemsFieldEnd before calling it.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasInventoryServiceField(service, InventoryServiceGroundItemsFieldEnd)</code> is true.</p>
+
+<p>The game thread reads server units. The UI thread reads client units. The callback runs on the calling thread. Each ItemInfo has container Ground and its x and y give the ground position. A listed item can be too far for pickUpGroundItem.</p>
 
 <h2>Arguments</h2>
 
