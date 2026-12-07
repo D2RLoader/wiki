@@ -4,7 +4,7 @@ description: >-
   Describes an item skill cast after a successful roll. D2RLoader fills the
   event before the cast and updates it to report the result.
 published: true
-date: '2026-12-07T01:00:38.811Z'
+date: '2026-12-07T01:37:36.821Z'
 tags:
   - sdk-generated
 editor: markdown
