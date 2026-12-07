@@ -4,7 +4,7 @@ description: >-
   Adds a console command. D2RLoader calls the callback of the command when the
   player types its name in the console.
 published: true
-date: '2026-12-07T01:03:08.927Z'
+date: '2026-12-07T01:38:17.305Z'
 tags:
   - sdk-generated
 editor: markdown
