@@ -4,7 +4,7 @@ description: >-
   Chooses which carried pages activate charm bonuses. The plugin fills this
   structure while the page is staged during load.
 published: true
-date: '2026-12-07T01:01:30.335Z'
+date: '2026-12-07T01:37:51.158Z'
 tags:
   - sdk-generated
 editor: markdown
