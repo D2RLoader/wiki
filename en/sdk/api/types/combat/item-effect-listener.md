@@ -4,7 +4,7 @@ description: >-
   Registers a listener for one or all effect handlers. The plugin fills this
   structure for registerItemEffectListener.
 published: true
-date: '2026-12-07T01:00:37.224Z'
+date: '2026-12-07T01:37:36.260Z'
 tags:
   - sdk-generated
 editor: markdown
