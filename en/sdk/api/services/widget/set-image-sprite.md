@@ -4,7 +4,7 @@ description: >-
   Changes the sprite of an ImageWidget and fits it inside a box without a change
   of its proportions.
 published: true
-date: '2026-12-07T01:00:24.063Z'
+date: '2026-12-07T01:37:32.169Z'
 tags:
   - sdk-generated
 editor: markdown
