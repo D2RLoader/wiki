@@ -4,7 +4,7 @@ description: >-
   The types of D2RLPlugin/item_interactions.h: 2 structs, 5 enums, 1 callback
   type, 1 handle.
 published: true
-date: '2026-12-07T01:01:51.413Z'
+date: '2026-12-07T01:37:56.542Z'
 tags:
   - sdk-generated
 editor: markdown
