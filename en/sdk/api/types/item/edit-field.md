@@ -4,7 +4,7 @@ description: >-
   Defines the bits that select which fields a plugin requests to change in an
   item edit.
 published: true
-date: '2026-12-07T01:01:36.227Z'
+date: '2026-12-07T01:37:52.640Z'
 tags:
   - sdk-generated
 editor: markdown
