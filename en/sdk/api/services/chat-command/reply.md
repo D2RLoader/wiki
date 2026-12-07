@@ -2,7 +2,7 @@
 title: ChatCommandService.reply
 description: Posts a message to the local player's system chat. It sends no network packet.
 published: true
-date: '2026-12-06T22:23:16.147Z'
+date: '2026-12-07T00:59:07.228Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,9 @@ dateCreated: '2026-12-06T22:23:16.147Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/chat-commands/result">Result</a> reply( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <span class="d2rl-type">const char*</span> text )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Inside its callback</span><span>After load</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/chat_commands.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Inside its callback</span><span>After load</span><span>API v0.4.0</span><span>D2RLPlugin/chat_commands.h</span></div>
 
-<p>Call this function from this plugin's chat command callback, on the same thread, before the callback returns. A callback that has already started can still reply while the plugin unloads.</p>
+<p>Call it from this plugin's chat command callback, on the same thread, before the callback returns. A callback that has already started can still reply while the plugin unloads.</p>
 
 <h2>Arguments</h2>
 
