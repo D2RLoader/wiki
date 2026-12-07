@@ -4,7 +4,7 @@ description: >-
   Receives a pending item skill cast or its final result. Only a change to
   action during Pending affects the cast.
 published: true
-date: '2026-12-07T01:00:38.424Z'
+date: '2026-12-07T01:37:36.669Z'
 tags:
   - sdk-generated
 editor: markdown
