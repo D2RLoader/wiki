@@ -2,7 +2,7 @@
 title: API Reference
 description: The functions of the Plugin SDK 0.5.0, by table.
 published: true
-date: '2026-12-06T22:22:05.733Z'
+date: '2026-12-07T00:58:58.984Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -52,7 +52,18 @@ dateCreated: '2026-12-06T22:22:05.733Z'
 
 <p>The structs, enums, callback types, and handles that the functions use: <a href="/en/sdk/api/types">types by header</a>.</p>
 
-<div class="d2rl-tags"><span><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span></span><span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span></span><span><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span></span></div>
+<h2>D2RCore.dll</h2>
+
+<p>The functions that D2RCore.dll exports by ordinal, for plugins that need more than the services give.</p>
+
+<ul class="d2rl-services">
+<li><a href="/en/sdk/api/core-exports">D2RCore exports</a> <span class="d2rl-count">14 functions</span></li>
+<li><a href="/en/sdk/api/reimplementations">Reimplemented functions</a> <span class="d2rl-count">12 functions</span></li>
+</ul>
+
+<p>Plugin ABI 5: a plugin built with this SDK runs on a D2RLoader that loads plugin ABI 5. D2RLoader loads plugins of ABI 2 to 5.</p>
+
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span></div>
 
 <p class="d2rl-up">These pages are generated from the SDK headers. To correct a page, change the comment in the header.</p>
 
