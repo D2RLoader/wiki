@@ -2,7 +2,7 @@
 title: Overlay::Result
 description: Reports the result of an overlay service call.
 published: true
-date: '2026-12-07T01:02:36.903Z'
+date: '2026-12-07T01:38:07.293Z'
 tags:
   - sdk-generated
 editor: markdown
