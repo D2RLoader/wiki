@@ -2,14 +2,14 @@
 title: PluginCommunication::Result
 description: Reports the result of a PluginCommunicationService operation.
 published: true
-date: '2026-12-06T23:09:13.363Z'
+date: '2026-12-07T01:02:48.211Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:13.363Z'
 ---
 
-<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
+<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
 
 <h2>Values</h2>
 
