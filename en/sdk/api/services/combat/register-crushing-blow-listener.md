@@ -2,7 +2,7 @@
 title: CombatService.registerCrushingBlowListener
 description: Registers a listener that can change how much life Crushing Blow removes.
 published: true
-date: '2026-12-07T00:59:08.443Z'
+date: '2026-12-07T01:37:09.659Z'
 tags:
   - sdk-generated
 editor: markdown
