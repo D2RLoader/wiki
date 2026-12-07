@@ -4,7 +4,7 @@ description: >-
   Observes a client command after the host finishes processing it, including
   commands that it drops or ignores.
 published: true
-date: '2026-12-06T23:09:02.974Z'
+date: '2026-12-07T01:02:16.685Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:09:02.974Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">void</span> Network::ClientCommandObserver( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/network/client-command-event">const ClientCommandEvent*</a> event, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/network.h</span></div>
 
 <p>D2RLoader calls the observer once per matching command. If plugins wrapped the opcode with wrapClientCommand, the observer runs after the whole chain and sees its final result. Return quickly. Do not wait for another thread, a lock, a file, or the network. The host waits for this call before it processes the next command. The callback may call unobserveClientCommands for its own handle.</p>
 
