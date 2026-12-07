@@ -2,7 +2,7 @@
 title: WidgetService.focusWidget
 description: Gives the keyboard focus to a widget.
 published: true
-date: '2026-12-06T23:08:24.193Z'
+date: '2026-12-07T01:00:19.079Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,9 @@ dateCreated: '2026-12-06T23:08:24.193Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/widgets/result">Result</a> focusWidget( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/widgets">WidgetHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/widgets.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>API v0.4.0</span><span>D2RLPlugin/widgets.h</span></div>
+
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasWidgetServiceField(service, WidgetServiceFocusWidgetFieldEnd)</code> is true.</p>
 
 <p>The call needs an open, active panel and a visible, active focusable widget in that panel.</p>
 
