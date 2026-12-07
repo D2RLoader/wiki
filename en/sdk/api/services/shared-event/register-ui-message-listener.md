@@ -2,7 +2,7 @@
 title: SharedEventService.registerUiMessageListener
 description: Registers a listener for UI messages before normal panel handling.
 published: true
-date: '2026-12-06T23:08:21.348Z'
+date: '2026-12-07T01:00:11.361Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:08:21.348Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/shared-events/result">Result</a> registerUiMessageListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/shared-events/ui-message-listener">const UiMessageListener*</a> listener, <a class="d2rl-type" href="/en/sdk/api/types/shared-events">ListenerHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/shared_events.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/shared_events.h</span></div>
 
 <p>On the UI thread, the callback receives copies of target, command, and any available text. If no text is available, text is null. The strings are valid only during the callback. CharacterCreate:Create reports Hardcore or Softcore if D2RLoader can read the selection. Other messages report Unknown.</p>
 
