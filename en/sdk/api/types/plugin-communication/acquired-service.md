@@ -4,7 +4,7 @@ description: >-
   Holds a service table acquired from another plugin. D2RLoader fills this
   structure after the consumer sets structSize.
 published: true
-date: '2026-12-07T01:02:45.532Z'
+date: '2026-12-07T01:38:10.044Z'
 tags:
   - sdk-generated
 editor: markdown
