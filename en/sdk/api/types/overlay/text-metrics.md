@@ -4,14 +4,14 @@ description: >-
   Holds the dimensions that D2RLoader returns from measureText. The plugin sets
   structSize and flags before the call.
 published: true
-date: '2026-12-06T23:09:09.571Z'
+date: '2026-12-07T01:02:37.329Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:09.571Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
 
 <h2>Fields</h2>
 
