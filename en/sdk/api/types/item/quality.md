@@ -4,7 +4,7 @@ description: >-
   Identifies the game's item quality in a snapshot or selects a quality for
   creation or preview.
 published: true
-date: '2026-12-07T01:01:47.421Z'
+date: '2026-12-07T01:37:55.496Z'
 tags:
   - sdk-generated
 editor: markdown
