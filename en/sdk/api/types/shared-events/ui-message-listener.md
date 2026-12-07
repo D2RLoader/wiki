@@ -4,14 +4,14 @@ description: >-
   Holds the settings a plugin supplies to observe UI messages before normal
   handling.
 published: true
-date: '2026-12-06T23:09:18.569Z'
+date: '2026-12-07T01:03:01.684Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:18.569Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/shared_events.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/shared_events.h</span></div>
 
 <p>D2RLoader copies the settings during registration and removes the listener when its plugin unloads. A listener can unregister itself from its callback.</p>
 
