@@ -4,7 +4,7 @@ description: >-
   Registers a private message channel for local and TCP/IP games. It becomes
   active after the plugin loads.
 published: true
-date: '2026-12-07T00:59:49.781Z'
+date: '2026-12-07T01:37:22.111Z'
 tags:
   - sdk-generated
 editor: markdown
