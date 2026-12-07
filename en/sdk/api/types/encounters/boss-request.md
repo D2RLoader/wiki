@@ -4,7 +4,7 @@ description: >-
   Describes a monster for which the provider can request a boss group. D2RLoader
   fills it for decideBoss.
 published: true
-date: '2026-12-07T01:01:01.684Z'
+date: '2026-12-07T01:37:44.454Z'
 tags:
   - sdk-generated
 editor: markdown
