@@ -4,7 +4,7 @@ description: >-
   Selects the tooltip region for an addition. For an anchored addition, it
   selects the region for fallback placement.
 published: true
-date: '2026-12-07T01:02:59.759Z'
+date: '2026-12-07T01:38:14.367Z'
 tags:
   - sdk-generated
 editor: markdown
