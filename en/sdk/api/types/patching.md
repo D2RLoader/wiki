@@ -2,7 +2,7 @@
 title: Types of patching.h
 description: 'The types of D2RLPlugin/patching.h: 1 enum.'
 published: true
-date: '2026-12-07T01:02:44.354Z'
+date: '2026-12-07T01:38:09.672Z'
 tags:
   - sdk-generated
 editor: markdown
