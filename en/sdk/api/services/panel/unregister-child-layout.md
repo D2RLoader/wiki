@@ -4,7 +4,7 @@ description: >-
   Removes a child layout registration from future layout loads. Widgets already
   loaded stay until D2R reloads the stock panel or restarts.
 published: true
-date: '2026-12-07T01:00:04.004Z'
+date: '2026-12-07T01:37:26.085Z'
 tags:
   - sdk-generated
 editor: markdown
