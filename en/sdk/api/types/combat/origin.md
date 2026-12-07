@@ -2,7 +2,7 @@
 title: Combat::Origin
 description: Identifies the path that started a Crushing Blow or timed state effect.
 published: true
-date: '2026-12-07T01:00:37.626Z'
+date: '2026-12-07T01:37:36.404Z'
 tags:
   - sdk-generated
 editor: markdown
