@@ -4,7 +4,7 @@ description: >-
   Adds a console variable (CVar). An earlier CVar with the same name is
   replaced, unless it is a built-in CVar.
 published: true
-date: '2026-12-07T01:03:09.143Z'
+date: '2026-12-07T01:38:17.414Z'
 tags:
   - sdk-generated
 editor: markdown
