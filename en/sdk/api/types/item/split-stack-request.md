@@ -4,7 +4,7 @@ description: >-
   Describes the plugin's request to split a stored stack onto an empty cursor.
   The source keeps its saved identity.
 published: true
-date: '2026-12-07T01:01:49.183Z'
+date: '2026-12-07T01:37:55.950Z'
 tags:
   - sdk-generated
 editor: markdown
