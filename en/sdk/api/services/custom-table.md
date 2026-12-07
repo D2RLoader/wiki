@@ -2,7 +2,7 @@
 title: CustomTableService
 description: The 4 functions of CustomTableService, declared in D2RLPlugin/custom_tables.h.
 published: true
-date: '2026-12-07T00:59:11.658Z'
+date: '2026-12-07T01:37:10.652Z'
 tags:
   - sdk-generated
 editor: markdown
