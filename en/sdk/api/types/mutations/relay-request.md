@@ -4,7 +4,7 @@ description: >-
   Describes an image relay that jumps to an executable address. The plugin fills
   this structure for stageRelay.
 published: true
-date: '2026-12-07T01:02:11.998Z'
+date: '2026-12-07T01:38:01.154Z'
 tags:
   - sdk-generated
 editor: markdown
