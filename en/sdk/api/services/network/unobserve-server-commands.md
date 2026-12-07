@@ -4,7 +4,7 @@ description: >-
   Removes a server command observer and waits for its callback to finish if it
   runs on another thread.
 published: true
-date: '2026-12-07T00:59:51.888Z'
+date: '2026-12-07T01:37:22.629Z'
 tags:
   - sdk-generated
 editor: markdown
