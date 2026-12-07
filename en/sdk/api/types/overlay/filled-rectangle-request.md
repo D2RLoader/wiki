@@ -2,7 +2,7 @@
 title: Overlay::FilledRectangleRequest
 description: Describes the filled rectangle that the plugin passes to drawFilledRectangle.
 published: true
-date: '2026-12-07T01:02:32.524Z'
+date: '2026-12-07T01:38:06.166Z'
 tags:
   - sdk-generated
 editor: markdown
