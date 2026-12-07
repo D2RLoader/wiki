@@ -4,7 +4,7 @@ description: >-
   Limits later drawing to the area where the requested rectangle and the current
   clip overlap.
 published: true
-date: '2026-12-07T00:59:58.704Z'
+date: '2026-12-07T01:37:24.645Z'
 tags:
   - sdk-generated
 editor: markdown
