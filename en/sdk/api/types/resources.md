@@ -2,7 +2,7 @@
 title: Types of resources.h
 description: 'The types of D2RLPlugin/resources.h: 2 structs, 2 enums, 1 handle.'
 published: true
-date: '2026-12-07T01:02:48.981Z'
+date: '2026-12-07T01:38:11.120Z'
 tags:
   - sdk-generated
 editor: markdown
