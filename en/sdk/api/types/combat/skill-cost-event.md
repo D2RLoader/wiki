@@ -4,14 +4,14 @@ description: >-
   Describes the resource cost of a player skill. D2RLoader fills the event
   during the affordability check or payment.
 published: true
-date: '2026-12-06T23:08:32.488Z'
+date: '2026-12-07T01:00:42.354Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:32.488Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <p>Use the same rule for cost and resourceStat in both phases, so the check and payment agree. For affordability, the player needs at least the cost. A life cost without Blood Mana requires more life than the cost. The game uses its Blood Mana payment rule when the state is active and the cost still uses life.</p>
 
