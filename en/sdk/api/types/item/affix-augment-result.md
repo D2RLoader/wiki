@@ -4,7 +4,7 @@ description: >-
   Holds the outcome that D2RLoader writes to the plugin's buffer for
   augmentItemAffix.
 published: true
-date: '2026-12-07T01:01:34.939Z'
+date: '2026-12-07T01:37:52.306Z'
 tags:
   - sdk-generated
 editor: markdown
