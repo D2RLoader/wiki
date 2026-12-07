@@ -2,7 +2,7 @@
 title: MutationService
 description: The 8 functions of MutationService, declared in D2RLPlugin/mutations.h.
 published: true
-date: '2026-12-07T00:59:43.422Z'
+date: '2026-12-07T01:37:20.218Z'
 tags:
   - sdk-generated
 editor: markdown
