@@ -4,7 +4,7 @@ description: >-
   Holds an item's low quality or runeword details and its stat count. D2RLoader
   fills it for getItemDetails.
 published: true
-date: '2026-12-07T01:01:42.978Z'
+date: '2026-12-07T01:37:54.342Z'
 tags:
   - sdk-generated
 editor: markdown
