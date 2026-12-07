@@ -2,7 +2,7 @@
 title: Network::ServerCommandFlags
 description: Describes what happened to a server command on the receiving client.
 published: true
-date: '2026-12-07T01:02:26.935Z'
+date: '2026-12-07T01:38:04.750Z'
 tags:
   - sdk-generated
 editor: markdown
