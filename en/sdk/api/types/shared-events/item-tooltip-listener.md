@@ -4,7 +4,7 @@ description: >-
   Holds the settings a plugin supplies to add text to the displayed item
   tooltip.
 published: true
-date: '2026-12-07T01:02:58.998Z'
+date: '2026-12-07T01:38:14.138Z'
 tags:
   - sdk-generated
 editor: markdown
