@@ -4,7 +4,7 @@ description: >-
   Registers a listener that can change damage an item stat returns to the
   attacker before the game applies it.
 published: true
-date: '2026-12-06T22:23:25.475Z'
+date: '2026-12-07T00:59:10.064Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T22:23:25.475Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/combat/result">Result</a> registerReflectedDamageListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/combat/reflected-damage-listener">const ReflectedDamageListener*</a> listener, <a class="d2rl-type" href="/en/sdk/api/types/combat">ListenerHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <p>This covers handlers 6 (physical), 10 (lightning), 11 (fire), and 12 (cold). Set damage in 8.8 fixed-point units. A value of 256 is one hit point. Only cold uses duration, in game frames. Set resultFlags to at most 0xFFFF. The retail flags are NativeReflectedResultFlags (0x4021). If damage is zero or less after all listeners, the game applies no damage. Later listeners can still change damage that an earlier listener removed.</p>
 
