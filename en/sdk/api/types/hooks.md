@@ -2,7 +2,7 @@
 title: Types of hooks.h
 description: 'The types of D2RLPlugin/hooks.h: 1 struct.'
 published: true
-date: '2026-12-06T23:08:42.983Z'
+date: '2026-12-07T01:01:10.478Z'
 tags:
   - sdk-generated
 editor: markdown
