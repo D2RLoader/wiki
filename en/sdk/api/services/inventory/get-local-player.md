@@ -4,7 +4,7 @@ description: >-
   Gets a handle for the local client player. The handle belongs to the plugin
   and becomes stale in a new session.
 published: true
-date: '2026-12-07T00:59:29.430Z'
+date: '2026-12-07T01:37:16.024Z'
 tags:
   - sdk-generated
 editor: markdown
