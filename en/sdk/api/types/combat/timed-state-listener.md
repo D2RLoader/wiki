@@ -4,7 +4,7 @@ description: >-
   Registers a listener for one or all timed states. The plugin fills this
   structure for registerTimedStateListener.
 published: true
-date: '2026-12-07T01:00:44.766Z'
+date: '2026-12-07T01:37:39.327Z'
 tags:
   - sdk-generated
 editor: markdown
