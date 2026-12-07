@@ -4,14 +4,14 @@ description: >-
   Describes a monster for which the provider can request a boss group. D2RLoader
   fills it for decideBoss.
 published: true
-date: '2026-12-06T23:08:40.254Z'
+date: '2026-12-07T01:01:01.684Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:40.254Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/encounters.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/encounters.h</span></div>
 
 <p>A natural spawn need not be a boss to reach the callback. The plugin chooses which monsters to use for boss groups. The request pointer is valid only during the callback.</p>
 
