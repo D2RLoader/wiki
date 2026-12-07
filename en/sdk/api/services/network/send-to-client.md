@@ -2,7 +2,7 @@
 title: NetworkService.sendToClient
 description: Sends one plugin message from the host to a connected peer.
 published: true
-date: '2026-12-07T00:59:50.233Z'
+date: '2026-12-07T01:37:22.257Z'
 tags:
   - sdk-generated
 editor: markdown
