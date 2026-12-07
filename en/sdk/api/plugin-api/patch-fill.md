@@ -4,7 +4,7 @@ description: >-
   Fills a range in the loaded D2R.exe image with one byte value after checking
   the current bytes.
 published: true
-date: '2026-12-07T00:59:02.816Z'
+date: '2026-12-07T01:37:07.865Z'
 tags:
   - sdk-generated
 editor: markdown
