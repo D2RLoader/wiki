@@ -2,7 +2,7 @@
 title: InputService.unregisterKeyListener
 description: Removes a key listener that the plugin registered.
 published: true
-date: '2026-12-07T00:59:25.442Z'
+date: '2026-12-07T01:37:14.809Z'
 tags:
   - sdk-generated
 editor: markdown
