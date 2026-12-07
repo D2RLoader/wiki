@@ -4,7 +4,7 @@ description: >-
   Holds the new stack and remaining quantity. The plugin supplies the buffer and
   D2RLoader fills it for splitStack.
 published: true
-date: '2026-12-07T01:01:49.620Z'
+date: '2026-12-07T01:37:56.059Z'
 tags:
   - sdk-generated
 editor: markdown
