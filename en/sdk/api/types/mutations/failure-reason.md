@@ -2,7 +2,7 @@
 title: Mutations::FailureReason
 description: Reports the specific cause of a commit failure when D2RLoader has one.
 published: true
-date: '2026-12-07T01:02:10.470Z'
+date: '2026-12-07T01:38:00.803Z'
 tags:
   - sdk-generated
 editor: markdown
