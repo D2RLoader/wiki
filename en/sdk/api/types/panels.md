@@ -2,7 +2,7 @@
 title: Types of panels.h
 description: 'The types of D2RLPlugin/panels.h: 5 structs, 8 enums, 3 handles.'
 published: true
-date: '2026-12-07T01:02:38.323Z'
+date: '2026-12-07T01:38:07.753Z'
 tags:
   - sdk-generated
 editor: markdown
