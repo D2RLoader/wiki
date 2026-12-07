@@ -4,7 +4,7 @@ description: >-
   Wraps a client command on the sending thread before the next layer can send it
   to the host.
 published: true
-date: '2026-12-07T01:02:23.649Z'
+date: '2026-12-07T01:38:04.030Z'
 tags:
   - sdk-generated
 editor: markdown
