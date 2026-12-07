@@ -2,7 +2,7 @@
 title: WidgetService.setInputText
 description: Changes the text of an InputTextBoxWidget and sends its update message.
 published: true
-date: '2026-12-07T01:00:24.469Z'
+date: '2026-12-07T01:37:32.293Z'
 tags:
   - sdk-generated
 editor: markdown
