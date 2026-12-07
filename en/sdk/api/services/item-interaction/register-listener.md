@@ -4,7 +4,7 @@ description: >-
   Registers a listener that runs on the UI thread before D2R handles an existing
   item activation.
 published: true
-date: '2026-12-06T23:08:08.096Z'
+date: '2026-12-07T00:59:32.219Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,15 +13,13 @@ dateCreated: '2026-12-06T23:08:08.096Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/item-interactions/result">Result</a> registerListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/item-interactions/item-interaction-listener">const ItemInteractionListener*</a> listener, <a class="d2rl-type" href="/en/sdk/api/types/item-interactions">ListenerHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item_interactions.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/item_interactions.h</span></div>
 
-<p>Higher priorities run first. Listeners with the same priority run in registration order. Return Continue to let the action proceed. Return Consume to stop later listeners and the normal D2R action.</p>
+<p>Higher priorities run first, and listeners with the same priority run in registration order. The callback returns Continue to let the action proceed, or Consume to stop later listeners and the normal D2R action.</p>
 
-<p>A zero or omitted containerMask selects inventory, Cube, personal stash, and custom pages. A nonzero mask selects only the containers in that mask. Before requesting shared stash or belt, check that the service table contains supportedContainerMask and that it reports the requested bits.</p>
+<p>A zero or omitted containerMask selects inventory, Cube, personal stash, and custom pages. A nonzero mask selects only the containers in that mask. Before requesting shared stash or belt, check that the service table contains supportedContainerMask and that it reports the requested bits. Vendor, trade, corpse, ground, equipment, and cursor interactions do not produce these events.</p>
 
-<p>Vendor, trade, corpse, ground, equipment, and cursor interactions do not produce these events.</p>
-
-<p>The event gives the receiving plugin its own player and item handles. D2RLoader starts a listener registered during loading when the plugin becomes active. D2RLoader removes the listener when the plugin unloads.</p>
+<p>The event gives the receiving plugin its own player and item handles. A listener registered during loading starts when the plugin becomes active. D2RLoader removes the listener when the plugin unloads.</p>
 
 <h2>Arguments</h2>
 
