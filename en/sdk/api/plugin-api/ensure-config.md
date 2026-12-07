@@ -4,7 +4,7 @@ description: >-
   Creates the plugin config file if it is missing. It leaves an existing file
   unchanged.
 published: true
-date: '2026-12-06T22:22:14.626Z'
+date: '2026-12-07T00:59:00.355Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T22:22:14.626Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">bool</span> ensureConfig( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> ctx, <span class="d2rl-type">const char*</span> defaultToml )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/context.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/context.h</span></div>
 
 <p>D2RLoader uses the config path for the plugin's load scope. If creating the file changes multiplayer compatibility, an active TCP/IP host must start a new game before accepting more players.</p>
 
