@@ -4,7 +4,7 @@ description: >-
   The types of D2RLPlugin/encounters.h: 11 structs, 2 enums, 3 callback types, 1
   handle.
 published: true
-date: '2026-12-06T23:08:39.537Z'
+date: '2026-12-07T01:00:59.250Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -37,7 +37,7 @@ dateCreated: '2026-12-06T23:08:39.537Z'
 <h2>Callback types</h2>
 
 <table class="d2rl-functions"><thead><tr><th>Type</th><th>What it is</th><th>Since</th></tr></thead><tbody>
-<tr><td><a href="/en/sdk/api/types/encounters/decide-aura-fn">Encounters::DecideAuraFn</a></td><td>Chooses auras when the host applies Aura Enchanted. Use only the request to choose auras for a repeatable result. D2RLoader does not check the calling thread when it selects auras.</td><td>0.4.0</td></tr>
+<tr><td><a href="/en/sdk/api/types/encounters/decide-aura-fn">Encounters::DecideAuraFn</a></td><td>Chooses auras when the host applies Aura Enchanted. Use only the request to choose auras for a repeatable result.</td><td>0.4.0</td></tr>
 <tr><td><a href="/en/sdk/api/types/encounters/decide-boss-fn">Encounters::DecideBossFn</a></td><td>Chooses changes for a natural monster spawn in an active Terror Zone with a positive Herald tier. The host also calls it for HeraldBossGroup tests.</td><td>0.2.0</td></tr>
 <tr><td><a href="/en/sdk/api/types/encounters/decide-herald-fn">Encounters::DecideHeraldFn</a></td><td>Chooses whether to replace a Herald when the host processes a queued Herald spawn. The host also calls it for HeraldReplacement tests.</td><td>0.2.0</td></tr>
 </tbody></table>
