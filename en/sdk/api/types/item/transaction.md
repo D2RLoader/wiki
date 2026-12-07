@@ -4,7 +4,7 @@ description: >-
   Describes an exchange of existing items for new items. The plugin fills it for
   executeTransaction.
 published: true
-date: '2026-12-07T01:01:50.088Z'
+date: '2026-12-07T01:37:56.177Z'
 tags:
   - sdk-generated
 editor: markdown
