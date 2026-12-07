@@ -4,7 +4,7 @@ description: >-
   Registers a callback for events from a named publisher. The publisher does not
   have to be loaded yet.
 published: true
-date: '2026-12-06T23:08:19.918Z'
+date: '2026-12-07T01:00:07.266Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:19.918Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/plugin-communication/result">Result</a> subscribeEvent( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/plugin-communication/event-subscription">const EventSubscription*</a> subscription, <a class="d2rl-type" href="/en/sdk/api/types/plugin-communication">SubscriptionHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
 
 <p>The subscriber must be active before its callback can run. The callback runs on the thread that calls publishEvent. It receives events with the requested name and at least the requested version and data size.</p>
 
