@@ -4,7 +4,7 @@ description: >-
   Holds the transport result and any HTTP response data. D2RLoader fills this
   structure for the response callback.
 published: true
-date: '2026-12-07T01:01:13.947Z'
+date: '2026-12-07T01:37:47.263Z'
 tags:
   - sdk-generated
 editor: markdown
