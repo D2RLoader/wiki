@@ -4,7 +4,7 @@ description: >-
   Registers a listener for item skill casts. The plugin fills this structure for
   registerProcCastListener.
 published: true
-date: '2026-12-07T01:00:39.211Z'
+date: '2026-12-07T01:37:37.328Z'
 tags:
   - sdk-generated
 editor: markdown
