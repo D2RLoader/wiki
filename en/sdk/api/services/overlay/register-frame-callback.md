@@ -2,7 +2,7 @@
 title: OverlayService.registerFrameCallback
 description: Registers a frame callback that draws after the normal game UI.
 published: true
-date: '2026-12-07T00:59:59.116Z'
+date: '2026-12-07T01:37:24.765Z'
 tags:
   - sdk-generated
 editor: markdown
