@@ -4,7 +4,7 @@ description: >-
   Defines a rule that can change the destination town. The plugin fills this
   structure before registerTownRule.
 published: true
-date: '2026-12-07T01:01:08.200Z'
+date: '2026-12-07T01:37:46.109Z'
 tags:
   - sdk-generated
 editor: markdown
