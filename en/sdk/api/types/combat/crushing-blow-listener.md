@@ -4,7 +4,7 @@ description: >-
   Registers a listener for Crushing Blow from any source. The plugin fills it
   for registerCrushingBlowListener.
 published: true
-date: '2026-12-07T01:00:34.102Z'
+date: '2026-12-07T01:37:35.262Z'
 tags:
   - sdk-generated
 editor: markdown
