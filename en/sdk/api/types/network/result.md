@@ -4,7 +4,7 @@ description: >-
   Reports the result of a NetworkService call. A successful send does not
   confirm delivery to a callback.
 published: true
-date: '2026-12-07T01:02:25.123Z'
+date: '2026-12-07T01:38:04.382Z'
 tags:
   - sdk-generated
 editor: markdown
