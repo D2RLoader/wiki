@@ -4,7 +4,7 @@ description: >-
   Writes an addition for the displayed item tooltip. The callback sees an empty
   buffer for its own text.
 published: true
-date: '2026-12-07T01:02:56.265Z'
+date: '2026-12-07T01:38:13.276Z'
 tags:
   - sdk-generated
 editor: markdown
