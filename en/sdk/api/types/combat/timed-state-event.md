@@ -5,7 +5,7 @@ description: >-
   after curse resistance and immunity checks, but before it decides what to do
   with an existing state.
 published: true
-date: '2026-12-07T01:00:44.348Z'
+date: '2026-12-07T01:37:39.207Z'
 tags:
   - sdk-generated
 editor: markdown
