@@ -4,7 +4,7 @@ description: >-
   Removes a custom table owned by the calling plugin. The handle no longer
   identifies a registered table.
 published: true
-date: '2026-12-06T22:23:38.547Z'
+date: '2026-12-07T00:59:13.248Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T22:23:38.547Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/custom-tables/result">Result</a> unregisterTable( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/custom-tables">TableHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/custom_tables.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/custom_tables.h</span></div>
 
 <h2>Arguments</h2>
 
