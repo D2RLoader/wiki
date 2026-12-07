@@ -4,7 +4,7 @@ description: >-
   Edits existing tooltip text for the displayed item or its equipped comparison.
   It does not run for an SDK preview.
 published: true
-date: '2026-12-07T01:02:56.650Z'
+date: '2026-12-07T01:38:13.391Z'
 tags:
   - sdk-generated
 editor: markdown
