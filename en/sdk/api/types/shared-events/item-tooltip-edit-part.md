@@ -5,7 +5,7 @@ description: >-
   edit listener. D2RLoader sends line edits during formatting, then sends the
   body edit after adding plugin text.
 published: true
-date: '2026-12-07T01:02:57.820Z'
+date: '2026-12-07T01:38:13.790Z'
 tags:
   - sdk-generated
 editor: markdown
