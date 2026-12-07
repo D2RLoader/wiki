@@ -4,7 +4,7 @@ description: >-
   Holds a published event and its copied data. D2RLoader fills this structure
   for the subscriber callback.
 published: true
-date: '2026-12-07T01:02:47.077Z'
+date: '2026-12-07T01:38:10.538Z'
 tags:
   - sdk-generated
 editor: markdown
