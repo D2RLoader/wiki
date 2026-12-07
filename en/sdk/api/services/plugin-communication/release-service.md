@@ -4,7 +4,7 @@ description: >-
   Releases a handle from acquireService. Release the handle only after the last
   call through the table finishes.
 published: true
-date: '2026-12-06T23:08:19.787Z'
+date: '2026-12-07T01:00:06.878Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T23:08:19.787Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/plugin-communication/result">Result</a> releaseService( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/plugin-communication">ServiceHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
 
-<p>While the handle is held, the consumer must unload before the provider. Releasing it removes that dependency for this acquisition. The call also accepts faulted or closing plugins.</p>
+<p>Release removes the unload order between consumer and provider for this acquisition. The call also accepts faulted or closing plugins.</p>
 
 <h2>Arguments</h2>
 
