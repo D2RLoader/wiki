@@ -4,14 +4,14 @@ description: >-
   Describes an active compiled table. D2RLoader fills this structure when
   getTable succeeds.
 published: true
-date: '2026-12-06T23:08:38.196Z'
+date: '2026-12-07T01:00:55.682Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:38.196Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/data_tables.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/data_tables.h</span></div>
 
 <p>Use rows only on the thread that finished loading the tables. Do not change or free the data. Stop using rows when the tables unload or the next table load starts.</p>
 
