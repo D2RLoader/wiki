@@ -4,14 +4,14 @@ description: >-
   Describes one server command that reached the client. D2RLoader builds this
   event on the stack for each observer call.
 published: true
-date: '2026-12-06T23:09:05.987Z'
+date: '2026-12-07T01:02:26.117Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:05.987Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/network.h</span></div>
 
 <p>The event and its bytes are valid only during the call. Copy what you need. The event comes after dispatch, including any copy of a unit update that the client saves in the unit queue before running the handler. The first version includes fields through owner and flags. Check structSize before reading a newer field.</p>
 
