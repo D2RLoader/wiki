@@ -4,7 +4,7 @@ description: >-
   Receives an item or skill effect before the handler runs. Set event.action to
   Skip to stop that handler call.
 published: true
-date: '2026-12-07T01:00:36.441Z'
+date: '2026-12-07T01:37:35.978Z'
 tags:
   - sdk-generated
 editor: markdown
