@@ -4,14 +4,14 @@ description: >-
   Registers a listener for individual damage components. The plugin fills this
   structure for registerDamageListener.
 published: true
-date: '2026-12-06T23:08:29.872Z'
+date: '2026-12-07T01:00:35.279Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:29.872Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <h2>Fields</h2>
 
