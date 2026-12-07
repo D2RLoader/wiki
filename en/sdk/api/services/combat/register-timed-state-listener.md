@@ -4,7 +4,7 @@ description: >-
   Registers a listener that can change a timed state after curse resistance and
   immunity checks. This includes Open Wounds, Slow, curses, burn, and poison.
 published: true
-date: '2026-12-06T22:23:27.879Z'
+date: '2026-12-07T00:59:10.845Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,13 +13,13 @@ dateCreated: '2026-12-06T22:23:27.879Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/combat/result">Result</a> registerTimedStateListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/combat/timed-state-listener">const TimedStateListener*</a> listener, <a class="d2rl-type" href="/en/sdk/api/types/combat">ListenerHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <p>Set value, duration, or action. Duration is in game frames. There are 25 frames per second. Reject stops the state and the remaining listeners. UpdateExisting writes the new value and keeps the expiry when duration is zero. Without an existing state it works like Native. ReplaceExisting replaces the state. For ordinary timed states, Native refreshes an existing state from the same skill at the same level and writes a changed value. It rejects a lower level from the same skill and otherwise replaces the state. A new state with a duration of zero does not expire.</p>
 
 <p>For Burn (state 115) and Poison (state 2), value is damage per frame in 8.8 fixed-point units. Zero or less for value or duration applies no state. Native refreshes only when the new damage is at least as high. UpdateExisting can also write lower damage. Stacking poison matches the source, skill ID, level, and contributor ID.</p>
 
-<p>From D2RLoader 1.4.1, a listener can also change level on ordinary timed states. Burn and poison ignore a changed level. Use HasTimedStateEventField with TimedStateEventRootOwnerFieldEnd before using the new event fields.</p>
+<p>A listener can also change the level of an ordinary timed state. Burn and poison ignore a changed level.</p>
 
 <h2>Arguments</h2>
 
