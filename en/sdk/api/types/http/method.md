@@ -2,7 +2,7 @@
 title: Http::Method
 description: Selects the HTTP method for a request.
 published: true
-date: '2026-12-07T01:01:12.861Z'
+date: '2026-12-07T01:37:47.025Z'
 tags:
   - sdk-generated
 editor: markdown
