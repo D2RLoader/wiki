@@ -4,7 +4,7 @@ description: >-
   Registers a callback that can choose the town of an act for a player restart,
   town portal, Portal Shrine, or preset blue portal.
 published: true
-date: '2026-12-07T00:59:21.359Z'
+date: '2026-12-07T01:37:13.617Z'
 tags:
   - sdk-generated
 editor: markdown
