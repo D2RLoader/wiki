@@ -2,7 +2,7 @@
 title: API Reference
 description: The functions of the Plugin SDK 0.5.0, by table.
 published: true
-date: '2026-12-07T00:58:58.984Z'
+date: '2026-12-07T01:37:06.383Z'
 tags:
   - sdk-generated
 editor: markdown
