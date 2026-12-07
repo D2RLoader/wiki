@@ -2,7 +2,7 @@
 title: GameRuleService
 description: The 7 functions of GameRuleService, declared in D2RLPlugin/game_rules.h.
 published: true
-date: '2026-12-07T00:59:19.001Z'
+date: '2026-12-07T01:37:12.898Z'
 tags:
   - sdk-generated
 editor: markdown
