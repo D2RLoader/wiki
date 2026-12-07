@@ -2,7 +2,7 @@
 title: SharedEvents::UiMessageCallback
 description: Observes a UI message before normal handling and can stop its delivery.
 published: true
-date: '2026-12-07T01:03:00.910Z'
+date: '2026-12-07T01:38:14.713Z'
 tags:
   - sdk-generated
 editor: markdown
