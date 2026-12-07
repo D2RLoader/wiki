@@ -2,7 +2,7 @@
 title: CombatService.registerItemEffectListener
 description: Registers a listener that can skip a game effect handler before it runs.
 published: true
-date: '2026-12-06T22:23:23.387Z'
+date: '2026-12-07T00:59:09.249Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T22:23:23.387Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/combat/result">Result</a> registerItemEffectListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/combat/item-effect-listener">const ItemEffectListener*</a> listener, <a class="d2rl-type" href="/en/sdk/api/types/combat">ListenerHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <p>ItemStatCost.txt selects the handlers in itemeventfunc1 and itemeventfunc2. Skills use the same handler table. For an item stat, argument holds the stat ID in bits 32 to 47 and the layer in the low 32 bits. Mirrored Blades sends this event as handler 16. Set action to Skip to stop the handler and the remaining listeners.</p>
 
