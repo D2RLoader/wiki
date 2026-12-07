@@ -2,7 +2,7 @@
 title: InlineHookRegistration
 description: Describes an inline hook that a plugin requests at an address in D2R.exe.
 published: true
-date: '2026-12-07T01:01:11.124Z'
+date: '2026-12-07T01:37:46.692Z'
 tags:
   - sdk-generated
 editor: markdown
