@@ -2,7 +2,7 @@
 title: ChatCommandService.unregisterCommand
 description: Removes a chat command that this plugin registered.
 published: true
-date: '2026-12-06T22:23:18.475Z'
+date: '2026-12-07T00:59:07.615Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T22:23:18.475Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/chat-commands/result">Result</a> unregisterCommand( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <span class="d2rl-type">const char*</span> name )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/chat_commands.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/chat_commands.h</span></div>
 
 <p>An invocation that D2RLoader already accepted can still run after this function returns. Keep its user data valid until the invocation returns. D2RLoader waits for these invocations before it unloads the plugin.</p>
 
