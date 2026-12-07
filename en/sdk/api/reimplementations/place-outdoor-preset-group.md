@@ -4,7 +4,7 @@ description: >-
   Places a preset in an outdoor level that the game generates now. It tries the
   inner cells of the level in a random order.
 published: true
-date: '2026-12-07T01:03:13.520Z'
+date: '2026-12-07T01:38:19.619Z'
 tags:
   - sdk-generated
 editor: markdown
