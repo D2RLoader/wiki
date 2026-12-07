@@ -2,7 +2,7 @@
 title: WidgetService.focusWidget
 description: Gives the keyboard focus to a widget.
 published: true
-date: '2026-12-07T01:00:19.079Z'
+date: '2026-12-07T01:37:30.745Z'
 tags:
   - sdk-generated
 editor: markdown
