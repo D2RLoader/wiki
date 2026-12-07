@@ -4,7 +4,7 @@ description: >-
   Holds one local gameplay notification. D2RLoader fills this structure for the
   listener.
 published: true
-date: '2026-12-07T01:02:02.390Z'
+date: '2026-12-07T01:37:58.980Z'
 tags:
   - sdk-generated
 editor: markdown
