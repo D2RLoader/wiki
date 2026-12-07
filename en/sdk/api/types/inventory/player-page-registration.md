@@ -4,7 +4,7 @@ description: >-
   Describes the custom player page to register. The plugin fills this structure
   before calling registerPlayerPage.
 published: true
-date: '2026-12-07T01:01:32.554Z'
+date: '2026-12-07T01:37:51.727Z'
 tags:
   - sdk-generated
 editor: markdown
