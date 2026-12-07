@@ -4,7 +4,7 @@ description: >-
   Registers a private message channel for local and TCP/IP games. It becomes
   active after the plugin loads.
 published: true
-date: '2026-12-06T23:08:14.242Z'
+date: '2026-12-07T00:59:49.781Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T23:08:14.242Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/network/result">Result</a> registerChannel( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/network/channel-registration">const ChannelRegistration*</a> registration, <a class="d2rl-type" href="/en/sdk/api/types/network">ChannelHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Load only</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Load only</span><span>API v0.2.0</span><span>D2RLPlugin/network.h</span></div>
 
-<p>D2RLoader identifies the channel by the plugin ID, load scope, and localChannelId. A remote host must register the same channel with the same compatibilityToken. Either message callback may be null, but not both. The connection state callback is optional. Copy any callback data you need after the callback returns. A plugin ID must have 1 to 63 bytes.</p>
+<p>D2RLoader identifies the channel by the plugin ID, load scope, and localChannelId. A remote host must register the same channel with the same compatibilityToken. Either message callback can be null, but not both, and the connection state callback is optional. Callback data is valid only during the callback, so copy what you need. The plugin ID must have 1 to 63 bytes.</p>
 
 <h2>Arguments</h2>
 
