@@ -4,7 +4,7 @@ description: >-
   Registers a listener for individual damage components. The plugin fills this
   structure for registerDamageListener.
 published: true
-date: '2026-12-07T01:00:35.279Z'
+date: '2026-12-07T01:37:35.601Z'
 tags:
   - sdk-generated
 editor: markdown
