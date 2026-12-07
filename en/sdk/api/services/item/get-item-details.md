@@ -5,7 +5,7 @@ description: >-
   own magic stat lists. Entries can repeat a stat ID and layer. They are not the
   item's final stat totals.
 published: true
-date: '2026-12-07T00:59:36.287Z'
+date: '2026-12-07T01:37:18.074Z'
 tags:
   - sdk-generated
 editor: markdown
