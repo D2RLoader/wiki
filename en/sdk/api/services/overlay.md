@@ -2,7 +2,7 @@
 title: OverlayService
 description: The 10 functions of OverlayService, declared in D2RLPlugin/overlay.h.
 published: true
-date: '2026-12-07T00:59:55.414Z'
+date: '2026-12-07T01:37:23.643Z'
 tags:
   - sdk-generated
 editor: markdown
