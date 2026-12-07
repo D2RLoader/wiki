@@ -2,7 +2,7 @@
 title: GameRules::Result
 description: Reports the outcome of a GameRuleService call.
 published: true
-date: '2026-12-07T01:01:07.730Z'
+date: '2026-12-07T01:37:45.986Z'
 tags:
   - sdk-generated
 editor: markdown
