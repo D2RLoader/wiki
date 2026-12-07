@@ -2,14 +2,14 @@
 title: ItemInteractions::Modifier
 description: Gives the game bits for the modifier keys reported with an item activation.
 published: true
-date: '2026-12-06T23:08:56.756Z'
+date: '2026-12-07T01:01:54.880Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:56.756Z'
 ---
 
-<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>Native (D2R)</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item_interactions.h</span></div>
+<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>Native (D2R)</span><span>API v0.2.0</span><span>D2RLPlugin/item_interactions.h</span></div>
 
 <h2>Values</h2>
 
