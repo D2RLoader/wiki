@@ -4,7 +4,7 @@ description: >-
   Tells D2RLoader whether an item can enter a custom player page. The plugin
   returns this value.
 published: true
-date: '2026-12-07T01:01:25.923Z'
+date: '2026-12-07T01:37:50.011Z'
 tags:
   - sdk-generated
 editor: markdown
