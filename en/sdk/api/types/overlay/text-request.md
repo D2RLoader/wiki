@@ -2,14 +2,14 @@
 title: Overlay::TextRequest
 description: Describes the text that the plugin passes to drawText.
 published: true
-date: '2026-12-06T23:09:09.707Z'
+date: '2026-12-07T01:02:37.816Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:09.707Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
 
 <h2>Fields</h2>
 
