@@ -4,7 +4,7 @@ description: >-
   Selects where pickUpGroundItem puts the item. Both choices require an empty
   cursor.
 published: true
-date: '2026-12-07T01:01:39.719Z'
+date: '2026-12-07T01:37:53.543Z'
 tags:
   - sdk-generated
 editor: markdown
