@@ -4,7 +4,7 @@ description: >-
   Describes a native UI message to broadcast. The plugin fills this structure,
   and D2RLoader copies its strings during the call.
 published: true
-date: '2026-12-07T01:03:07.798Z'
+date: '2026-12-07T01:38:16.764Z'
 tags:
   - sdk-generated
 editor: markdown
