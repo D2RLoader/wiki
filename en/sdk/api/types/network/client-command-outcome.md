@@ -4,7 +4,7 @@ description: >-
   Selects the result of a host-side wrapper layer. The preceding layer receives
   this result from callNext.
 published: true
-date: '2026-12-07T01:02:17.615Z'
+date: '2026-12-07T01:38:02.456Z'
 tags:
   - sdk-generated
 editor: markdown
