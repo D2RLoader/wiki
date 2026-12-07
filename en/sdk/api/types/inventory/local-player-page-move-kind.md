@@ -4,7 +4,7 @@ description: >-
   Selects the direction of an item move between the cursor and a custom player
   page.
 published: true
-date: '2026-12-07T01:01:27.719Z'
+date: '2026-12-07T01:37:50.500Z'
 tags:
   - sdk-generated
 editor: markdown
