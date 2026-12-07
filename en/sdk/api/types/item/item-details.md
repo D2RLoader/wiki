@@ -4,14 +4,14 @@ description: >-
   Holds an item's low quality or runeword details and its stat count. D2RLoader
   fills it for getItemDetails.
 published: true
-date: '2026-12-06T23:08:52.978Z'
+date: '2026-12-07T01:01:42.978Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:52.978Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/item.h</span></div>
 
 <h2>Fields</h2>
 
