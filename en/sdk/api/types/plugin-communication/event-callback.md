@@ -4,7 +4,7 @@ description: >-
   Receives a matching event while the subscriber plugin is active. D2RLoader
   calls it before publishEvent returns.
 published: true
-date: '2026-12-06T23:09:12.651Z'
+date: '2026-12-07T01:02:46.301Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:09:12.651Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">void</span> PluginCommunication::EventCallback( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/plugin-communication/event-view">const EventView*</a> event, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Called on the calling thread</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Called on the calling thread</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
 
 <p>If two threads publish matching events at the same time, they can call the same callback at the same time.</p>
 
