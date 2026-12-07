@@ -4,7 +4,7 @@ description: >-
   Describes one property that the plugin asks the game to apply during item
   creation.
 published: true
-date: '2026-12-07T01:01:46.979Z'
+date: '2026-12-07T01:37:55.380Z'
 tags:
   - sdk-generated
 editor: markdown
