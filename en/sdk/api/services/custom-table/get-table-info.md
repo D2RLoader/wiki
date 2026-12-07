@@ -4,7 +4,7 @@ description: >-
   Reads the state, revision, row size, row count, and byte count of one bank
   owned by the calling plugin.
 published: true
-date: '2026-12-07T00:59:12.450Z'
+date: '2026-12-07T01:37:10.942Z'
 tags:
   - sdk-generated
 editor: markdown
