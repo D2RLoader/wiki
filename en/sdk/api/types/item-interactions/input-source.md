@@ -2,7 +2,7 @@
 title: ItemInteractions::InputSource
 description: Describes the input method that D2RLoader reads from the root UI panel.
 published: true
-date: '2026-12-07T01:01:52.689Z'
+date: '2026-12-07T01:37:57.050Z'
 tags:
   - sdk-generated
 editor: markdown
