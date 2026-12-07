@@ -4,7 +4,7 @@ description: >-
   Selects how the console labels a message. The plugin passes one of these
   values to WriteConsoleMessage.
 published: true
-date: '2026-12-07T01:00:47.980Z'
+date: '2026-12-07T01:37:40.295Z'
 tags:
   - sdk-generated
 editor: markdown
