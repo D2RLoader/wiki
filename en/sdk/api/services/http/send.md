@@ -4,7 +4,7 @@ description: >-
   Starts an asynchronous HTTP request. D2RLoader copies the URL, headers, and
   body before send returns.
 published: true
-date: '2026-12-07T00:59:23.026Z'
+date: '2026-12-07T01:37:14.112Z'
 tags:
   - sdk-generated
 editor: markdown
