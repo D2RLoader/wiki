@@ -2,7 +2,7 @@
 title: ResourceService.getRegistrationInfo
 description: Reads the state and metadata of a registration owned by the calling plugin.
 published: true
-date: '2026-12-06T23:08:20.330Z'
+date: '2026-12-07T01:00:08.506Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,9 @@ dateCreated: '2026-12-06T23:08:20.330Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/resources/result">Result</a> getRegistrationInfo( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/resources">RegistrationHandle</a> handle, <a class="d2rl-type" href="/en/sdk/api/types/resources/registration-info">RegistrationInfo*</a> info )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/resources.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/resources.h</span></div>
 
-<p>The call also accepts a plugin in the Faulted or Closing phase. It writes at most the input structSize bytes and sets the output structSize to RegistrationInfoSize on success.</p>
+<p>A plugin in the Faulted or Closing phase can also call it. The call writes at most the input structSize bytes. On success, it sets structSize to RegistrationInfoSize.</p>
 
 <h2>Arguments</h2>
 
