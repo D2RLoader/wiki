@@ -2,7 +2,7 @@
 title: Threads::Callback
 description: Runs work that a plugin queued for a later UI or game update.
 published: true
-date: '2026-12-07T01:03:04.729Z'
+date: '2026-12-07T01:38:15.860Z'
 tags:
   - sdk-generated
 editor: markdown
