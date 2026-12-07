@@ -4,7 +4,7 @@ description: >-
   Describes one aura slot. D2RLoader supplies the initial choice and the plugin
   can supply a different choice.
 published: true
-date: '2026-12-07T01:00:59.654Z'
+date: '2026-12-07T01:37:43.864Z'
 tags:
   - sdk-generated
 editor: markdown
