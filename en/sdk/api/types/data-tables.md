@@ -2,7 +2,7 @@
 title: Types of data_tables.h
 description: 'The types of D2RLPlugin/data_tables.h: 2 structs, 3 enums.'
 published: true
-date: '2026-12-07T01:00:53.683Z'
+date: '2026-12-07T01:37:42.096Z'
 tags:
   - sdk-generated
 editor: markdown
