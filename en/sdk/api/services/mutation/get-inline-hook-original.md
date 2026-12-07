@@ -4,7 +4,7 @@ description: >-
   Gets the pointer that calls the original code for an inline hook. It is
   available only after commit succeeds.
 published: true
-date: '2026-12-06T23:08:12.669Z'
+date: '2026-12-07T00:59:44.999Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:12.669Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/mutations/result">Result</a> getInlineHookOriginal( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/mutations">TransactionHandle</a> transaction, <a class="d2rl-type" href="/en/sdk/api/types/mutations">OperationHandle</a> operation, <span class="d2rl-type">void**</span> original )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/mutations.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.3.0</span><span>D2RLPlugin/mutations.h</span></div>
 
 <h2>Arguments</h2>
 
