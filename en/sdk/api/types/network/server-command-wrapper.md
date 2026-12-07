@@ -4,7 +4,7 @@ description: >-
   Wraps a server command before the next client-side layer runs. It can stop the
   handler but not the dispatcher's prepass.
 published: true
-date: '2026-12-07T01:02:29.699Z'
+date: '2026-12-07T01:38:05.466Z'
 tags:
   - sdk-generated
 editor: markdown
