@@ -2,7 +2,7 @@
 title: OverlayService.registerFrameCallback
 description: Registers a frame callback that draws after the normal game UI.
 published: true
-date: '2026-12-06T23:08:17.271Z'
+date: '2026-12-07T00:59:59.116Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,9 @@ dateCreated: '2026-12-06T23:08:17.271Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/overlay/result">Result</a> registerFrameCallback( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/overlay/callback-registration">const CallbackRegistration*</a> registration, <a class="d2rl-type" href="/en/sdk/api/types/overlay">CallbackHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Load only</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Load only</span><span>API v0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
 
-<p>Register while the plugin loads. The callback runs on the render thread after the plugin becomes active. Higher priorities run first. Callbacks with equal priority run in registration order. D2RLoader removes the callback when the plugin unloads.</p>
+<p>The callback runs on the render thread after the plugin becomes active. Higher priorities run first. Callbacks with equal priority run in registration order. D2RLoader removes the callback when the plugin unloads.</p>
 
 <h2>Arguments</h2>
 
