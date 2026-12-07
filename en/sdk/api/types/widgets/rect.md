@@ -5,7 +5,7 @@ description: >-
   supplies a rectangle to set bounds or fit a sprite. D2RLoader fills it when
   the plugin reads local widget bounds.
 published: true
-date: '2026-12-07T01:03:06.251Z'
+date: '2026-12-07T01:38:16.303Z'
 tags:
   - sdk-generated
 editor: markdown
