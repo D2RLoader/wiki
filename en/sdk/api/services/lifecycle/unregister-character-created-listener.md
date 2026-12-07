@@ -2,7 +2,7 @@
 title: LifecycleService.unregisterCharacterCreatedListener
 description: Removes a character-created listener owned by the calling plugin.
 published: true
-date: '2026-12-06T23:08:11.114Z'
+date: '2026-12-07T00:59:40.616Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,11 @@ dateCreated: '2026-12-06T23:08:11.114Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/lifecycle-events/result">Result</a> unregisterCharacterCreatedListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/lifecycle-events">ListenerHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
 
-<p>Check support with HasLifecycleServiceField and LifecycleServiceCharacterCreatedFieldEnd before calling. The call waits for running callbacks to finish. A callback can remove its own listener without waiting.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasLifecycleServiceField(service, LifecycleServiceCharacterCreatedFieldEnd)</code> is true.</p>
+
+<p>The call waits for running callbacks to finish. A callback can remove its own listener without waiting.</p>
 
 <h2>Arguments</h2>
 
