@@ -1,8 +1,10 @@
 ---
 title: OverlayService.drawLine
-description: Draws a line between two points on the overlay.
+description: >-
+  Draws a line between two points on the overlay. Use the canvas of the current
+  frame callback.
 published: true
-date: '2026-12-06T23:08:16.294Z'
+date: '2026-12-07T00:59:56.265Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +13,7 @@ dateCreated: '2026-12-06T23:08:16.294Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/overlay/result">Result</a> drawLine( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/overlay/line-request">const LineRequest*</a> request )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Inside its callback</span><span>After load</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
-
-<p>Call from inside the frame callback with the canvas of that callback.</p>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Inside its callback</span><span>After load</span><span>API v0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
 
 <h2>Arguments</h2>
 
