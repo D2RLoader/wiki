@@ -4,7 +4,7 @@ description: >-
   Holds the text and any typed values for one item tooltip edit. D2RLoader fills
   this structure.
 published: true
-date: '2026-12-07T01:02:57.032Z'
+date: '2026-12-07T01:38:13.543Z'
 tags:
   - sdk-generated
 editor: markdown
