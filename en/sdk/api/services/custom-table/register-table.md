@@ -4,7 +4,7 @@ description: >-
   Registers a custom table for one or both data banks. This call stages the
   table and does not load any rows.
 published: true
-date: '2026-12-07T00:59:12.861Z'
+date: '2026-12-07T01:37:11.064Z'
 tags:
   - sdk-generated
 editor: markdown
