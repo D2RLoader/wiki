@@ -2,7 +2,7 @@
 title: LocalizationService.getStringByKey
 description: Copies the active UTF-8 text for a localization key.
 published: true
-date: '2026-12-07T00:59:43.012Z'
+date: '2026-12-07T01:37:20.096Z'
 tags:
   - sdk-generated
 editor: markdown
