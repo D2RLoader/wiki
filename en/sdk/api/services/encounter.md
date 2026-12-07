@@ -2,7 +2,7 @@
 title: EncounterService
 description: The 3 functions of EncounterService, declared in D2RLPlugin/encounters.h.
 published: true
-date: '2026-12-07T00:59:17.416Z'
+date: '2026-12-07T01:37:12.414Z'
 tags:
   - sdk-generated
 editor: markdown
