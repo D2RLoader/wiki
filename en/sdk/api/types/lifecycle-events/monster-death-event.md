@@ -5,7 +5,7 @@ description: >-
   the drop and delivers it after the drop. The event pointer is valid only until
   the listener returns.
 published: true
-date: '2026-12-07T01:02:05.013Z'
+date: '2026-12-07T01:37:59.526Z'
 tags:
   - sdk-generated
 editor: markdown
