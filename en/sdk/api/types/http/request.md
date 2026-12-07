@@ -4,7 +4,7 @@ description: >-
   Describes an asynchronous HTTP request. The plugin fills this structure before
   calling send.
 published: true
-date: '2026-12-07T01:01:13.410Z'
+date: '2026-12-07T01:37:47.149Z'
 tags:
   - sdk-generated
 editor: markdown
