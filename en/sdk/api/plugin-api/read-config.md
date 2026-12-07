@@ -4,7 +4,7 @@ description: >-
   Reads the plugin config file as text. D2RLoader requires two consecutive reads
   to match.
 published: true
-date: '2026-12-06T22:22:47.543Z'
+date: '2026-12-07T00:59:04.402Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T22:22:47.543Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">bool</span> readConfig( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> ctx, <span class="d2rl-type">char*</span> output, <span class="d2rl-type">uint32_t</span> outputSize, <span class="d2rl-type">uint32_t*</span> requiredSize )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/context.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/context.h</span></div>
 
 <p>To ask for the buffer size, pass null for output and provide requiredSize. This first call returns false.</p>
 
