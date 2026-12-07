@@ -2,7 +2,7 @@
 title: WidgetService.setWidgetVisible
 description: Shows or hides a widget.
 published: true
-date: '2026-12-07T01:00:27.764Z'
+date: '2026-12-07T01:37:33.250Z'
 tags:
   - sdk-generated
 editor: markdown
