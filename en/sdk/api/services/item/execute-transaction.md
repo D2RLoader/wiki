@@ -4,7 +4,7 @@ description: >-
   Consumes items or part of a stack and creates new items for the same player in
   one exchange.
 published: true
-date: '2026-12-07T00:59:35.886Z'
+date: '2026-12-07T01:37:17.959Z'
 tags:
   - sdk-generated
 editor: markdown
