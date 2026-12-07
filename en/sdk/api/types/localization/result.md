@@ -2,7 +2,7 @@
 title: Localization::Result
 description: Reports the result of looking up and copying localized text.
 published: true
-date: '2026-12-07T01:02:07.968Z'
+date: '2026-12-07T01:38:00.210Z'
 tags:
   - sdk-generated
 editor: markdown
