@@ -4,7 +4,7 @@ description: >-
   Compares bytes in the loaded D2R.exe image with the expected bytes. It does
   not change memory.
 published: true
-date: '2026-12-07T00:58:59.913Z'
+date: '2026-12-07T01:37:06.789Z'
 tags:
   - sdk-generated
 editor: markdown
