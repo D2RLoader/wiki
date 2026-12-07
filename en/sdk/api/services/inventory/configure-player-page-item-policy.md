@@ -2,7 +2,7 @@
 title: InventoryService.configurePlayerPageItemPolicy
 description: Sets or clears the callback that decides which items can enter a custom page.
 published: true
-date: '2026-12-06T23:08:06.206Z'
+date: '2026-12-07T00:59:27.061Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,9 @@ dateCreated: '2026-12-06T23:08:06.206Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/inventory/result">Result</a> configurePlayerPageItemPolicy( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/inventory/player-page-item-policy">const PlayerPageItemPolicy*</a> policy )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
 
-<p>The callback can run for the client placement preview and for host placement. It receives a copy of the item's exact and matching parent type codes. Use ItemPolicyRequestMatchesType to check a code. The request and array are valid only during the callback. Array order is unspecified. Only Allow permits a new placement. Reject and RemoveOnly block it. Invalid decisions fail the check.</p>
+<p>The callback can run for the client placement preview and for host placement. It receives a copy of the item's exact and matching parent type codes. Use ItemPolicyRequestMatchesType to check a code. The request and array are valid only during the callback, and the array has no fixed order. Only Allow permits a new placement. Reject, RemoveOnly, and an invalid decision block it.</p>
 
 <h2>Arguments</h2>
 
