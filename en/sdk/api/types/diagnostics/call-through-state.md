@@ -4,7 +4,7 @@ description: >-
   Reports whether the address that a recorded inline hook uses to call the
   original code is in executable memory.
 published: true
-date: '2026-12-07T01:00:56.455Z'
+date: '2026-12-07T01:37:42.942Z'
 tags:
   - sdk-generated
 editor: markdown
