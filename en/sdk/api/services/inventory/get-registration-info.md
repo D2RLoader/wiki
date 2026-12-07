@@ -2,7 +2,7 @@
 title: InventoryService.getRegistrationInfo
 description: Reads the state and owner generation of a page registration.
 published: true
-date: '2026-12-07T00:59:30.208Z'
+date: '2026-12-07T01:37:16.266Z'
 tags:
   - sdk-generated
 editor: markdown
