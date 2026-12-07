@@ -4,7 +4,7 @@ description: >-
   Requests a change to the player's advanced stash, which holds gems, runes, and
   materials. The command has 25 bytes.
 published: true
-date: '2026-12-07T01:00:30.206Z'
+date: '2026-12-07T01:37:33.993Z'
 tags:
   - sdk-generated
 editor: markdown
