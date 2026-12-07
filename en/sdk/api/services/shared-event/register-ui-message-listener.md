@@ -2,7 +2,7 @@
 title: SharedEventService.registerUiMessageListener
 description: Registers a listener for UI messages before normal panel handling.
 published: true
-date: '2026-12-07T01:00:11.361Z'
+date: '2026-12-07T01:37:28.336Z'
 tags:
   - sdk-generated
 editor: markdown
