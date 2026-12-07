@@ -4,7 +4,7 @@ description: >-
   Describes an active compiled table. D2RLoader fills this structure when
   getTable succeeds.
 published: true
-date: '2026-12-07T01:00:55.682Z'
+date: '2026-12-07T01:37:42.702Z'
 tags:
   - sdk-generated
 editor: markdown
