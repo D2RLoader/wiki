@@ -2,7 +2,7 @@
 title: PanelService
 description: The 11 functions of PanelService, declared in D2RLPlugin/panels.h.
 published: true
-date: '2026-12-07T00:59:59.999Z'
+date: '2026-12-07T01:37:25.018Z'
 tags:
   - sdk-generated
 editor: markdown
