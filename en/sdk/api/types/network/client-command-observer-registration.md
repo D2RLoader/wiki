@@ -4,7 +4,7 @@ description: >-
   Describes which incoming client commands to observe. The plugin fills it
   before calling observeClientCommands.
 published: true
-date: '2026-12-07T01:02:17.152Z'
+date: '2026-12-07T01:38:02.338Z'
 tags:
   - sdk-generated
 editor: markdown
