@@ -4,7 +4,7 @@ description: >-
   Sets the cast-group ID of a unit, for example a missile. Get a new ID from
   GenerateUnitCastId.
 published: true
-date: '2026-12-07T01:03:12.646Z'
+date: '2026-12-07T01:38:19.176Z'
 tags:
   - sdk-generated
 editor: markdown
