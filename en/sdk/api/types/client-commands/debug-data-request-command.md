@@ -4,7 +4,7 @@ description: >-
   Requests debug data about the host game. The host answers only when its debug
   tools are on.
 published: true
-date: '2026-12-07T01:00:30.976Z'
+date: '2026-12-07T01:37:34.262Z'
 tags:
   - sdk-generated
 editor: markdown
