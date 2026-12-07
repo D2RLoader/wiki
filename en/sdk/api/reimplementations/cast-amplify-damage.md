@@ -4,7 +4,7 @@ description: >-
   Rolls the chance of a unit to cast Amplify Damage. On success, it curses the
   targets in a radius around the unit.
 published: true
-date: '2026-12-07T01:03:13.085Z'
+date: '2026-12-07T01:38:19.400Z'
 tags:
   - sdk-generated
 editor: markdown
