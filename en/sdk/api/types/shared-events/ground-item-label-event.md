@@ -5,7 +5,7 @@ description: >-
   measures the label. D2RLoader fills this structure for each listener on the UI
   thread.
 published: true
-date: '2026-12-07T01:02:55.131Z'
+date: '2026-12-07T01:38:12.937Z'
 tags:
   - sdk-generated
 editor: markdown
