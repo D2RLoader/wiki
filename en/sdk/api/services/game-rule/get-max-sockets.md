@@ -2,7 +2,7 @@
 title: GameRuleService.getMaxSockets
 description: Reads the maximum number of sockets for an item under the current game rules.
 published: true
-date: '2026-12-06T23:08:03.548Z'
+date: '2026-12-07T00:59:19.789Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:08:03.548Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/game-rules/result">Result</a> getMaxSockets( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/handles">ItemHandle</a> item, <span class="d2rl-type">uint32_t*</span> maximum )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/game_rules.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/game_rules.h</span></div>
 
 <p>The limit includes the rules for Larzuk and applicable Horadric Cube recipes.</p>
 
