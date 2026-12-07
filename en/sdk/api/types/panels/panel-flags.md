@@ -4,7 +4,7 @@ description: >-
   Selects optional panel behavior. The plugin sets these bits in
   PanelRegistration.
 published: true
-date: '2026-12-07T01:02:41.100Z'
+date: '2026-12-07T01:38:08.674Z'
 tags:
   - sdk-generated
 editor: markdown
