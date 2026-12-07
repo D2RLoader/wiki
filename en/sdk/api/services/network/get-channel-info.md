@@ -4,7 +4,7 @@ description: >-
   Reads the channel state, the local client's connection state, and the reason
   for a rejection.
 published: true
-date: '2026-12-06T23:08:13.657Z'
+date: '2026-12-07T00:59:47.887Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,11 +13,9 @@ dateCreated: '2026-12-06T23:08:13.657Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/network/result">Result</a> getChannelInfo( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/network">ChannelHandle</a> handle, <a class="d2rl-type" href="/en/sdk/api/types/network/channel-info">ChannelInfo*</a> info )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/network.h</span></div>
 
-<p>This call can refresh the session and run a connection state callback before it returns.</p>
-
-<p>Call on the UI thread or the game thread. D2RLoader does not check the calling thread. The call reads the game session without a lock, and the callback runs on the calling thread.</p>
+<p>The call can refresh the session and run a connection state callback on the calling thread before it returns. D2RLoader does not check the calling thread, and the call reads the game session without a lock.</p>
 
 <h2>Arguments</h2>
 
