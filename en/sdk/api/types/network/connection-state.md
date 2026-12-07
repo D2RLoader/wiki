@@ -2,7 +2,7 @@
 title: Network::ConnectionState
 description: Describes the local client's connection to the host on one registered channel.
 published: true
-date: '2026-12-07T01:02:20.870Z'
+date: '2026-12-07T01:38:03.339Z'
 tags:
   - sdk-generated
 editor: markdown
