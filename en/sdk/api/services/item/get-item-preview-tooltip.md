@@ -4,7 +4,7 @@ description: >-
   Builds a tooltip from a temporary display item. It does not create an item
   handle or change gameplay items, unique-drop flags, or player inventory.
 published: true
-date: '2026-12-07T00:59:37.073Z'
+date: '2026-12-07T01:37:18.312Z'
 tags:
   - sdk-generated
 editor: markdown
