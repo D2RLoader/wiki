@@ -2,7 +2,7 @@
 title: WidgetService.clearInputText
 description: Clears the text of an input widget and its autocomplete.
 published: true
-date: '2026-12-07T01:00:17.481Z'
+date: '2026-12-07T01:37:30.234Z'
 tags:
   - sdk-generated
 editor: markdown
