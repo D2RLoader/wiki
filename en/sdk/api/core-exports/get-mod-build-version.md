@@ -4,7 +4,7 @@ description: >-
   Returns the game data build number of the active mod, from the file
   data/global/dataversionbuild.txt of the mod.
 published: true
-date: '2026-12-07T01:03:09.571Z'
+date: '2026-12-07T01:38:17.630Z'
 tags:
   - sdk-generated
 editor: markdown
