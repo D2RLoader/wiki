@@ -4,7 +4,7 @@ description: >-
   Describes a private plugin channel. The plugin fills this structure before
   calling registerChannel.
 published: true
-date: '2026-12-07T01:02:14.279Z'
+date: '2026-12-07T01:38:01.625Z'
 tags:
   - sdk-generated
 editor: markdown
