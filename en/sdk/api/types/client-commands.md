@@ -2,7 +2,7 @@
 title: Types of client_commands.h
 description: 'The types of D2RLPlugin/client_commands.h: 7 structs.'
 published: true
-date: '2026-12-07T01:00:29.818Z'
+date: '2026-12-07T01:37:33.859Z'
 tags:
   - sdk-generated
 editor: markdown
