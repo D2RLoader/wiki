@@ -2,7 +2,7 @@
 title: ChatCommands::Callback
 description: Handles a registered command when the local player enters it in chat.
 published: true
-date: '2026-12-07T01:00:29.023Z'
+date: '2026-12-07T01:37:33.620Z'
 tags:
   - sdk-generated
 editor: markdown
