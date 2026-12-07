@@ -2,7 +2,7 @@
 title: SharedEventService.unregisterUiMessageListener
 description: Removes a listener for UI messages.
 published: true
-date: '2026-12-07T01:00:12.971Z'
+date: '2026-12-07T01:37:28.819Z'
 tags:
   - sdk-generated
 editor: markdown
