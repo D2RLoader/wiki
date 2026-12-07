@@ -4,7 +4,7 @@ description: >-
   Registers a rule that changes the effective value of one stat for players or
   monsters. A rule does not change the base value or the saved character.
 published: true
-date: '2026-12-06T23:08:22.475Z'
+date: '2026-12-07T01:00:14.606Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:22.475Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/stats/result">Result</a> registerStatRule( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/stats/stat-rule">const StatRule*</a> rule, <a class="d2rl-type" href="/en/sdk/api/types/stats">RuleHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/stats.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/stats.h</span></div>
 
 <p>The game stores the result. It calls rules when it calculates the stat, including when a listed dependency changes. Rules run in priority order, highest first, then in registration order. A fault leaves the previous value unchanged. Rules run on the host and on a multiplayer client. Run the plugin on both sides to keep their values consistent. A registration made during load starts after load succeeds. D2RLoader removes the rule when the plugin unloads.</p>
 
