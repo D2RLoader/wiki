@@ -4,7 +4,7 @@ description: >-
   The types of D2RLPlugin/encounters.h: 11 structs, 2 enums, 3 callback types, 1
   handle.
 published: true
-date: '2026-12-07T01:00:59.250Z'
+date: '2026-12-07T01:37:43.750Z'
 tags:
   - sdk-generated
 editor: markdown
