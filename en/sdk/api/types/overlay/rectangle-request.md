@@ -2,7 +2,7 @@
 title: Overlay::RectangleRequest
 description: Describes the rectangle outline that the plugin passes to drawRectangle.
 published: true
-date: '2026-12-07T01:02:36.435Z'
+date: '2026-12-07T01:38:07.180Z'
 tags:
   - sdk-generated
 editor: markdown
