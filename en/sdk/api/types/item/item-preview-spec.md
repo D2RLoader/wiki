@@ -4,7 +4,7 @@ description: >-
   Describes a temporary display item for getItemPreviewTooltip. The plugin fills
   this structure.
 published: true
-date: '2026-12-07T01:01:44.404Z'
+date: '2026-12-07T01:37:54.689Z'
 tags:
   - sdk-generated
 editor: markdown
