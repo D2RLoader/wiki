@@ -4,14 +4,14 @@ description: >-
   Selects the game bytes to compare. The calling plugin supplies the address and
   the expected bytes.
 published: true
-date: '2026-12-06T23:08:38.671Z'
+date: '2026-12-07T01:00:56.867Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:38.671Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/diagnostics.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/diagnostics.h</span></div>
 
 <h2>Fields</h2>
 
