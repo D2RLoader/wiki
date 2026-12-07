@@ -2,7 +2,7 @@
 title: WidgetService.getToggleState
 description: Reads the state of a toggle widget.
 published: true
-date: '2026-12-07T01:00:21.104Z'
+date: '2026-12-07T01:37:31.340Z'
 tags:
   - sdk-generated
 editor: markdown
