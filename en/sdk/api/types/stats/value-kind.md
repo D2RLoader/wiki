@@ -2,7 +2,7 @@
 title: Stats::ValueKind
 description: Selects which value readUnitStat reads for one stat and layer.
 published: true
-date: '2026-12-07T01:03:03.975Z'
+date: '2026-12-07T01:38:15.643Z'
 tags:
   - sdk-generated
 editor: markdown
