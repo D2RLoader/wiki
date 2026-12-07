@@ -4,7 +4,7 @@ description: >-
   Stages an inline hook. It copies the request and expected bytes without
   changing game memory.
 published: true
-date: '2026-12-06T23:08:12.948Z'
+date: '2026-12-07T00:59:45.808Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T23:08:12.948Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/mutations/result">Result</a> stageInlineHook( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/mutations">TransactionHandle</a> transaction, <a class="d2rl-type" href="/en/sdk/api/types/mutations/inline-hook-request">const InlineHookRequest*</a> request, <a class="d2rl-type" href="/en/sdk/api/types/mutations">OperationHandle*</a> operation )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/mutations.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.3.0</span><span>D2RLPlugin/mutations.h</span></div>
 
-<p>While the plugin loads, this call must come from the thread that loads the plugin. A call from a different thread returns Unsupported. After commit succeeds, use getInlineHookOriginal to get a pointer that calls the original code.</p>
+<p>While the plugin loads, call it from the thread that loads the plugin. After commit succeeds, use getInlineHookOriginal to get a pointer that calls the original code.</p>
 
 <h2>Arguments</h2>
 
