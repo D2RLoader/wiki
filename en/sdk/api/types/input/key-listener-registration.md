@@ -2,7 +2,7 @@
 title: Input::KeyListenerRegistration
 description: Describes a key listener that the plugin registers while it loads.
 published: true
-date: '2026-12-07T01:01:22.269Z'
+date: '2026-12-07T01:37:49.094Z'
 tags:
   - sdk-generated
 editor: markdown
