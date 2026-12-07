@@ -2,7 +2,7 @@
 title: InventoryService.getEquippedItem
 description: Gets the handle of the item equipped at a player's body location.
 published: true
-date: '2026-12-07T00:59:29.046Z'
+date: '2026-12-07T01:37:15.902Z'
 tags:
   - sdk-generated
 editor: markdown
