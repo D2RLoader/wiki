@@ -4,7 +4,7 @@ description: >-
   Describes a file to register from memory. The plugin fills this structure
   before calling registerResource.
 published: true
-date: '2026-12-07T01:02:50.120Z'
+date: '2026-12-07T01:38:11.468Z'
 tags:
   - sdk-generated
 editor: markdown
