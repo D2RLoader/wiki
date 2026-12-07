@@ -2,7 +2,7 @@
 title: Types of custom_tables.h
 description: 'The types of D2RLPlugin/custom_tables.h: 3 structs, 4 enums, 1 handle.'
 published: true
-date: '2026-12-06T23:08:36.224Z'
+date: '2026-12-07T01:00:50.531Z'
 tags:
   - sdk-generated
 editor: markdown
