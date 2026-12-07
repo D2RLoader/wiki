@@ -4,7 +4,7 @@ description: >-
   Creates the plugin config file if it is missing. It leaves an existing file
   unchanged.
 published: true
-date: '2026-12-07T00:59:00.355Z'
+date: '2026-12-07T01:37:06.966Z'
 tags:
   - sdk-generated
 editor: markdown
