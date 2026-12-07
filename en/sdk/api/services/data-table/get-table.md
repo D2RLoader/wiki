@@ -2,7 +2,7 @@
 title: DataTableService.getTable
 description: Gets a read-only view of an active compiled Excel table.
 published: true
-date: '2026-12-07T00:59:15.239Z'
+date: '2026-12-07T01:37:11.826Z'
 tags:
   - sdk-generated
 editor: markdown
