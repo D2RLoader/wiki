@@ -4,7 +4,7 @@ description: >-
   Checks whether a player can spend points to raise a skill. It does not spend
   points.
 published: true
-date: '2026-12-06T23:08:03.388Z'
+date: '2026-12-07T00:59:19.395Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:03.388Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/game-rules/result">Result</a> canAllocateSkill( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/handles">PlayerHandle</a> player, <span class="d2rl-type">uint32_t</span> skillId, <span class="d2rl-type">bool*</span> allowed )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/game_rules.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/game_rules.h</span></div>
 
 <p>The check uses the player's class, skill prerequisites, and attribute requirements. It checks the base skill level against maxlvl in Skills.txt, or 20 if maxlvl is zero. The cost is one point unless the skill has a skpoints formula. The formula uses the current effective skill level. A negative cost does not allow allocation.</p>
 
