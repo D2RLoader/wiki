@@ -4,7 +4,7 @@ description: >-
   Sends an event from the calling plugin to matching subscribers in the same
   process.
 published: true
-date: '2026-12-06T23:08:19.520Z'
+date: '2026-12-07T01:00:06.079Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T23:08:19.520Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/plugin-communication/result">Result</a> publishEvent( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/plugin-communication/publish-event-request">const PublishEventRequest*</a> request )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>After load</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>After load</span><span>API v0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
 
-<p>D2RLoader copies the data before calling subscribers on the calling thread. The event view and its pointers are valid only during the callback. A fault in one callback does not cancel delivery to other subscribers.</p>
+<p>D2RLoader copies the data, then calls the subscribers on the calling thread before the function returns. The event view and its pointers are valid only during the callback. A fault in one callback does not stop delivery to the other subscribers.</p>
 
 <h2>Arguments</h2>
 
