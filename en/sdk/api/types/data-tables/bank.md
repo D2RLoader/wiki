@@ -4,7 +4,7 @@ description: >-
   Selects the game version's data table bank. The plugin supplies one bank for
   each query.
 published: true
-date: '2026-12-07T01:00:54.081Z'
+date: '2026-12-07T01:37:42.212Z'
 tags:
   - sdk-generated
 editor: markdown
