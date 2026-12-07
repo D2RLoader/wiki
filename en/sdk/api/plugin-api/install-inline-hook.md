@@ -4,7 +4,7 @@ description: >-
   Installs an inline hook in the loaded D2R.exe image after checking the current
   bytes.
 published: true
-date: '2026-12-06T22:22:18.427Z'
+date: '2026-12-07T00:59:00.787Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T22:22:18.427Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">bool</span> installInlineHook( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> ctx, <a class="d2rl-type" href="/en/sdk/api/types/hooks/inline-hook-registration">const InlineHookRegistration*</a> hook )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/context.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/context.h</span></div>
 
 <p>The plugin must opt in with PluginFlags::NativeHooks. During loading, call from the plugin's load callback. The hook runs where the game calls the hooked code. D2RLoader removes tracked hooks during plugin shutdown.</p>
 
