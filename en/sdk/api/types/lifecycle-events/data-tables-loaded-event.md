@@ -4,14 +4,14 @@ description: >-
   Reports a completed data-table load. D2RLoader fills this structure for the
   listener. The event pointer is valid only until the listener returns.
 published: true
-date: '2026-12-06T23:08:58.399Z'
+date: '2026-12-07T01:02:01.299Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:58.399Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
 
 <h2>Fields</h2>
 
