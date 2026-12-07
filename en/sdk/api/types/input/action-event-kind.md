@@ -4,7 +4,7 @@ description: >-
   Describes a change in the pressed state of an action binding. D2RLoader sets
   it for the action callback.
 published: true
-date: '2026-12-07T01:01:17.151Z'
+date: '2026-12-07T01:37:47.949Z'
 tags:
   - sdk-generated
 editor: markdown
