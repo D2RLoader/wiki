@@ -2,7 +2,7 @@
 title: Items::SeedMode
 description: Selects where D2RLoader obtains the seeds for item creation.
 published: true
-date: '2026-12-07T01:01:48.315Z'
+date: '2026-12-07T01:37:55.721Z'
 tags:
   - sdk-generated
 editor: markdown
