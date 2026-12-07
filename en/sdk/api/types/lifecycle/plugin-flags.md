@@ -4,7 +4,7 @@ description: >-
   Declares the plugin's role and optional flags. The plugin sets these values in
   PluginInfo.
 published: true
-date: '2026-12-07T01:01:57.105Z'
+date: '2026-12-07T01:37:57.957Z'
 tags:
   - sdk-generated
 editor: markdown
