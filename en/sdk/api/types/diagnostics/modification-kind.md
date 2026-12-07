@@ -2,14 +2,14 @@
 title: Diagnostics::ModificationKind
 description: Identifies the kind of plugin change that D2RLoader records for a range.
 published: true
-date: '2026-12-06T23:08:38.947Z'
+date: '2026-12-07T01:00:57.649Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:38.947Z'
 ---
 
-<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/diagnostics.h</span></div>
+<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/diagnostics.h</span></div>
 
 <h2>Values</h2>
 
