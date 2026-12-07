@@ -4,7 +4,7 @@ description: >-
   Chooses whether to replace a Herald when the host processes a queued Herald
   spawn. The host also calls it for HeraldReplacement tests.
 published: true
-date: '2026-12-06T23:08:40.705Z'
+date: '2026-12-07T01:01:03.012Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T23:08:40.705Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/encounters/result">Result</a> Encounters::DecideHeraldFn( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/encounters/herald-request">const HeraldRequest*</a> request, <a class="d2rl-type" href="/en/sdk/api/types/encounters/herald-decision">HeraldDecision*</a> decision, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/encounters.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/encounters.h</span></div>
 
-<p>To decline, keep flags zero. In that case a natural spawn uses the original choice and a forced spawn fails. A result that is not Success also declines. D2RLoader then ignores the contents of the decision. D2RLoader does not check the calling thread on the queued spawn path.</p>
+<p>To decline, keep flags zero or return a result that is not Success. A natural spawn then uses the original choice, and a forced spawn fails.</p>
 
 <h2>Arguments</h2>
 
