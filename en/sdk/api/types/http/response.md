@@ -4,14 +4,14 @@ description: >-
   Holds the transport result and any HTTP response data. D2RLoader fills this
   structure for the response callback.
 published: true
-date: '2026-12-06T23:08:43.874Z'
+date: '2026-12-07T01:01:13.947Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:43.874Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/http.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/http.h</span></div>
 
 <p>The response, its header array and strings, and its body are valid only during the callback.</p>
 
