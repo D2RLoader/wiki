@@ -4,14 +4,14 @@ description: >-
   Reports the result of a NetworkService call. A successful send does not
   confirm delivery to a callback.
 published: true
-date: '2026-12-06T23:09:05.638Z'
+date: '2026-12-07T01:02:25.123Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:05.638Z'
 ---
 
-<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/network.h</span></div>
 
 <h2>Values</h2>
 
@@ -32,8 +32,8 @@ dateCreated: '2026-12-06T23:09:05.638Z'
 <tr><td><span class="d2rl-type">WrongRole</span></td><td>13</td><td>The current game session does not have the host role that the operation requires.</td></tr>
 <tr><td><span class="d2rl-type">Incompatible</span></td><td>14</td><td>The operation is incompatible. The current NetworkService does not return this value. A channel token mismatch is reported as RejectionReason::Incompatible instead.</td></tr>
 <tr><td><span class="d2rl-type">RateLimited</span></td><td>15</td><td>The message would exceed the channel's message count or byte limit.</td></tr>
-<tr><td><span class="d2rl-type">LimitReached</span></td><td>16</td><td>An observer or wrapper registration would exceed a limit. observeClientCommands checks MaxClientCommandObserversPerPlugin and MaxClientCommandObservers. observeServerCommands checks MaxServerCommandObserversPerPlugin and MaxServerCommandObservers. wrapClientCommand checks MaxClientCommandWrappersPerOpcode and MaxClientCommandWrappers. wrapServerCommand checks MaxServerCommandWrappersPerOpcode and MaxServerCommandWrappers. wrapOutgoingClientCommand checks MaxOutgoingClientCommandWrappersPerOpcode and MaxOutgoingClientCommandWrappers. <span class="d2rl-since">Since SDK 0.4.0</span></td></tr>
-<tr><td><span class="d2rl-type">AlreadyRegistered</span></td><td>17</td><td>The plugin already has a wrapper of this kind for the opcode. Remove it before registering a replacement. This applies to wrapClientCommand, wrapServerCommand, and wrapOutgoingClientCommand. <span class="d2rl-since">Since SDK 0.4.0</span></td></tr>
+<tr><td><span class="d2rl-type">LimitReached</span></td><td>16</td><td>An observer or wrapper registration would exceed a limit. observeClientCommands checks MaxClientCommandObserversPerPlugin and MaxClientCommandObservers. observeServerCommands checks MaxServerCommandObserversPerPlugin and MaxServerCommandObservers. wrapClientCommand checks MaxClientCommandWrappersPerOpcode and MaxClientCommandWrappers. wrapServerCommand checks MaxServerCommandWrappersPerOpcode and MaxServerCommandWrappers. wrapOutgoingClientCommand checks MaxOutgoingClientCommandWrappersPerOpcode and MaxOutgoingClientCommandWrappers. <span class="d2rl-since">API v0.4.0</span></td></tr>
+<tr><td><span class="d2rl-type">AlreadyRegistered</span></td><td>17</td><td>The plugin already has a wrapper of this kind for the opcode. Remove it before registering a replacement. This applies to wrapClientCommand, wrapServerCommand, and wrapOutgoingClientCommand. <span class="d2rl-since">API v0.4.0</span></td></tr>
 </tbody></table>
 
 <h2>Used by</h2>
