@@ -4,7 +4,7 @@ description: >-
   Removes an outgoing client command wrapper and waits for its callback to
   finish if it runs on another thread.
 published: true
-date: '2026-12-07T00:59:53.178Z'
+date: '2026-12-07T01:37:23.006Z'
 tags:
   - sdk-generated
 editor: markdown
