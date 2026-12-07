@@ -4,7 +4,7 @@ description: >-
   Builds a read-only tooltip snapshot for a live item of the local player or its
   stash. It shows item values regardless of Ctrl or controller input.
 published: true
-date: '2026-12-07T00:59:37.468Z'
+date: '2026-12-07T01:37:18.422Z'
 tags:
   - sdk-generated
 editor: markdown
