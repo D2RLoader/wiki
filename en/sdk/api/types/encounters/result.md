@@ -4,7 +4,7 @@ description: >-
   Reports the outcome of an encounter service call or a provider callback. The
   service call or callback supplies the value.
 published: true
-date: '2026-12-07T01:01:05.387Z'
+date: '2026-12-07T01:37:45.400Z'
 tags:
   - sdk-generated
 editor: markdown
