@@ -2,7 +2,7 @@
 title: Network::ClientMessageCallback
 description: Receives a plugin message from the host at the client end of a channel.
 published: true
-date: '2026-12-06T23:09:04.020Z'
+date: '2026-12-07T01:02:19.965Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:09:04.020Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">void</span> Network::ClientMessageCallback( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/network">ChannelHandle</a> channel, <span class="d2rl-type">uint16_t</span> messageId, <span class="d2rl-type">const void*</span> data, <span class="d2rl-type">uint32_t</span> size, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Called on the UI or game thread</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Called on the UI or game thread</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/network.h</span></div>
 
 <p>For an in-process peer, D2RLoader can call this function before sendToClient returns, on the same thread. This includes a host that connected to itself with connectToHost. D2RLoader does not check the calling thread. For a remote host, D2RLoader calls it while the client processes queued messages.</p>
 
