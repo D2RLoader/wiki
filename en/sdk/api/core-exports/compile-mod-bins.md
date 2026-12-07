@@ -4,7 +4,7 @@ description: >-
   Compiles the Excel TXT tables of a mod to BIN files in its folder-style .mpq.
   It unloads and loads the game data tables.
 published: true
-date: '2026-12-07T01:03:10.219Z'
+date: '2026-12-07T01:38:17.966Z'
 tags:
   - sdk-generated
 editor: markdown
