@@ -4,7 +4,7 @@ description: >-
   Describes the aura choices for a unique monster with Aura Enchanted. D2RLoader
   fills it for decideAura.
 published: true
-date: '2026-12-07T01:01:00.468Z'
+date: '2026-12-07T01:37:44.103Z'
 tags:
   - sdk-generated
 editor: markdown
