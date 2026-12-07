@@ -4,7 +4,7 @@ description: >-
   Releases a handle from acquireService. Release the handle only after the last
   call through the table finishes.
 published: true
-date: '2026-12-07T01:00:06.878Z'
+date: '2026-12-07T01:37:26.963Z'
 tags:
   - sdk-generated
 editor: markdown
