@@ -4,7 +4,7 @@ description: >-
   Adds a wrapper to one client command on the host. The wrapper can run the next
   layer or stop the command.
 published: true
-date: '2026-12-07T00:59:54.037Z'
+date: '2026-12-07T01:37:23.268Z'
 tags:
   - sdk-generated
 editor: markdown
