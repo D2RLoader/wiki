@@ -2,7 +2,7 @@
 title: Overlay::ClipRequest
 description: Describes the clip rectangle that the plugin passes to pushClip.
 published: true
-date: '2026-12-07T01:02:31.641Z'
+date: '2026-12-07T01:38:05.941Z'
 tags:
   - sdk-generated
 editor: markdown
