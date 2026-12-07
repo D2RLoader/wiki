@@ -2,14 +2,14 @@
 title: Panels::ControllerRouteRegistration
 description: Describes a controller UI switcher tab that the plugin registers during load.
 published: true
-date: '2026-12-06T23:09:10.611Z'
+date: '2026-12-07T01:02:40.686Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:10.611Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/panels.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/panels.h</span></div>
 
 <p>All plugins together can register at most eight routes.</p>
 
