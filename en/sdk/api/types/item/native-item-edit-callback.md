@@ -4,7 +4,7 @@ description: >-
   Gives the plugin temporary access to the game's server item unit during
   editNativeItem.
 published: true
-date: '2026-12-06T23:08:53.968Z'
+date: '2026-12-07T01:01:46.128Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:53.968Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">void</span> Items::NativeItemEditCallback( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <span class="d2rl-type">void*</span> nativeItem, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the calling thread</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the calling thread</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/item.h</span></div>
 
 <p>The call runs synchronously on the game thread and requires PluginFlags::NativeHooks. D2RLoader does not validate or publish changes that the callback makes to the unit.</p>
 
