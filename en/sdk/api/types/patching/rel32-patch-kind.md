@@ -2,7 +2,7 @@
 title: Rel32PatchKind
 description: Selects the instruction that a plugin asks patchRel32 to write.
 published: true
-date: '2026-12-07T01:02:44.759Z'
+date: '2026-12-07T01:38:09.784Z'
 tags:
   - sdk-generated
 editor: markdown
