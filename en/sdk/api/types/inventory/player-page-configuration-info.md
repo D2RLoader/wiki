@@ -4,7 +4,7 @@ description: >-
   Holds the grid details that D2RLoader returns from
   getPlayerPageConfigurationInfo. The plugin supplies the buffer.
 published: true
-date: '2026-12-07T01:01:31.258Z'
+date: '2026-12-07T01:37:51.390Z'
 tags:
   - sdk-generated
 editor: markdown
