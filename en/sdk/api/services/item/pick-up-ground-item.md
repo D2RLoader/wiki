@@ -4,7 +4,7 @@ description: >-
   Picks up one ground item for a player. D2R moves it and sends the same item
   packets as for a click.
 published: true
-date: '2026-12-07T00:59:37.857Z'
+date: '2026-12-07T01:37:18.543Z'
 tags:
   - sdk-generated
 editor: markdown
