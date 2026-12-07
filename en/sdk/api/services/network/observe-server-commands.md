@@ -4,7 +4,7 @@ description: >-
   Registers a read-only observer for selected server commands on the game
   client.
 published: true
-date: '2026-12-06T23:08:14.102Z'
+date: '2026-12-07T00:59:49.179Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,11 @@ dateCreated: '2026-12-06T23:08:14.102Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/network/result">Result</a> observeServerCommands( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/network/server-command-observer-registration">const ServerCommandObserverRegistration*</a> registration, <a class="d2rl-type" href="/en/sdk/api/types/network">ServerCommandObserverHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/network.h</span></div>
 
-<p>The client's game thread calls observers in registration order after command handling and statistics. The event can also report a dropped or ignored command. An empty native handler can have owner D2RLoader. A dedicated host gets no events. A local game has a client. The event and its bytes are valid only during the callback. Return quickly. D2RLoader removes the observer when the plugin unloads. Older V1 tables may omit this member. Use HasNetworkServiceField with NetworkServiceObserveServerCommandsFieldEnd.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasNetworkServiceField(service, NetworkServiceObserveServerCommandsFieldEnd)</code> is true.</p>
+
+<p>The client's game thread calls observers in registration order after command handling and statistics. The event can also report a dropped or ignored command, and an empty native handler can have owner D2RLoader. A local game has a client, but a dedicated host gets no events. The event and its bytes are valid only during the callback. Return quickly. D2RLoader removes the observer when the plugin unloads.</p>
 
 <h2>Arguments</h2>
 
