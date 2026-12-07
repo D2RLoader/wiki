@@ -4,14 +4,14 @@ description: >-
   Registers a listener for one or all effect handlers. The plugin fills this
   structure for registerItemEffectListener.
 published: true
-date: '2026-12-06T23:08:30.583Z'
+date: '2026-12-07T01:00:37.224Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:30.583Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <h2>Fields</h2>
 
