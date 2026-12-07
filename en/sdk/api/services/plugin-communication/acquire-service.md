@@ -4,7 +4,7 @@ description: >-
   Acquires a function table from another plugin by provider plugin ID and
   service name.
 published: true
-date: '2026-12-06T23:08:19.367Z'
+date: '2026-12-07T01:00:05.686Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T23:08:19.367Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/plugin-communication/result">Result</a> acquireService( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/plugin-communication/acquire-service-request">const AcquireServiceRequest*</a> request, <a class="d2rl-type" href="/en/sdk/api/types/plugin-communication/acquired-service">AcquiredService*</a> acquired )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
 
-<p>Keep the handle until the last call through the table finishes. Providers must keep higher versions compatible with older callers. Add fields at the end and use a new name for a breaking change.</p>
+<p>Keep the handle until the last call through the table finishes. While the handle is held, the consumer unloads before the provider.</p>
 
 <h2>Arguments</h2>
 
