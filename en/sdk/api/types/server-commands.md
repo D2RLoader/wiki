@@ -2,7 +2,7 @@
 title: Types of server_commands.h
 description: 'The types of D2RLPlugin/server_commands.h: 4 structs.'
 published: true
-date: '2026-12-06T23:09:14.457Z'
+date: '2026-12-07T01:02:50.880Z'
 tags:
   - sdk-generated
 editor: markdown
