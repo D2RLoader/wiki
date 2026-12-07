@@ -2,7 +2,7 @@
 title: NetworkService.unregisterChannel
 description: Removes a channel and closes its connections.
 published: true
-date: '2026-12-06T23:08:14.974Z'
+date: '2026-12-07T00:59:52.322Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,11 +11,11 @@ dateCreated: '2026-12-06T23:08:14.974Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/network/result">Result</a> unregisterChannel( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/network">ChannelHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/network.h</span></div>
 
-<p>When called outside a network callback, this waits for calls to the channel's callbacks to finish. Do not hold a lock that a callback needs. From inside a network callback, removal does not wait. D2RLoader attempts to notify remote peers. Success does not confirm that they received the notice.</p>
+<p>Outside a network callback, the call waits for running calls to the channel's callbacks to finish, so do not hold a lock that a callback needs. Inside a network callback, the removal does not wait. D2RLoader tries to notify remote peers, and Success does not confirm that they received the notice.</p>
 
-<p>Call on the UI thread or the game thread. D2RLoader does not check the calling thread. The notice uses the packet functions of the game. They have no lock, and the game may end the process when a different thread calls them.</p>
+<p>D2RLoader does not check the calling thread. The notice uses the packet functions of the game, which have no lock. The game may end the process when another thread calls them.</p>
 
 <h2>Arguments</h2>
 
