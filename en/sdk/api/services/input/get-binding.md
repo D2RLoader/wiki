@@ -2,7 +2,7 @@
 title: InputService.getBinding
 description: Reads the current binding in one slot of an action that the plugin registered.
 published: true
-date: '2026-12-07T00:59:23.802Z'
+date: '2026-12-07T01:37:14.348Z'
 tags:
   - sdk-generated
 editor: markdown
