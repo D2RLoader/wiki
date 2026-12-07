@@ -2,7 +2,7 @@
 title: InputService.unregisterAction
 description: Removes an action that the plugin registered.
 published: true
-date: '2026-12-07T00:59:25.011Z'
+date: '2026-12-07T01:37:14.695Z'
 tags:
   - sdk-generated
 editor: markdown
