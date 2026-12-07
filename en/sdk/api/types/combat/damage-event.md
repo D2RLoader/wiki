@@ -5,7 +5,7 @@ description: >-
   resistance step, including any absorb that the step applies, and before the
   game adds the components to the total damage.
 published: true
-date: '2026-12-07T01:00:34.879Z'
+date: '2026-12-07T01:37:35.486Z'
 tags:
   - sdk-generated
 editor: markdown
