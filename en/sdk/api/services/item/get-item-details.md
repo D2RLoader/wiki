@@ -5,7 +5,7 @@ description: >-
   own magic stat lists. Entries can repeat a stat ID and layer. They are not the
   item's final stat totals.
 published: true
-date: '2026-12-06T23:08:09.576Z'
+date: '2026-12-07T00:59:36.287Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -14,9 +14,11 @@ dateCreated: '2026-12-06T23:08:09.576Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/item/result">Result</a> getItemDetails( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/handles">ItemHandle</a> item, <a class="d2rl-type" href="/en/sdk/api/types/item/item-details">ItemDetails*</a> details, <a class="d2rl-type" href="/en/sdk/api/types/item/item-stat-value">ItemStatValue*</a> stats, <span class="d2rl-type">uint32_t</span> capacity )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>After load</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>After load</span><span>API v0.4.0</span><span>D2RLPlugin/item.h</span></div>
 
-<p>Pass null stats and zero capacity to read statCount first. The item can change before the next call. Check ItemServiceDetailsFieldEnd before calling this optional member.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasItemServiceField(service, ItemServiceDetailsFieldEnd)</code> is true.</p>
+
+<p>Pass null stats and zero capacity to read statCount first. The item can change before the next call.</p>
 
 <h2>Arguments</h2>
 
