@@ -2,7 +2,7 @@
 title: SharedEvents::ItemTooltipPosition
 description: Selects the visual position of an item tooltip addition.
 published: true
-date: '2026-12-07T01:02:59.384Z'
+date: '2026-12-07T01:38:14.255Z'
 tags:
   - sdk-generated
 editor: markdown
