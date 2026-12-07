@@ -4,7 +4,7 @@ description: >-
   Describes a server command before the next client-side layer runs. D2RLoader
   builds the request on the stack.
 published: true
-date: '2026-12-07T01:02:29.225Z'
+date: '2026-12-07T01:38:05.347Z'
 tags:
   - sdk-generated
 editor: markdown
