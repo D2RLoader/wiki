@@ -4,7 +4,7 @@ description: >-
   Describes the lifetime of a resource registration. D2RLoader reports the state
   in RegistrationInfo.
 published: true
-date: '2026-12-07T01:02:49.741Z'
+date: '2026-12-07T01:38:11.349Z'
 tags:
   - sdk-generated
 editor: markdown
