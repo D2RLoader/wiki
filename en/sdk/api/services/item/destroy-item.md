@@ -4,7 +4,7 @@ description: >-
   Destroys a whole item associated with the player. It accepts stored items,
   cursor items, and ground items.
 published: true
-date: '2026-12-06T23:08:08.883Z'
+date: '2026-12-07T00:59:34.255Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:08.883Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/item/result">Result</a> destroyItem( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/handles">PlayerHandle</a> player, <a class="d2rl-type" href="/en/sdk/api/types/handles">ItemHandle</a> item, <a class="d2rl-type" href="/en/sdk/api/types/item/socketed-item-policy">SocketedItemPolicy</a> socketedItemPolicy )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/item.h</span></div>
 
 <p>For a ground item, use a handle associated with the player, such as one returned by createItem for that player.</p>
 
