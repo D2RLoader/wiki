@@ -4,7 +4,7 @@ description: >-
   Registers a listener for the creation of a new character. Loading an existing
   character does not send this event.
 published: true
-date: '2026-12-07T00:59:39.039Z'
+date: '2026-12-07T01:37:18.908Z'
 tags:
   - sdk-generated
 editor: markdown
