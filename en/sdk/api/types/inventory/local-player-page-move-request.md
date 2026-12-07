@@ -4,7 +4,7 @@ description: >-
   Describes one move between the cursor and a custom player page. The plugin
   fills this structure.
 published: true
-date: '2026-12-07T01:01:28.146Z'
+date: '2026-12-07T01:37:50.606Z'
 tags:
   - sdk-generated
 editor: markdown
