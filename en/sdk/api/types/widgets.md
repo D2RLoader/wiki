@@ -2,7 +2,7 @@
 title: Types of widgets.h
 description: 'The types of D2RLPlugin/widgets.h: 4 structs, 2 enums, 1 handle.'
 published: true
-date: '2026-12-07T01:03:05.485Z'
+date: '2026-12-07T01:38:16.082Z'
 tags:
   - sdk-generated
 editor: markdown
