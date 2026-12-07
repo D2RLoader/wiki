@@ -2,7 +2,7 @@
 title: CombatService.registerCrushingBlowListener
 description: Registers a listener that can change how much life Crushing Blow removes.
 published: true
-date: '2026-12-06T22:23:21.315Z'
+date: '2026-12-07T00:59:08.443Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,11 +11,11 @@ dateCreated: '2026-12-06T22:23:21.315Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/combat/result">Result</a> registerCrushingBlowListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/combat/crushing-blow-listener">const CrushingBlowListener*</a> listener, <a class="d2rl-type" href="/en/sdk/api/types/combat">ListenerHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <p>This covers the item stat, Mirrored Blades, and native calls to the shared Crushing Blow function. Set damage in 8.8 fixed-point units. A value of 256 removes one hit point. Negative damage counts as zero. Zero cancels the proc. Changing nonzero damage to zero also stops the remaining listeners.</p>
 
-<p>Combat callbacks run on the host's game thread, including in single-player and on a headless server. Higher priority runs first. Equal priority runs in registration order. Each listener sees earlier accepted changes. D2RLoader ignores changes from a callback that faults and logs the fault. Game and unit pointers are valid only during the callback. Do not free units or start a new effect on the same target from the callback. A registration made during load starts after load succeeds. D2RLoader removes it when the plugin unloads.</p>
+<p>Callbacks run on the game thread of the host, also in single-player and on a headless server. Higher priority runs first, and equal priority runs in registration order. Each listener sees the accepted changes of earlier listeners. D2RLoader logs a callback that faults and ignores its changes. Game and unit pointers are valid only during the callback. Do not free units or start a new effect on the same target from the callback. A registration made during load starts after load succeeds. D2RLoader removes the listener when the plugin unloads.</p>
 
 <h2>Arguments</h2>
 
