@@ -4,14 +4,14 @@ description: >-
   Registers a listener for Crushing Blow from any source. The plugin fills it
   for registerCrushingBlowListener.
 published: true
-date: '2026-12-06T23:08:29.441Z'
+date: '2026-12-07T01:00:34.102Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:29.441Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <h2>Fields</h2>
 
