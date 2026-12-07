@@ -4,7 +4,7 @@ description: >-
   Reports the outcome of a WidgetService call. D2RLoader returns one of these
   values.
 published: true
-date: '2026-12-07T01:03:06.657Z'
+date: '2026-12-07T01:38:16.420Z'
 tags:
   - sdk-generated
 editor: markdown
