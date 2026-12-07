@@ -4,7 +4,7 @@ description: >-
   Registers a listener that can change the cost of a player's skill during Check
   and Payment.
 published: true
-date: '2026-12-06T22:23:27.041Z'
+date: '2026-12-07T00:59:10.455Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T22:23:27.041Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/combat/result">Result</a> registerSkillCostListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/combat/skill-cost-listener">const SkillCostListener*</a> listener, <a class="d2rl-type" href="/en/sdk/api/types/combat">ListenerHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <p>Set resourceStat to 6 for life or 8 for mana. Set cost in 8.8 fixed-point units, where 256 is one point. Use the same rule in Check and Payment. A life cost must leave life above zero unless Blood Mana applies. In Payment, set action to Handled if the plugin pays the cost. This stops the remaining listeners and skips the game's payment. Check ignores action. Charged item skills send no cost event. The client uses its own cost checks for the skill display. If the plugin moves a cost from mana to life, it must also handle the display.</p>
 
