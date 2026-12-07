@@ -4,7 +4,7 @@ description: >-
   The types of D2RLPlugin/inventory.h: 10 structs, 9 enums, 2 callback types, 1
   handle.
 published: true
-date: '2026-12-07T01:01:23.708Z'
+date: '2026-12-07T01:37:49.436Z'
 tags:
   - sdk-generated
 editor: markdown
