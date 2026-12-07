@@ -4,7 +4,7 @@ description: >-
   Identifies optional operations that D2RLoader advertises in
   ItemService::capabilities.
 published: true
-date: '2026-12-07T01:01:45.257Z'
+date: '2026-12-07T01:37:54.919Z'
 tags:
   - sdk-generated
 editor: markdown
