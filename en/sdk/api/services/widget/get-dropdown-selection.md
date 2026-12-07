@@ -2,7 +2,7 @@
 title: WidgetService.getDropdownSelection
 description: Reads the zero-based state index of a DropdownListWidget.
 published: true
-date: '2026-12-07T01:00:19.477Z'
+date: '2026-12-07T01:37:30.861Z'
 tags:
   - sdk-generated
 editor: markdown
