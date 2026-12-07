@@ -4,14 +4,14 @@ description: >-
   Identifies the kind of unit in a unit identity. The unit values match D2R's
   native unit types.
 published: true
-date: '2026-12-06T23:09:00.011Z'
+date: '2026-12-07T01:02:07.013Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:00.011Z'
 ---
 
-<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>Native (D2R)</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
+<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>Native (D2R)</span><span>API v0.3.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
 
 <h2>Values</h2>
 
