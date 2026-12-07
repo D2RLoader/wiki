@@ -2,7 +2,7 @@
 title: Types of context.h
 description: 'The types of D2RLPlugin/context.h: 1 struct, 3 callback types.'
 published: true
-date: '2026-12-07T01:00:48.361Z'
+date: '2026-12-07T01:37:40.410Z'
 tags:
   - sdk-generated
 editor: markdown
