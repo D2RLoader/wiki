@@ -4,7 +4,7 @@ description: >-
   Gets the pointer that calls the original code for an inline hook. It is
   available only after commit succeeds.
 published: true
-date: '2026-12-07T00:59:44.999Z'
+date: '2026-12-07T01:37:20.701Z'
 tags:
   - sdk-generated
 editor: markdown
