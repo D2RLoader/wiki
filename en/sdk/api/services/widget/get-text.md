@@ -2,7 +2,7 @@
 title: WidgetService.getText
 description: Reads the label of a TextBoxWidget. It does not read an input box.
 published: true
-date: '2026-12-07T01:00:20.690Z'
+date: '2026-12-07T01:37:31.226Z'
 tags:
   - sdk-generated
 editor: markdown
