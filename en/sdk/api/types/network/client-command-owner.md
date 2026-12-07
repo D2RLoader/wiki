@@ -4,7 +4,7 @@ description: >-
   Identifies who handled an incoming client command, or who decided not to
   handle it.
 published: true
-date: '2026-12-07T01:02:18.087Z'
+date: '2026-12-07T01:38:02.599Z'
 tags:
   - sdk-generated
 editor: markdown
