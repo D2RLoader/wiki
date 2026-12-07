@@ -4,7 +4,7 @@ description: >-
   Lets a plugin choose the destination town during arrival processing on the
   game server thread.
 published: true
-date: '2026-12-06T23:08:42.484Z'
+date: '2026-12-07T01:01:08.670Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:42.484Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">void</span> GameRules::TownRuleCallback( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/game-rules/town-rule-event">TownRuleEvent*</a> event, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/game_rules.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>API v0.5.0</span><span>D2RLPlugin/game_rules.h</span></div>
 
 <p>D2RLoader runs the rules once per act during an arrival and reuses the choice for that act. Higher priorities run first. Rules with the same priority run in registration order. D2RLoader ignores edits from a callback that faults. Do not start game actions here.</p>
 
