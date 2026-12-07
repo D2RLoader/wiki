@@ -4,7 +4,7 @@ description: >-
   Moves part of a stored stack to an empty cursor. The source keeps its handle
   and saved identity.
 published: true
-date: '2026-12-07T00:59:38.251Z'
+date: '2026-12-07T01:37:18.668Z'
 tags:
   - sdk-generated
 editor: markdown
