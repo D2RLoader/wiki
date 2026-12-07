@@ -2,7 +2,7 @@
 title: WidgetService.setWidgetEnabled
 description: Enables or disables a widget.
 published: true
-date: '2026-12-07T01:00:26.529Z'
+date: '2026-12-07T01:37:32.898Z'
 tags:
   - sdk-generated
 editor: markdown
