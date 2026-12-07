@@ -4,7 +4,7 @@ description: >-
   The 6 functions of PluginCommunicationService, declared in
   D2RLPlugin/plugin_communication.h.
 published: true
-date: '2026-12-07T01:00:05.279Z'
+date: '2026-12-07T01:37:26.455Z'
 tags:
   - sdk-generated
 editor: markdown
