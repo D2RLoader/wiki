@@ -4,7 +4,7 @@ description: >-
   Describes a frame callback. The plugin fills this structure and registers it
   during plugin load.
 published: true
-date: '2026-12-07T01:02:31.215Z'
+date: '2026-12-07T01:38:05.826Z'
 tags:
   - sdk-generated
 editor: markdown
