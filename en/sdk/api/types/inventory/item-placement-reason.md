@@ -2,7 +2,7 @@
 title: Inventory::ItemPlacementReason
 description: Identifies why D2RLoader checks the item policy for a custom player page.
 published: true
-date: '2026-12-07T01:01:25.035Z'
+date: '2026-12-07T01:37:49.782Z'
 tags:
   - sdk-generated
 editor: markdown
