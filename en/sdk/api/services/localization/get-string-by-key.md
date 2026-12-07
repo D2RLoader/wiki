@@ -2,7 +2,7 @@
 title: LocalizationService.getStringByKey
 description: Copies the active UTF-8 text for a localization key.
 published: true
-date: '2026-12-06T23:08:11.945Z'
+date: '2026-12-07T00:59:43.012Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,9 @@ dateCreated: '2026-12-06T23:08:11.945Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/localization/result">Result</a> getStringByKey( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <span class="d2rl-type">const char*</span> key, <span class="d2rl-type">char*</span> output, <span class="d2rl-type">uint32_t</span> outputSize, <span class="d2rl-type">uint32_t*</span> requiredSize )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/localization.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/localization.h</span></div>
 
-<p>An unqualified key such as Title uses the namespace named by PluginInfo.id. Use d2r:strCancel for game text or d2rloader:D2RLoaderSettingsGeneral for loader text. When forceConsole is set and the controller platform has a suffix, the lookup tries that variant first. It uses the original key if there is no entry for the variant. Pass a null or small output buffer and a non-null requiredSize to get the required byte count.</p>
+<p>An unqualified key such as Title uses the namespace named by PluginInfo.id. Use d2r:strCancel for game text or d2rloader:D2RLoaderSettingsGeneral for loader text. When forceConsole is set and the controller platform has a suffix, the lookup tries that variant first and uses the original key if the variant has no entry. Pass a null or small output buffer and a non-null requiredSize to get the required byte count.</p>
 
 <h2>Arguments</h2>
 
