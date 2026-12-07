@@ -2,16 +2,16 @@
 title: Input::ActionRegistration
 description: Describes a keyboard action that the plugin registers while it loads.
 published: true
-date: '2026-12-06T23:08:44.925Z'
+date: '2026-12-07T01:01:17.773Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:44.925Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/input.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/input.h</span></div>
 
-<p>D2RLoader copies the text and callback fields before registration returns. New action presses use the normal in-game keyboard context. A focused input box in a TextEntry plugin panel suppresses new presses, but an already pressed action can still receive its release. D2RLoader uses saved player bindings in place of the supplied defaults.</p>
+<p>D2RLoader copies the text and callback fields before registration returns, and uses saved player bindings in place of the supplied defaults. New action presses use the normal in-game keyboard context. A focused input box in a TextEntry plugin panel suppresses new presses, but an already pressed action can still receive its release.</p>
 
 <h2>Fields</h2>
 
