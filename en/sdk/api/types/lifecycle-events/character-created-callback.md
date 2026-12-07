@@ -4,7 +4,7 @@ description: >-
   Receives a new character during server setup. D2RLoader does not send this
   event for a loaded character.
 published: true
-date: '2026-12-07T01:01:59.143Z'
+date: '2026-12-07T01:37:58.299Z'
 tags:
   - sdk-generated
 editor: markdown
