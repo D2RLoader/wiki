@@ -4,7 +4,7 @@ description: >-
   Selects the optional modifier for a keyboard binding. The Controls menu
   supports no modifier or exactly one.
 published: true
-date: '2026-12-07T01:01:22.715Z'
+date: '2026-12-07T01:37:49.216Z'
 tags:
   - sdk-generated
 editor: markdown
