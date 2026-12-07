@@ -2,7 +2,7 @@
 title: PluginApi.logWarn
 description: Writes a warning entry to the plugin log.
 published: true
-date: '2026-12-06T22:22:29.153Z'
+date: '2026-12-07T00:59:01.980Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T22:22:29.153Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">void</span> logWarn( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> ctx, <span class="d2rl-type">const char*</span> message )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/context.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/context.h</span></div>
 
 <h2>Arguments</h2>
 
