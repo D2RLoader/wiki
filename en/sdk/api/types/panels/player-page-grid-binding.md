@@ -5,14 +5,14 @@ description: >-
   page. The plugin fills this structure during load, while both registrations
   are staged.
 published: true
-date: '2026-12-06T23:09:11.180Z'
+date: '2026-12-07T01:02:42.367Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:11.180Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/panels.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/panels.h</span></div>
 
 <p>D2RLoader applies the binding whenever the panel opens. D2RLoader still owns the panel, page, and native widget.</p>
 
