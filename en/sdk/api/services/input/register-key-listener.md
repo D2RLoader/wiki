@@ -2,7 +2,7 @@
 title: InputService.registerKeyListener
 description: Registers a listener for key presses and releases on the local client.
 published: true
-date: '2026-12-07T00:59:24.589Z'
+date: '2026-12-07T01:37:14.574Z'
 tags:
   - sdk-generated
 editor: markdown
