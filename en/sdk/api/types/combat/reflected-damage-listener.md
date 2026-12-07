@@ -4,7 +4,7 @@ description: >-
   Registers a listener for damage that item stats return to an attacker. The
   plugin fills this structure for registerReflectedDamageListener.
 published: true
-date: '2026-12-07T01:00:40.803Z'
+date: '2026-12-07T01:37:37.989Z'
 tags:
   - sdk-generated
 editor: markdown
