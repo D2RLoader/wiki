@@ -2,14 +2,14 @@
 title: ClientCommands::SetChronicleCosmeticsCommand
 description: Requests that the host turn one Chronicle reward cosmetic on or off.
 published: true
-date: '2026-12-06T23:08:28.694Z'
+date: '2026-12-07T01:00:32.151Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:28.694Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/client_commands.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>API v0.4.0</span><span>D2RLPlugin/client_commands.h</span></div>
 
 <h2>Fields</h2>
 
