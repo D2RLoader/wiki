@@ -4,7 +4,7 @@ description: >-
   Describes a test encounter to spawn near the player. The plugin fills it
   before calling runTestSpawn.
 published: true
-date: '2026-12-07T01:01:06.308Z'
+date: '2026-12-07T01:37:45.639Z'
 tags:
   - sdk-generated
 editor: markdown
