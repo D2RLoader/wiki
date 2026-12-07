@@ -2,7 +2,7 @@
 title: ServiceQueryResult
 description: Reports the outcome of a service query. D2RLoader returns one of these values.
 published: true
-date: '2026-12-07T01:02:53.599Z'
+date: '2026-12-07T01:38:12.487Z'
 tags:
   - sdk-generated
 editor: markdown
