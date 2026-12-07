@@ -4,7 +4,7 @@ description: >-
   Holds a copy of a unit's identity. D2RLoader fills it from the game unit
   without exposing a pointer to that unit.
 published: true
-date: '2026-12-07T01:02:06.541Z'
+date: '2026-12-07T01:37:59.865Z'
 tags:
   - sdk-generated
 editor: markdown
