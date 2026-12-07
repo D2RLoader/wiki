@@ -2,7 +2,7 @@
 title: StatService.setUnitStat
 description: Sets the base value of one stat layer on a server unit.
 published: true
-date: '2026-12-06T23:08:22.609Z'
+date: '2026-12-07T01:00:15.006Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:08:22.609Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/stats/result">Result</a> setUnitStat( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <span class="d2rl-type">void*</span> unit, <span class="d2rl-type">uint32_t</span> statId, <span class="d2rl-type">uint32_t</span> layer, <span class="d2rl-type">int32_t</span> value )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/stats.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/stats.h</span></div>
 
 <p>The game updates the effective value and its dependent stats as it does for its own writes. Normal game rules apply to sending the change to clients and saving it with a character.</p>
 
