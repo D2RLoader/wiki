@@ -4,7 +4,7 @@ description: >-
   Reads the plugin config file as text. D2RLoader requires two consecutive reads
   to match.
 published: true
-date: '2026-12-07T00:59:04.402Z'
+date: '2026-12-07T01:37:08.396Z'
 tags:
   - sdk-generated
 editor: markdown
