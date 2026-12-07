@@ -4,7 +4,7 @@ description: >-
   Cancels a pending request owned by this plugin. A successful cancellation
   prevents its response callback.
 published: true
-date: '2026-12-07T00:59:22.637Z'
+date: '2026-12-07T01:37:13.986Z'
 tags:
   - sdk-generated
 editor: markdown
