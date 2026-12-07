@@ -5,7 +5,7 @@ description: >-
   flags, or cold duration. A later listener can restore damage that an earlier
   one set to zero.
 published: true
-date: '2026-12-07T01:00:40.026Z'
+date: '2026-12-07T01:37:37.684Z'
 tags:
   - sdk-generated
 editor: markdown
