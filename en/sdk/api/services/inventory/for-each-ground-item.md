@@ -4,7 +4,7 @@ description: >-
   Lists ground items in the rooms near a player. It searches the same rooms as a
   stock pickup click.
 published: true
-date: '2026-12-07T00:59:27.862Z'
+date: '2026-12-07T01:37:15.534Z'
 tags:
   - sdk-generated
 editor: markdown
