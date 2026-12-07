@@ -4,14 +4,14 @@ description: >-
   Describes one exact table bank. D2RLoader fills this structure when
   getTableInfo succeeds.
 published: true
-date: '2026-12-06T23:08:36.976Z'
+date: '2026-12-07T01:00:52.496Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:36.976Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/custom_tables.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/custom_tables.h</span></div>
 
 <p>D2RLoader owns the rows. Use copyRows to receive a copy when the bank is Ready.</p>
 
