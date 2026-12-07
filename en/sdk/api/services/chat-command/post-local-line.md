@@ -4,7 +4,7 @@ description: >-
   Posts one line to the local player's system chat from any plugin code. It
   sends no network packet.
 published: true
-date: '2026-12-07T00:59:06.438Z'
+date: '2026-12-07T01:37:09.025Z'
 tags:
   - sdk-generated
 editor: markdown
