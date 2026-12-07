@@ -5,7 +5,7 @@ description: >-
   these bits in ChildLayoutRegistration. Do not combine KeyboardMouseOnly and
   ControllerOnly.
 published: true
-date: '2026-12-07T01:02:38.784Z'
+date: '2026-12-07T01:38:07.884Z'
 tags:
   - sdk-generated
 editor: markdown
