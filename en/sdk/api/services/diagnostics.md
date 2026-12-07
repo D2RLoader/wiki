@@ -2,7 +2,7 @@
 title: DiagnosticsService
 description: The 3 functions of DiagnosticsService, declared in D2RLPlugin/diagnostics.h.
 published: true
-date: '2026-12-07T00:59:15.753Z'
+date: '2026-12-07T01:37:11.946Z'
 tags:
   - sdk-generated
 editor: markdown
