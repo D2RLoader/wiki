@@ -4,7 +4,7 @@ description: >-
   Describes an outgoing client command before the sender runs. D2RLoader builds
   the request on the stack for each wrapper.
 published: true
-date: '2026-12-07T01:02:23.176Z'
+date: '2026-12-07T01:38:03.914Z'
 tags:
   - sdk-generated
 editor: markdown
