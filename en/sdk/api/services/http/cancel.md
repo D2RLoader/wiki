@@ -4,7 +4,7 @@ description: >-
   Cancels a pending request owned by this plugin. A successful cancellation
   prevents its response callback.
 published: true
-date: '2026-12-06T23:08:04.525Z'
+date: '2026-12-07T00:59:22.637Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T23:08:04.525Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/http/result">Result</a> cancel( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/http">RequestHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/http.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/http.h</span></div>
 
-<p>The request stops counting toward the request limit when cancel succeeds. Plugin unload cancels pending requests and waits for response callbacks that already have access to the plugin.</p>
+<p>After a successful cancel, the request no longer counts toward the request limit. Plugin unload cancels the pending requests and waits for the response callbacks that already have access to the plugin.</p>
 
 <h2>Arguments</h2>
 
