@@ -5,7 +5,7 @@ description: >-
   before calling registerProvider. D2RLoader copies the callback pointers and
   userData. It does not keep a pointer to this structure.
 published: true
-date: '2026-12-07T01:01:04.902Z'
+date: '2026-12-07T01:37:45.284Z'
 tags:
   - sdk-generated
 editor: markdown
