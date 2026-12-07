@@ -4,7 +4,7 @@ description: >-
   Posts one line to the local player's system chat from any plugin code. It
   sends no network packet.
 published: true
-date: '2026-12-06T22:22:56.547Z'
+date: '2026-12-07T00:59:06.438Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,11 @@ dateCreated: '2026-12-06T22:22:56.547Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/chat-commands/result">Result</a> postLocalLine( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <span class="d2rl-type">const char*</span> text )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Any time</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/chat_commands.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Any time</span><span>API v0.5.0</span><span>D2RLPlugin/chat_commands.h</span></div>
 
-<p>Use this function for a message that does not answer a chat command, for example from a timer, a network message, or a task of the thread service. Only the local player sees the line. The function works on the UI thread only. On another thread, queue a UI task with ThreadService and call it there. D2RLoader does not keep a line for later. When the function does not return Success, the line is not shown. D2RLoader passes the text to the game unchanged. Check HasChatCommandServiceField with ChatCommandServicePostLocalLineFieldEnd before the call. D2RLoader 1.4.0 does not have this function.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasChatCommandServiceField(service, ChatCommandServicePostLocalLineFieldEnd)</code> is true.</p>
+
+<p>Use it for a message that does not answer a chat command, for example from a timer, a network message, or a thread service task. Only the local player sees the line. D2RLoader passes the text to the game unchanged and does not keep a line for later. From another thread, queue a UI task with ThreadService and post the line there.</p>
 
 <h2>Arguments</h2>
 
