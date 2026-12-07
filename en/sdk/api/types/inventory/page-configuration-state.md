@@ -2,7 +2,7 @@
 title: Inventory::PageConfigurationState
 description: Describes the state of the grid for a registered custom player page.
 published: true
-date: '2026-12-07T01:01:28.580Z'
+date: '2026-12-07T01:37:50.711Z'
 tags:
   - sdk-generated
 editor: markdown
