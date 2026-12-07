@@ -2,14 +2,14 @@
 title: Mutations::InlineHookRequest
 description: Describes an inline hook. The plugin fills this structure for stageInlineHook.
 published: true
-date: '2026-12-06T23:09:01.213Z'
+date: '2026-12-07T01:02:10.964Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:01.213Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/mutations.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/mutations.h</span></div>
 
 <p>The plugin must declare PluginFlags::NativeHooks. D2RLoader copies the expected bytes during staging. After commit succeeds, use getInlineHookOriginal for a function pointer that calls the original code.</p>
 
