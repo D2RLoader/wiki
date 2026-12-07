@@ -4,7 +4,7 @@ description: >-
   Runs one command in the D2RLoader console. Cheats are on while the command
   runs.
 published: true
-date: '2026-12-07T01:03:10.868Z'
+date: '2026-12-07T01:38:18.286Z'
 tags:
   - sdk-generated
 editor: markdown
