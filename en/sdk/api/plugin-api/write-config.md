@@ -4,7 +4,7 @@ description: >-
   Writes the full plugin config file. It replaces the contents of an existing
   file.
 published: true
-date: '2026-12-07T00:59:05.187Z'
+date: '2026-12-07T01:37:08.641Z'
 tags:
   - sdk-generated
 editor: markdown
