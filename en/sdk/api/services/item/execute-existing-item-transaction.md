@@ -4,7 +4,7 @@ description: >-
   Debits, edits, or moves items in one batch while keeping their handles and
   native identities.
 published: true
-date: '2026-12-07T00:59:35.462Z'
+date: '2026-12-07T01:37:17.829Z'
 tags:
   - sdk-generated
 editor: markdown
