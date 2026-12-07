@@ -2,7 +2,7 @@
 title: Overlay::TextRequest
 description: Describes the text that the plugin passes to drawText.
 published: true
-date: '2026-12-07T01:02:37.816Z'
+date: '2026-12-07T01:38:07.608Z'
 tags:
   - sdk-generated
 editor: markdown
