@@ -4,7 +4,7 @@ description: >-
   Describes a position in the overlay. Its origin is the top-left corner of the
   game window's client area. Both coordinates must be finite.
 published: true
-date: '2026-12-07T01:02:35.572Z'
+date: '2026-12-07T01:38:06.946Z'
 tags:
   - sdk-generated
 editor: markdown
