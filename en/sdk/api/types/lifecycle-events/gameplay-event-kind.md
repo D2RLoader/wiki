@@ -4,14 +4,14 @@ description: >-
   Selects one of the local gameplay events that D2RLoader observes on the
   client.
 published: true
-date: '2026-12-06T23:08:58.964Z'
+date: '2026-12-07T01:02:03.441Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:58.964Z'
 ---
 
-<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
+<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
 
 <h2>Values</h2>
 
@@ -24,7 +24,7 @@ dateCreated: '2026-12-06T23:08:58.964Z'
 <tr><td><span class="d2rl-type">PlayerResurrected</span></td><td>6</td><td>The local player changed from Death or Dead to another animation mode.</td></tr>
 <tr><td><span class="d2rl-type">PlayerLevelChanged</span></td><td>7</td><td>The local player's character level changed. The first known character level does not send an event.</td></tr>
 <tr><td><span class="d2rl-type">QuestCompleted</span></td><td>8</td><td>A quest's PrimaryGoalDone flag changed from zero to one. D2RLoader records existing completions when the local player becomes ready or the quest data first becomes available.</td></tr>
-<tr><td><span class="d2rl-type">TownChanged</span></td><td>9</td><td>Reports the initial town status or a change in town status. It follows the LevelChanged that caused it. Later area changes with the same town status do not send this event. <span class="d2rl-since">Since SDK 0.4.0</span></td></tr>
+<tr><td><span class="d2rl-type">TownChanged</span></td><td>9</td><td>Reports the initial town status or a change in town status. It follows the LevelChanged that caused it. Later area changes with the same town status do not send this event. <span class="d2rl-since">API v0.4.0</span></td></tr>
 </tbody></table>
 
 <h2>Used by</h2>
