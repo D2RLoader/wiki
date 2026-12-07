@@ -4,7 +4,7 @@ description: >-
   Selects what to do with items inserted into the sockets of an item that will
   be destroyed.
 published: true
-date: '2026-12-07T01:01:48.735Z'
+date: '2026-12-07T01:37:55.836Z'
 tags:
   - sdk-generated
 editor: markdown
