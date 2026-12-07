@@ -4,14 +4,14 @@ description: >-
   Holds the new stack and remaining quantity. The plugin supplies the buffer and
   D2RLoader fills it for splitStack.
 published: true
-date: '2026-12-06T23:08:55.157Z'
+date: '2026-12-07T01:01:49.620Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:55.157Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/item.h</span></div>
 
 <h2>Fields</h2>
 
