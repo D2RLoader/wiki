@@ -4,7 +4,7 @@ description: >-
   Moves an item between the cursor and a custom page of the local player on the
   game host.
 published: true
-date: '2026-12-06T23:08:06.347Z'
+date: '2026-12-07T00:59:27.463Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T23:08:06.347Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/inventory/result">Result</a> executeLocalPlayerMove( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/inventory">PageRegistrationHandle</a> handle, <a class="d2rl-type" href="/en/sdk/api/types/inventory/local-player-page-move-request">const LocalPlayerPageMoveRequest*</a> request )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
 
-<p>Call synchronously from a game-thread callback in a local or hosted game. D2RLoader does not check the calling thread, and its lock does not protect the inventory from other game code. A TCP/IP client must use the panel binding to send the move to the host. The loader finds the player on each call and handles native item sizes without exposing pointers. CursorToPage can put one overlapping item on the cursor as part of the move.</p>
+<p>Call it synchronously from a game-thread callback in a local or hosted game. D2RLoader does not check the calling thread, and its lock does not protect the inventory from other game code. A TCP/IP client must use the panel binding to send the move to the host. The loader finds the player on each call and handles native item sizes without exposing pointers. CursorToPage can put one overlapping item on the cursor as part of the move.</p>
 
 <h2>Arguments</h2>
 
