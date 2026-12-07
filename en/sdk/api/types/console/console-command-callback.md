@@ -4,7 +4,7 @@ description: >-
   Runs a registered console command. D2RLoader calls it only while the plugin is
   active.
 published: true
-date: '2026-12-06T23:08:33.772Z'
+date: '2026-12-07T01:00:45.953Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:33.772Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/console/console-command-result">ConsoleCommandResult</a> ConsoleCommandCallback( <span class="d2rl-type">D2R::Game::Client*</span> client, <a class="d2rl-type" href="/en/sdk/api/types/console/console-command-context">const ConsoleCommandContext*</a> command, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Called on the UI or game thread</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/console.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Called on the UI or game thread</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/console.h</span></div>
 
 <p>Local commands run on the UI thread. Commands that the host receives from a remote player run on the game thread.</p>
 
