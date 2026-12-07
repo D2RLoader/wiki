@@ -4,7 +4,7 @@ description: >-
   Holds the widget's own visibility, enabled state, and focus state. D2RLoader
   fills it in getWidgetState.
 published: true
-date: '2026-12-07T01:03:07.418Z'
+date: '2026-12-07T01:38:16.653Z'
 tags:
   - sdk-generated
 editor: markdown
