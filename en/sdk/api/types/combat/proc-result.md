@@ -2,7 +2,7 @@
 title: Combat::ProcResult
 description: Reports the stage or outcome of an item skill cast. D2RLoader sets this value.
 published: true
-date: '2026-12-07T01:00:39.625Z'
+date: '2026-12-07T01:37:37.476Z'
 tags:
   - sdk-generated
 editor: markdown
