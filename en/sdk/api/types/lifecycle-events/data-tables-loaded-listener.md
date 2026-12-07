@@ -4,7 +4,7 @@ description: >-
   Describes a listener for completed data-table loads. The plugin fills it and
   registers it during D2RLoaderLoadPlugin.
 published: true
-date: '2026-12-07T01:02:01.837Z'
+date: '2026-12-07T01:37:58.868Z'
 tags:
   - sdk-generated
 editor: markdown
