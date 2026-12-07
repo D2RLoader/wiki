@@ -4,7 +4,7 @@ description: >-
   Cancels a transaction that did not commit. It retries cleanup if an earlier
   rollback failed.
 published: true
-date: '2026-12-07T00:59:44.203Z'
+date: '2026-12-07T01:37:20.464Z'
 tags:
   - sdk-generated
 editor: markdown
