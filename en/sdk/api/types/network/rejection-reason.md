@@ -2,7 +2,7 @@
 title: Network::RejectionReason
 description: Explains why a local channel connection failed or closed.
 published: true
-date: '2026-12-07T01:02:24.578Z'
+date: '2026-12-07T01:38:04.260Z'
 tags:
   - sdk-generated
 editor: markdown
