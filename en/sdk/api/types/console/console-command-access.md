@@ -4,7 +4,7 @@ description: >-
   Selects who can run a console command. The plugin sets this in
   ConsoleCommandRegistration.
 published: true
-date: '2026-12-07T01:00:45.544Z'
+date: '2026-12-07T01:37:39.567Z'
 tags:
   - sdk-generated
 editor: markdown
