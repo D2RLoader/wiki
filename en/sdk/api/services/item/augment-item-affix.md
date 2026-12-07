@@ -5,7 +5,7 @@ description: >-
   its handle, saved identity, or seeds. It can also consume all or part of a
   separate payment item.
 published: true
-date: '2026-12-07T00:59:33.462Z'
+date: '2026-12-07T01:37:17.232Z'
 tags:
   - sdk-generated
 editor: markdown
