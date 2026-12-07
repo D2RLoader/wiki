@@ -4,7 +4,7 @@ description: >-
   Reads the maximum base level for a skill in the current game. A zero maxlvl in
   Skills.txt gives a limit of 20.
 published: true
-date: '2026-12-07T00:59:20.173Z'
+date: '2026-12-07T01:37:13.271Z'
 tags:
   - sdk-generated
 editor: markdown
