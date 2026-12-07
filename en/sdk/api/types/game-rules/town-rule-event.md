@@ -2,14 +2,14 @@
 title: GameRules::TownRuleEvent
 description: Describes a town choice that D2RLoader gives to a rule callback for one act.
 published: true
-date: '2026-12-06T23:08:42.643Z'
+date: '2026-12-07T01:01:09.233Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:42.643Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/game_rules.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.5.0</span><span>D2RLPlugin/game_rules.h</span></div>
 
 <p>The choice applies to a restart, a town portal, a Portal Shrine, or a preset blue portal. The event and game pointer are valid only during the callback. D2RLoader uses only changes to town.</p>
 
