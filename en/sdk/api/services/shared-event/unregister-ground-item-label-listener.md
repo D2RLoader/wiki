@@ -2,7 +2,7 @@
 title: SharedEventService.unregisterGroundItemLabelListener
 description: Removes a listener that edits ground item labels.
 published: true
-date: '2026-12-07T01:00:11.764Z'
+date: '2026-12-07T01:37:28.448Z'
 tags:
   - sdk-generated
 editor: markdown
