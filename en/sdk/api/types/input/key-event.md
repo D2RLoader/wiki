@@ -2,7 +2,7 @@
 title: Input::KeyEvent
 description: Holds a local keyboard event. D2RLoader fills it for the listener callback.
 published: true
-date: '2026-12-07T01:01:20.454Z'
+date: '2026-12-07T01:37:48.648Z'
 tags:
   - sdk-generated
 editor: markdown
