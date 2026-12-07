@@ -2,7 +2,7 @@
 title: Types of console.h
 description: 'The types of D2RLPlugin/console.h: 2 structs, 4 enums, 1 callback type.'
 published: true
-date: '2026-12-06T23:08:33.473Z'
+date: '2026-12-07T01:00:45.158Z'
 tags:
   - sdk-generated
 editor: markdown
