@@ -2,7 +2,7 @@
 title: ResourceService.getRegistrationInfo
 description: Reads the state and metadata of a registration owned by the calling plugin.
 published: true
-date: '2026-12-07T01:00:08.506Z'
+date: '2026-12-07T01:37:27.469Z'
 tags:
   - sdk-generated
 editor: markdown
