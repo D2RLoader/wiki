@@ -2,7 +2,7 @@
 title: NetworkService.unregisterChannel
 description: Removes a channel and closes its connections.
 published: true
-date: '2026-12-07T00:59:52.322Z'
+date: '2026-12-07T01:37:22.770Z'
 tags:
   - sdk-generated
 editor: markdown
