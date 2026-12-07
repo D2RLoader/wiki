@@ -2,7 +2,7 @@
 title: WidgetService.releaseHandle
 description: Gives one handle back. The call does not change the widget.
 published: true
-date: '2026-12-07T01:00:22.828Z'
+date: '2026-12-07T01:37:31.805Z'
 tags:
   - sdk-generated
 editor: markdown
