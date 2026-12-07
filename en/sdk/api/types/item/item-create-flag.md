@@ -2,7 +2,7 @@
 title: Items::ItemCreateFlag
 description: Defines the optional bits that the plugin can set in ItemCreateSpec::flags.
 published: true
-date: '2026-12-07T01:01:41.556Z'
+date: '2026-12-07T01:37:53.985Z'
 tags:
   - sdk-generated
 editor: markdown
