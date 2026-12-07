@@ -2,7 +2,7 @@
 title: TryGetMonumodConstant
 description: Reads the constants value of one MonUMod row from the loaded data tables.
 published: true
-date: '2026-12-07T01:03:12.867Z'
+date: '2026-12-07T01:38:19.288Z'
 tags:
   - sdk-generated
 editor: markdown
