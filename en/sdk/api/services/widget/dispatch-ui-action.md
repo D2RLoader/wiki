@@ -4,7 +4,7 @@ description: >-
   Broadcasts a UI message. It has the same target, command, and text shape as a
   native panel message.
 published: true
-date: '2026-12-07T01:00:17.877Z'
+date: '2026-12-07T01:37:30.365Z'
 tags:
   - sdk-generated
 editor: markdown
