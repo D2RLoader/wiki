@@ -4,7 +4,7 @@ description: >-
   Registers a command for the D2R console. Local commands run in the local
   console, and a TCP/IP client can send a remote-enabled command to its host.
 published: true
-date: '2026-12-06T22:22:48.917Z'
+date: '2026-12-07T00:59:04.783Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T22:22:48.917Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">bool</span> registerConsoleCommand( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> ctx, <a class="d2rl-type" href="/en/sdk/api/types/console/console-command-registration">const ConsoleCommandRegistration*</a> command )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Owning thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/context.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Owning thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/context.h</span></div>
 
 <p>During loading, call from the plugin's load callback. D2RLoader saves the request and tries to register it after the plugin becomes active. A true result at load time does not confirm that the console accepted it. After loading, register on the UI thread that owns the local console. Do not register while the host game thread dispatches a remote console command. D2RLoader does not check the calling thread.</p>
 
