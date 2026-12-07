@@ -2,7 +2,7 @@
 title: NetworkService.connectToHost
 description: Connects a channel to the host of the current game.
 published: true
-date: '2026-12-06T23:08:13.505Z'
+date: '2026-12-07T00:59:47.461Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,11 +11,11 @@ dateCreated: '2026-12-06T23:08:13.505Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/network/result">Result</a> connectToHost( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/network">ChannelHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/network.h</span></div>
 
-<p>Local games and TCP/IP hosts connect within the same process. A TCP/IP client starts a handshake. Read the result with getChannelInfo or the connection state callback. Retry after a timeout or HostUnavailable. A compatibility token mismatch is reported as a Rejected connection with the reason Incompatible.</p>
+<p>Local games and TCP/IP hosts connect within the same process. A TCP/IP client starts a handshake. Read the result with getChannelInfo or the connection state callback, and retry after a timeout or HostUnavailable. A different compatibility token gives a Rejected connection with the reason Incompatible.</p>
 
-<p>Call on the UI thread or the game thread. D2RLoader does not check the calling thread. The packet functions of the game have no lock, and the game may end the process when a different thread calls them.</p>
+<p>D2RLoader does not check the calling thread. The packet functions of the game have no lock, and the game may end the process when another thread calls them.</p>
 
 <h2>Arguments</h2>
 
