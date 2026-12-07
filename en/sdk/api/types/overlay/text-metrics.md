@@ -4,7 +4,7 @@ description: >-
   Holds the dimensions that D2RLoader returns from measureText. The plugin sets
   structSize and flags before the call.
 published: true
-date: '2026-12-07T01:02:37.329Z'
+date: '2026-12-07T01:38:07.470Z'
 tags:
   - sdk-generated
 editor: markdown
