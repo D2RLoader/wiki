@@ -4,7 +4,7 @@ description: >-
   Finds a widget by its name. The search covers the widgets below the parent
   handle.
 published: true
-date: '2026-12-07T01:00:18.678Z'
+date: '2026-12-07T01:37:30.614Z'
 tags:
   - sdk-generated
 editor: markdown
