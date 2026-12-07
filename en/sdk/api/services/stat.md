@@ -2,7 +2,7 @@
 title: StatService
 description: The 5 functions of StatService, declared in D2RLPlugin/stats.h.
 published: true
-date: '2026-12-07T01:00:13.380Z'
+date: '2026-12-07T01:37:28.944Z'
 tags:
   - sdk-generated
 editor: markdown
