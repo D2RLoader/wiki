@@ -2,7 +2,7 @@
 title: Overlay::LineRequest
 description: Describes the line segment that the plugin passes to drawLine.
 published: true
-date: '2026-12-07T01:02:33.836Z'
+date: '2026-12-07T01:38:06.504Z'
 tags:
   - sdk-generated
 editor: markdown
