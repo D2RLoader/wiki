@@ -2,7 +2,7 @@
 title: InputService
 description: The 5 functions of InputService, declared in D2RLPlugin/input.h.
 published: true
-date: '2026-12-07T00:59:23.417Z'
+date: '2026-12-07T01:37:14.230Z'
 tags:
   - sdk-generated
 editor: markdown
