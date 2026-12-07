@@ -4,7 +4,7 @@ description: >-
   Stages a byte patch. It copies the request and both byte arrays without
   changing game memory.
 published: true
-date: '2026-12-07T00:59:45.405Z'
+date: '2026-12-07T01:37:20.825Z'
 tags:
   - sdk-generated
 editor: markdown
