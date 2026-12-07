@@ -2,7 +2,7 @@
 title: CombatService
 description: The 8 functions of CombatService, declared in D2RLPlugin/combat.h.
 published: true
-date: '2026-12-07T00:59:08.050Z'
+date: '2026-12-07T01:37:09.527Z'
 tags:
   - sdk-generated
 editor: markdown
