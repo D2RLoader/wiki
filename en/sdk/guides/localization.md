@@ -2,7 +2,7 @@
 title: Localization
 description: Read the active UTF-8 text of a string id or key.
 published: true
-date: '2026-12-07T00:57:28.733Z'
+date: '2026-12-07T00:57:59.542Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-07T00:57:28.733Z'
