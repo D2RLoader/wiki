@@ -4,7 +4,7 @@ description: >-
   Sets the dimensions of a custom player page. The plugin fills this structure
   before calling configurePlayerPage.
 published: true
-date: '2026-12-07T01:01:30.775Z'
+date: '2026-12-07T01:37:51.279Z'
 tags:
   - sdk-generated
 editor: markdown
