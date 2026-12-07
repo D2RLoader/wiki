@@ -2,7 +2,7 @@
 title: Network::ClientCommandWrapper
 description: Wraps an incoming client command before the next host-side layer runs.
 published: true
-date: '2026-12-06T23:09:03.695Z'
+date: '2026-12-07T01:02:19.026Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:09:03.695Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/network/client-command-outcome">ClientCommandOutcome</a> Network::ClientCommandWrapper( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/network/client-command-request">const ClientCommandRequest*</a> request, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/network.h</span></div>
 
 <p>The callback may call unwrapClientCommand for its own handle. Do not keep the request or use callNext after this call.</p>
 
