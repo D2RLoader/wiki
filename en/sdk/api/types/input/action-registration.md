@@ -2,7 +2,7 @@
 title: Input::ActionRegistration
 description: Describes a keyboard action that the plugin registers while it loads.
 published: true
-date: '2026-12-07T01:01:17.773Z'
+date: '2026-12-07T01:37:48.060Z'
 tags:
   - sdk-generated
 editor: markdown
