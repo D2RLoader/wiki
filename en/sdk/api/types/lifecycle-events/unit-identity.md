@@ -4,14 +4,14 @@ description: >-
   Holds a copy of a unit's identity. D2RLoader fills it from the game unit
   without exposing a pointer to that unit.
 published: true
-date: '2026-12-06T23:08:59.846Z'
+date: '2026-12-07T01:02:06.541Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:59.846Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
 
 <h2>Fields</h2>
 
