@@ -2,7 +2,7 @@
 title: ItemInteractions::Action
 description: Identifies the item action that D2RLoader sends to a listener.
 published: true
-date: '2026-12-07T01:01:51.829Z'
+date: '2026-12-07T01:37:56.829Z'
 tags:
   - sdk-generated
 editor: markdown
