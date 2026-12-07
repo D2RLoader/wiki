@@ -4,7 +4,7 @@ description: >-
   Adds a wrapper to one client command on the client that sends it. The wrapper
   can send or stop the command.
 published: true
-date: '2026-12-07T00:59:54.586Z'
+date: '2026-12-07T01:37:23.395Z'
 tags:
   - sdk-generated
 editor: markdown
