@@ -4,7 +4,7 @@ description: >-
   Removes a town rule owned by this plugin. A rule can remove itself from its
   callback.
 published: true
-date: '2026-12-06T23:08:04.247Z'
+date: '2026-12-07T00:59:21.751Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,9 @@ dateCreated: '2026-12-06T23:08:04.247Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/game-rules/result">Result</a> unregisterTownRule( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/game-rules">TownRuleHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/game_rules.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.5.0</span><span>D2RLPlugin/game_rules.h</span></div>
+
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasGameRuleServiceField(service, GameRuleServiceUnregisterTownRuleFieldEnd)</code> is true.</p>
 
 <p>A call from outside that rule's callback waits for any running call of the rule to finish. A plugin can also remove a rule when its phase is Faulted or Closing.</p>
 
