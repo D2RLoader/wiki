@@ -4,7 +4,7 @@ description: >-
   Describes a placement to ItemPolicyCallback. D2RLoader supplies the request
   and its array as copied data.
 published: true
-date: '2026-12-07T01:01:26.376Z'
+date: '2026-12-07T01:37:50.122Z'
 tags:
   - sdk-generated
 editor: markdown
