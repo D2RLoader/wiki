@@ -4,7 +4,7 @@ description: >-
   Holds the result of a pickup. The plugin supplies the buffer and D2RLoader
   fills it for pickUpGroundItem.
 published: true
-date: '2026-12-07T01:01:40.627Z'
+date: '2026-12-07T01:37:53.762Z'
 tags:
   - sdk-generated
 editor: markdown
