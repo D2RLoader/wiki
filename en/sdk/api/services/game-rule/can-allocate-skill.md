@@ -4,7 +4,7 @@ description: >-
   Checks whether a player can spend points to raise a skill. It does not spend
   points.
 published: true
-date: '2026-12-07T00:59:19.395Z'
+date: '2026-12-07T01:37:13.021Z'
 tags:
   - sdk-generated
 editor: markdown
