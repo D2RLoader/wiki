@@ -4,7 +4,7 @@ description: >-
   Receives a gameplay event of the kind the plugin registered. D2RLoader calls
   listeners in registration order.
 published: true
-date: '2026-12-07T01:02:02.885Z'
+date: '2026-12-07T01:37:59.089Z'
 tags:
   - sdk-generated
 editor: markdown
