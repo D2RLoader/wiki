@@ -4,7 +4,7 @@ description: >-
   Runs the next host-side wrapper layer or the base handler. D2RLoader lets each
   wrapper do this once per command.
 published: true
-date: '2026-12-06T23:09:02.504Z'
+date: '2026-12-07T01:02:15.203Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:09:02.504Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">int64_t</span> Network::ClientCommandCallNext( <a class="d2rl-type" href="/en/sdk/api/types/network/client-command-request">const ClientCommandRequest*</a> request )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/network.h</span></div>
 
 <p>Call it during the wrapper callback on that callback's thread.</p>
 
