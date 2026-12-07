@@ -4,14 +4,14 @@ description: >-
   Reports the creation of a new character. D2RLoader fills this structure for
   the listener. The event pointer is valid only until the listener returns.
 published: true
-date: '2026-12-06T23:08:57.973Z'
+date: '2026-12-07T01:01:59.700Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:57.973Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
 
 <h2>Fields</h2>
 
