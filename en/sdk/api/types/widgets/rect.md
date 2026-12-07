@@ -5,14 +5,14 @@ description: >-
   supplies a rectangle to set bounds or fit a sprite. D2RLoader fills it when
   the plugin reads local widget bounds.
 published: true
-date: '2026-12-06T23:09:20.495Z'
+date: '2026-12-07T01:03:06.251Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:20.495Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/widgets.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/widgets.h</span></div>
 
 <h2>Fields</h2>
 
