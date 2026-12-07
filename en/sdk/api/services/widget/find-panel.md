@@ -2,7 +2,7 @@
 title: WidgetService.findPanel
 description: Finds a panel by its name.
 published: true
-date: '2026-12-06T23:08:23.918Z'
+date: '2026-12-07T01:00:18.267Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:08:23.918Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/widgets/result">Result</a> findPanel( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <span class="d2rl-type">const char*</span> name, <a class="d2rl-type" href="/en/sdk/api/types/widgets">WidgetHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/widgets.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/widgets.h</span></div>
 
 <h2>Arguments</h2>
 
