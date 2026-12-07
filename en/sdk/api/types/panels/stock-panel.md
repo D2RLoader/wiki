@@ -4,7 +4,7 @@ description: >-
   Selects the stock panel that receives a child layout. The plugin supplies this
   value in ChildLayoutRegistration.
 published: true
-date: '2026-12-07T01:02:43.953Z'
+date: '2026-12-07T01:38:09.547Z'
 tags:
   - sdk-generated
 editor: markdown
