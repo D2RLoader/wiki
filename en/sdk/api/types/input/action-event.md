@@ -2,7 +2,7 @@
 title: Input::ActionEvent
 description: Holds an action press or release. D2RLoader fills it for the action callback.
 published: true
-date: '2026-12-07T01:01:16.656Z'
+date: '2026-12-07T01:37:47.836Z'
 tags:
   - sdk-generated
 editor: markdown
