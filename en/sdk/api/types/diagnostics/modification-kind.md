@@ -2,7 +2,7 @@
 title: Diagnostics::ModificationKind
 description: Identifies the kind of plugin change that D2RLoader records for a range.
 published: true
-date: '2026-12-07T01:00:57.649Z'
+date: '2026-12-07T01:37:43.288Z'
 tags:
   - sdk-generated
 editor: markdown
