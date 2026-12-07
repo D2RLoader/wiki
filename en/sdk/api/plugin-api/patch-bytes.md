@@ -4,7 +4,7 @@ description: >-
   Replaces bytes in the loaded D2R.exe image after checking their current
   values.
 published: true
-date: '2026-12-07T00:59:02.390Z'
+date: '2026-12-07T01:37:07.734Z'
 tags:
   - sdk-generated
 editor: markdown
