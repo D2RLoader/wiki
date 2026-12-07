@@ -2,7 +2,7 @@
 title: SharedEvents::ItemTooltipEditListener
 description: Holds the settings a plugin supplies to edit existing item tooltip text.
 published: true
-date: '2026-12-07T01:02:57.439Z'
+date: '2026-12-07T01:38:13.660Z'
 tags:
   - sdk-generated
 editor: markdown
