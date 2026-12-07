@@ -4,7 +4,7 @@ description: >-
   Holds the command input and the plugin context. D2RLoader fills this structure
   for the command callback.
 published: true
-date: '2026-12-07T01:00:46.351Z'
+date: '2026-12-07T01:37:39.807Z'
 tags:
   - sdk-generated
 editor: markdown
