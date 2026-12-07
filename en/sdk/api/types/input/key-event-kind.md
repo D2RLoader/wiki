@@ -4,7 +4,7 @@ description: >-
   Describes the direction of a key event. D2RLoader sets it for the listener
   callback.
 published: true
-date: '2026-12-07T01:01:20.899Z'
+date: '2026-12-07T01:37:48.762Z'
 tags:
   - sdk-generated
 editor: markdown
