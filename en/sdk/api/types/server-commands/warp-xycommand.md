@@ -4,7 +4,7 @@ description: >-
   Tells the client to move a unit to a tile without walking. The game calls this
   a warp. The command has 11 bytes.
 published: true
-date: '2026-12-07T01:02:52.455Z'
+date: '2026-12-07T01:38:12.137Z'
 tags:
   - sdk-generated
 editor: markdown
