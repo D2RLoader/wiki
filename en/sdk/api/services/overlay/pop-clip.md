@@ -2,7 +2,7 @@
 title: OverlayService.popClip
 description: Removes the most recent clip and restores the previous clip.
 published: true
-date: '2026-12-07T00:59:58.288Z'
+date: '2026-12-07T01:37:24.522Z'
 tags:
   - sdk-generated
 editor: markdown
