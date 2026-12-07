@@ -4,7 +4,7 @@ description: >-
   Describes the lifetime of a registration. D2RLoader reports the panel's state
   in PanelInfo.
 published: true
-date: '2026-12-07T01:02:43.136Z'
+date: '2026-12-07T01:38:09.292Z'
 tags:
   - sdk-generated
 editor: markdown
