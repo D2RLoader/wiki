@@ -4,7 +4,7 @@ description: >-
   Registers a listener that runs on the UI thread before D2R handles an existing
   item activation.
 published: true
-date: '2026-12-07T00:59:32.219Z'
+date: '2026-12-07T01:37:16.858Z'
 tags:
   - sdk-generated
 editor: markdown
