@@ -2,7 +2,7 @@
 title: Input::BindingSlot
 description: Selects one of the two keyboard bindings for a registered action.
 published: true
-date: '2026-12-07T01:01:19.296Z'
+date: '2026-12-07T01:37:48.417Z'
 tags:
   - sdk-generated
 editor: markdown
