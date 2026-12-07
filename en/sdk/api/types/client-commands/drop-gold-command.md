@@ -4,14 +4,14 @@ description: >-
   Requests that the host drop part or all of the player's carried gold on the
   ground.
 published: true
-date: '2026-12-06T23:08:28.424Z'
+date: '2026-12-07T01:00:31.369Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:28.424Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/client_commands.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>API v0.4.0</span><span>D2RLPlugin/client_commands.h</span></div>
 
 <p>The host returns 1 when it rejects the gold values in this command. Example: a player with 500 gold sends claimedGold 500 and amount 120. The host makes a gold pile of 120.</p>
 
