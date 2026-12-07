@@ -4,7 +4,7 @@ description: >-
   Describes an overlay color. Each channel must be finite and between 0.0 and
   1.0, inclusive.
 published: true
-date: '2026-12-07T01:02:32.071Z'
+date: '2026-12-07T01:38:06.055Z'
 tags:
   - sdk-generated
 editor: markdown
