@@ -5,7 +5,7 @@ description: >-
   action. If a listener sets an unlisted action, D2RLoader ignores all edits
   from that call.
 published: true
-date: '2026-12-07T01:00:43.544Z'
+date: '2026-12-07T01:37:38.958Z'
 tags:
   - sdk-generated
 editor: markdown
