@@ -4,7 +4,7 @@ description: >-
   Reads the state, revision, row size, row count, and byte count of one bank
   owned by the calling plugin.
 published: true
-date: '2026-12-06T22:23:35.339Z'
+date: '2026-12-07T00:59:12.450Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T22:23:35.339Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/custom-tables/result">Result</a> getTableInfo( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/custom-tables">TableHandle</a> handle, <a class="d2rl-type" href="/en/sdk/api/types/custom-tables/table-bank">TableBank</a> bank, <a class="d2rl-type" href="/en/sdk/api/types/custom-tables/table-info">TableInfo*</a> info )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/custom_tables.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/custom_tables.h</span></div>
 
 <p>Each bank changes its revision when it publishes new rows or a load fails. A successful call can report a bank that is not Ready. Use the revision and byte count of a Ready bank to call copyRows.</p>
 
