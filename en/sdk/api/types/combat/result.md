@@ -2,7 +2,7 @@
 title: Combat::Result
 description: Reports the outcome of registering or unregistering a combat listener.
 published: true
-date: '2026-12-07T01:00:41.186Z'
+date: '2026-12-07T01:37:38.141Z'
 tags:
   - sdk-generated
 editor: markdown
