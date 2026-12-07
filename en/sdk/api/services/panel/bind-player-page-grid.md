@@ -4,7 +4,7 @@ description: >-
   Connects an InventoryGridWidget child of a registered panel to a custom player
   page.
 published: true
-date: '2026-12-06T23:08:17.694Z'
+date: '2026-12-07T01:00:00.448Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T23:08:17.694Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/panels/result">Result</a> bindPlayerPageGrid( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/panels/player-page-grid-binding">const PlayerPageGridBinding*</a> binding )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Load only</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/panels.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Load only</span><span>API v0.2.0</span><span>D2RLPlugin/panels.h</span></div>
 
-<p>Call while the plugin loads, on the thread that registered the panel. Both registrations must still be staged. D2RLoader copies childName and applies the binding when the panel opens. Each panel accepts one binding. Use the exact name of a direct child, for example charm-inv/InventoryGrid. D2RLoader does not expose native pointers.</p>
+<p>Each panel accepts one binding. D2RLoader copies childName and applies the binding when the panel opens. Call on the thread that registered the panel, while both registrations are staged. Use the exact name of a direct child, for example charm-inv/InventoryGrid. D2RLoader does not expose native pointers.</p>
 
 <h2>Arguments</h2>
 
