@@ -2,14 +2,14 @@
 title: Overlay::ClipRequest
 description: Describes the clip rectangle that the plugin passes to pushClip.
 published: true
-date: '2026-12-06T23:09:07.659Z'
+date: '2026-12-07T01:02:31.641Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:07.659Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
 
 <p>A clip limits later drawing in the same callback. Match each push with a pop to restore the previous clip. D2RLoader restores any clips still on the stack when the callback ends.</p>
 
