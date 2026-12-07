@@ -2,7 +2,7 @@
 title: Input::ActionCallback
 description: Receives an action press or release for a binding on the local client.
 published: true
-date: '2026-12-07T01:01:16.134Z'
+date: '2026-12-07T01:37:47.726Z'
 tags:
   - sdk-generated
 editor: markdown
