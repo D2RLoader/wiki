@@ -4,7 +4,7 @@ description: >-
   Runs the next outgoing wrapper layer or the base sender. Each wrapper can do
   this once per command.
 published: true
-date: '2026-12-06T23:09:04.766Z'
+date: '2026-12-07T01:02:22.262Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:09:04.766Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">int64_t</span> Network::OutgoingClientCommandCallNext( <a class="d2rl-type" href="/en/sdk/api/types/network/outgoing-client-command-request">const OutgoingClientCommandRequest*</a> request )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Called on the game thread</span><span>D2RLoader</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Called on the game thread</span><span>D2RLoader</span><span>API v0.5.0</span><span>D2RLPlugin/network.h</span></div>
 
 <p>Call it during the wrapper callback on that callback's thread.</p>
 
