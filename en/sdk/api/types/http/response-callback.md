@@ -4,7 +4,7 @@ description: >-
   Receives the final result of a request. D2RLoader calls it at most once for
   each accepted request.
 published: true
-date: '2026-12-07T01:01:14.463Z'
+date: '2026-12-07T01:37:47.386Z'
 tags:
   - sdk-generated
 editor: markdown
