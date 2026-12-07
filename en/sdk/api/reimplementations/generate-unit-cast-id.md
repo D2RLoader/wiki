@@ -4,7 +4,7 @@ description: >-
   Returns a new cast-group ID of a game. The game uses this ID to track damage
   and the next-hit delay of one cast.
 published: true
-date: '2026-12-07T01:03:12.428Z'
+date: '2026-12-07T01:38:19.060Z'
 tags:
   - sdk-generated
 editor: markdown
