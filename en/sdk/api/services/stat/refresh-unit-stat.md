@@ -4,7 +4,7 @@ description: >-
   Recalculates all layers of one stat on a player or monster, including a client
   copy.
 published: true
-date: '2026-12-06T23:08:22.342Z'
+date: '2026-12-07T01:00:14.183Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T23:08:22.342Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/stats/result">Result</a> refreshUnitStat( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <span class="d2rl-type">void*</span> unit, <span class="d2rl-type">uint32_t</span> statId )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Owning thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/stats.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Owning thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/stats.h</span></div>
 
-<p>Use this when a condition that is not a stat changes, for example a state or an area. Call it on the thread that owns the unit. For a server unit, that is the game thread. D2RLoader does not check the thread, but it refuses calls from a rule.</p>
+<p>Use it when a condition that is not a stat changes, for example a state or an area. D2RLoader does not check the calling thread. For a server unit, the thread that owns the unit is the game thread.</p>
 
 <h2>Arguments</h2>
 
