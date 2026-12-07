@@ -1,11 +1,8 @@
 ---
 title: Lifecycle::MonsterDeathCallback
-description: >-
-  Observes a monster death after D2R processes the normal drop. D2RLoader calls
-  the listener inline on the authoritative server thread. Use it only to observe
-  the death. Return quickly.
+description: Observes a monster death after D2R processes the normal drop.
 published: true
-date: '2026-12-06T23:08:59.249Z'
+date: '2026-12-07T01:02:04.488Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -14,7 +11,9 @@ dateCreated: '2026-12-06T23:08:59.249Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">void</span> Lifecycle::MonsterDeathCallback( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/lifecycle-events/monster-death-event">const MonsterDeathEvent*</a> event, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
+
+<p>D2RLoader calls the listener inline. Use it only to observe the death, and return quickly.</p>
 
 <h2>Arguments</h2>
 
