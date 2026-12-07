@@ -2,7 +2,7 @@
 title: ThreadService
 description: The 2 functions of ThreadService, declared in D2RLPlugin/threads.h.
 published: true
-date: '2026-12-07T01:00:15.830Z'
+date: '2026-12-07T01:37:29.696Z'
 tags:
   - sdk-generated
 editor: markdown
