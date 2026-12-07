@@ -4,7 +4,7 @@ description: >-
   Describes a service table that a plugin wants to publish. The calling plugin
   fills this request and owns the table.
 published: true
-date: '2026-12-07T01:02:47.828Z'
+date: '2026-12-07T01:38:10.758Z'
 tags:
   - sdk-generated
 editor: markdown
