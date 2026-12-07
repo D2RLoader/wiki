@@ -2,7 +2,7 @@
 title: SharedEvents::GroundItemLabelListener
 description: Holds the settings a plugin supplies to edit ground item labels.
 published: true
-date: '2026-12-07T01:02:55.511Z'
+date: '2026-12-07T01:38:13.052Z'
 tags:
   - sdk-generated
 editor: markdown
