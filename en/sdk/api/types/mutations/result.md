@@ -2,7 +2,7 @@
 title: Mutations::Result
 description: Reports the outcome of a mutation service call.
 published: true
-date: '2026-12-07T01:02:12.610Z'
+date: '2026-12-07T01:38:01.271Z'
 tags:
   - sdk-generated
 editor: markdown
