@@ -4,7 +4,7 @@ description: >-
   Debits, edits, or moves items in one batch while keeping their handles and
   native identities.
 published: true
-date: '2026-12-06T23:08:09.292Z'
+date: '2026-12-07T00:59:35.462Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:09.292Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/item/result">Result</a> executeExistingItemTransaction( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/item/existing-item-transaction">const ExistingItemTransaction*</a> transaction, <a class="d2rl-type" href="/en/sdk/api/types/item/existing-item-transaction-result">ExistingItemTransactionResult*</a> result )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/item.h</span></div>
 
 <p>Each handle can occur once. Debit must leave a positive quantity. Edit supports durability, identified state, and item level. Debit and Edit accept stored items and cursor items outside shared stash. Move accepts inventory, Cube, personal stash, active normal shared-stash tabs, and the current custom page. Check SharedStashWrite for moves that use shared stash. Tab numbers start at zero.</p>
 
