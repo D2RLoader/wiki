@@ -4,7 +4,7 @@ description: >-
   Draws a line between two points on the overlay. Use the canvas of the current
   frame callback.
 published: true
-date: '2026-12-07T00:59:56.265Z'
+date: '2026-12-07T01:37:23.888Z'
 tags:
   - sdk-generated
 editor: markdown
