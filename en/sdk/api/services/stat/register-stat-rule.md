@@ -4,7 +4,7 @@ description: >-
   Registers a rule that changes the effective value of one stat for players or
   monsters. A rule does not change the base value or the saved character.
 published: true
-date: '2026-12-07T01:00:14.606Z'
+date: '2026-12-07T01:37:29.325Z'
 tags:
   - sdk-generated
 editor: markdown
