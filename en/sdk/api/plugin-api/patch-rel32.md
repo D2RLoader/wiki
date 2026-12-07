@@ -4,7 +4,7 @@ description: >-
   Writes a relative jump or call with a signed 32-bit displacement after
   checking the current bytes.
 published: true
-date: '2026-12-07T00:59:03.220Z'
+date: '2026-12-07T01:37:07.982Z'
 tags:
   - sdk-generated
 editor: markdown
