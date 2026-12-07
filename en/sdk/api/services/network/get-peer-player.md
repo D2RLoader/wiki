@@ -4,7 +4,7 @@ description: >-
   Finds the host's player unit for a connected peer and returns a player handle
   for your plugin.
 published: true
-date: '2026-12-06T23:08:13.795Z'
+date: '2026-12-07T00:59:48.317Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:13.795Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/network/result">Result</a> getPeerPlayer( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/network">ChannelHandle</a> handle, <a class="d2rl-type" href="/en/sdk/api/types/network">PeerHandle</a> peer, <a class="d2rl-type" href="/en/sdk/api/types/handles">PlayerHandle*</a> player )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/network.h</span></div>
 
 <p>The peer may be a remote player. Keep the peer handle and schedule a host game callback to look up the player.</p>
 
