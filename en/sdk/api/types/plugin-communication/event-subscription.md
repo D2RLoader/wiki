@@ -4,7 +4,7 @@ description: >-
   Selects which events a callback receives. The subscribing plugin fills this
   request.
 published: true
-date: '2026-12-07T01:02:46.679Z'
+date: '2026-12-07T01:38:10.415Z'
 tags:
   - sdk-generated
 editor: markdown
