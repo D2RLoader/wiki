@@ -4,7 +4,7 @@ description: >-
   Describes a widget layout that the plugin registers during load. D2RLoader
   adds it as a child of the selected stock panel.
 published: true
-date: '2026-12-07T01:02:39.432Z'
+date: '2026-12-07T01:38:08.075Z'
 tags:
   - sdk-generated
 editor: markdown
