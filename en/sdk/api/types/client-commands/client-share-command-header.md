@@ -4,7 +4,7 @@ description: >-
   Starts the command that shares one player's data. The host stores the whole
   command and relays the data to other players.
 published: true
-date: '2026-12-07T01:00:30.591Z'
+date: '2026-12-07T01:37:34.129Z'
 tags:
   - sdk-generated
 editor: markdown
