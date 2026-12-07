@@ -4,7 +4,7 @@ description: >-
   Registers a custom table for one or both data banks. This call stages the
   table and does not load any rows.
 published: true
-date: '2026-12-06T22:23:37.890Z'
+date: '2026-12-07T00:59:12.861Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,13 +13,11 @@ dateCreated: '2026-12-06T22:23:37.890Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/custom-tables/result">Result</a> registerTable( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/custom-tables/table-registration">const TableRegistration*</a> registration, <a class="d2rl-type" href="/en/sdk/api/types/custom-tables">TableHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Load only</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/custom_tables.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Load only</span><span>API v0.2.0</span><span>D2RLPlugin/custom_tables.h</span></div>
 
-<p>D2RLoader copies the registration, the column definitions, and all their names before the call returns. The table becomes active after the plugin load succeeds. D2RLoader loads it when it rebuilds the data tables.</p>
+<p>The table becomes active after the plugin load succeeds, and D2RLoader loads it when it rebuilds the data tables. D2RLoader copies the registration, the column definitions, and all their names before the call returns.</p>
 
-<p>Put Rotw resources under data/global/excel/ and Base resources under data/global/excel/base/. Within that directory, put the table file in the d2rloader directory under a subdirectory named for the plugin ID. The table name uses 1 to 64 lowercase ASCII characters. It starts with a letter or digit and may also contain a hyphen, underscore, or period. Column names use 1 to 64 printable ASCII characters. For Ascii columns, length is the full capacity in bytes, including the terminating zero byte.</p>
-
-<p>Separate TXT cells with tabs. The header must list each registered column exactly once. Each nonblank data row must have the same number of cells and end with a line feed. Use printable ASCII in the header and cells. Numeric cells are empty for zero or contain unsigned decimal values that fit the field. A header alone is valid.</p>
+<p>Put Rotw resources under data/global/excel/ and Base resources under data/global/excel/base/. In that folder, put the table file in d2rloader/ &lt;plugin -id&gt;/. TableRegistration and ColumnDefinition give the name rules and the TXT format.</p>
 
 <h2>Arguments</h2>
 
