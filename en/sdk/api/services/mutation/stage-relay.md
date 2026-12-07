@@ -4,7 +4,7 @@ description: >-
   Reserves a 16-byte slot in the .relays section of D2R.exe and returns its RVA
   at once. The slot jumps to the requested target after commit writes it.
 published: true
-date: '2026-12-07T00:59:46.612Z'
+date: '2026-12-07T01:37:21.183Z'
 tags:
   - sdk-generated
 editor: markdown
