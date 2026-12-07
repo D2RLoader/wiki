@@ -2,14 +2,14 @@
 title: Items::ExistingItemMove
 description: Describes a move that the plugin requests in an existing item transaction.
 published: true
-date: '2026-12-06T23:08:51.282Z'
+date: '2026-12-07T01:01:37.521Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:51.282Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/item.h</span></div>
 
 <h2>Fields</h2>
 
