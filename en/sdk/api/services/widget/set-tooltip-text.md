@@ -2,7 +2,7 @@
 title: WidgetService.setTooltipText
 description: Changes the hover text of a FocusableWidget, such as a button.
 published: true
-date: '2026-12-07T01:00:26.134Z'
+date: '2026-12-07T01:37:32.777Z'
 tags:
   - sdk-generated
 editor: markdown
