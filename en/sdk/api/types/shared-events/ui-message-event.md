@@ -4,7 +4,7 @@ description: >-
   Holds the UI message that D2RLoader gives to a listener before normal
   handling.
 published: true
-date: '2026-12-07T01:03:01.302Z'
+date: '2026-12-07T01:38:14.825Z'
 tags:
   - sdk-generated
 editor: markdown
