@@ -4,7 +4,7 @@ description: >-
   Publishes a named function table for other plugins. The calling plugin is the
   provider.
 published: true
-date: '2026-12-06T23:08:19.656Z'
+date: '2026-12-07T01:00:06.475Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:19.656Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/plugin-communication/result">Result</a> publishService( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/plugin-communication/publish-service-request">const PublishServiceRequest*</a> request )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
 
 <p>Other plugins can use the same name for their own services. A service published during loading becomes available when the provider becomes active. Keep the table valid until the provider unloads.</p>
 
