@@ -2,7 +2,7 @@
 title: CustomTables::ColumnType
 description: Selects the data type that D2RLoader stores for a column in each compiled row.
 published: true
-date: '2026-12-07T01:00:51.319Z'
+date: '2026-12-07T01:37:41.363Z'
 tags:
   - sdk-generated
 editor: markdown
