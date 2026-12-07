@@ -5,7 +5,7 @@ description: >-
   the item's final stat total. Several entries can have the same statId and
   layer.
 published: true
-date: '2026-12-07T01:01:45.685Z'
+date: '2026-12-07T01:37:55.029Z'
 tags:
   - sdk-generated
 editor: markdown
