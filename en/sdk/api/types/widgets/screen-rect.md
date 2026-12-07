@@ -5,7 +5,7 @@ description: >-
   fills this structure. The coordinates include parent positions, anchors, and
   UI scaling.
 published: true
-date: '2026-12-07T01:03:07.040Z'
+date: '2026-12-07T01:38:16.535Z'
 tags:
   - sdk-generated
 editor: markdown
