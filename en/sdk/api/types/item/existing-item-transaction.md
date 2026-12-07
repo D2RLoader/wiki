@@ -4,7 +4,7 @@ description: >-
   Describes a batch of changes to existing items. The plugin fills it for
   executeExistingItemTransaction.
 published: true
-date: '2026-12-07T01:01:38.852Z'
+date: '2026-12-07T01:37:53.321Z'
 tags:
   - sdk-generated
 editor: markdown
