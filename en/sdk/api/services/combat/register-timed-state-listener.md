@@ -4,7 +4,7 @@ description: >-
   Registers a listener that can change a timed state after curse resistance and
   immunity checks. This includes Open Wounds, Slow, curses, burn, and poison.
 published: true
-date: '2026-12-07T00:59:10.845Z'
+date: '2026-12-07T01:37:10.391Z'
 tags:
   - sdk-generated
 editor: markdown
