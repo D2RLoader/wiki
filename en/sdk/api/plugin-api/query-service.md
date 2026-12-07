@@ -2,7 +2,7 @@
 title: PluginApi.queryService
 description: Gets a D2RLoader service table by ID and exact ABI version.
 published: true
-date: '2026-12-07T00:59:04.015Z'
+date: '2026-12-07T01:37:08.235Z'
 tags:
   - sdk-generated
 editor: markdown
