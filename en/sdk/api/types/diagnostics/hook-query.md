@@ -4,7 +4,7 @@ description: >-
   Selects the game bytes to compare. The calling plugin supplies the address and
   the expected bytes.
 published: true
-date: '2026-12-07T01:00:56.867Z'
+date: '2026-12-07T01:37:43.054Z'
 tags:
   - sdk-generated
 editor: markdown
