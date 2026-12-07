@@ -4,7 +4,7 @@ description: >-
   Lists items in a player's inventory and available shared stash. The inventory
   includes the cursor and equipment.
 published: true
-date: '2026-12-07T00:59:28.261Z'
+date: '2026-12-07T01:37:15.652Z'
 tags:
   - sdk-generated
 editor: markdown
