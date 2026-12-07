@@ -2,7 +2,7 @@
 title: Items::ExistingItemOperationKind
 description: Selects the payload that the plugin supplies in an ExistingItemOperation.
 published: true
-date: '2026-12-07T01:01:38.406Z'
+date: '2026-12-07T01:37:53.199Z'
 tags:
   - sdk-generated
 editor: markdown
