@@ -4,7 +4,7 @@ description: >-
   Finds a compiled row by its four-byte code and gives a read-only view of the
   row.
 published: true
-date: '2026-12-07T00:59:14.049Z'
+date: '2026-12-07T01:37:11.469Z'
 tags:
   - sdk-generated
 editor: markdown
