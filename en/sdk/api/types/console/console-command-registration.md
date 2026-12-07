@@ -4,7 +4,7 @@ description: >-
   Describes a console command. The plugin fills this structure before it
   registers the command.
 published: true
-date: '2026-12-07T01:00:46.773Z'
+date: '2026-12-07T01:37:39.935Z'
 tags:
   - sdk-generated
 editor: markdown
