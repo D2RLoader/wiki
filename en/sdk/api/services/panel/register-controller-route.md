@@ -2,7 +2,7 @@
 title: PanelService.registerControllerRoute
 description: Registers a panel as a tab of the controller UI switcher.
 published: true
-date: '2026-12-07T01:00:02.657Z'
+date: '2026-12-07T01:37:25.722Z'
 tags:
   - sdk-generated
 editor: markdown
