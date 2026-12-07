@@ -2,7 +2,7 @@
 title: Types of services.h
 description: 'The types of D2RLPlugin/services.h: 2 enums.'
 published: true
-date: '2026-12-06T23:09:15.179Z'
+date: '2026-12-07T01:02:52.837Z'
 tags:
   - sdk-generated
 editor: markdown
