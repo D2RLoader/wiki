@@ -5,14 +5,14 @@ description: >-
   calling runTestSpawn. D2RLoader writes this structure on Success. It can also
   write it on SpawnFailed when no monster spawns.
 published: true
-date: '2026-12-06T23:08:41.886Z'
+date: '2026-12-07T01:01:06.780Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:41.886Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/encounters.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/encounters.h</span></div>
 
 <h2>Fields</h2>
 
