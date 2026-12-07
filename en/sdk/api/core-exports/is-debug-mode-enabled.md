@@ -2,7 +2,7 @@
 title: IsDebugModeEnabled
 description: Tells if the D2RLoader debug mode is on.
 published: true
-date: '2026-12-07T01:03:08.706Z'
+date: '2026-12-07T01:38:17.197Z'
 tags:
   - sdk-generated
 editor: markdown
