@@ -2,7 +2,7 @@
 title: ServerCommands::PathPoint
 description: Holds one tile position that the host sends as part of a path correction.
 published: true
-date: '2026-12-07T01:02:51.646Z'
+date: '2026-12-07T01:38:11.913Z'
 tags:
   - sdk-generated
 editor: markdown
