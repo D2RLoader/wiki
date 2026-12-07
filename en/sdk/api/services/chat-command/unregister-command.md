@@ -2,7 +2,7 @@
 title: ChatCommandService.unregisterCommand
 description: Removes a chat command that this plugin registered.
 published: true
-date: '2026-12-07T00:59:07.615Z'
+date: '2026-12-07T01:37:09.383Z'
 tags:
   - sdk-generated
 editor: markdown
