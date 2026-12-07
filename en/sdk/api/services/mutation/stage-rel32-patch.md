@@ -4,7 +4,7 @@ description: >-
   Stages a near relative call or jump. It copies the request and expected bytes
   without changing game memory.
 published: true
-date: '2026-12-07T00:59:46.200Z'
+date: '2026-12-07T01:37:21.057Z'
 tags:
   - sdk-generated
 editor: markdown
