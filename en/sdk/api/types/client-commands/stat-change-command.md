@@ -2,14 +2,14 @@
 title: ClientCommands::StatChangeCommand
 description: Requests that the host spend the player's free stat points on one base stat.
 published: true
-date: '2026-12-06T23:08:28.830Z'
+date: '2026-12-07T01:00:32.541Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:28.830Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/client_commands.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>API v0.4.0</span><span>D2RLPlugin/client_commands.h</span></div>
 
 <p>Example: statId 3 and countMinusOne 4 ask for 5 points of Vitality.</p>
 
