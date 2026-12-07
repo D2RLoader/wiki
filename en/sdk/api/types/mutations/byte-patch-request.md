@@ -4,14 +4,14 @@ description: >-
   Describes a replacement of game bytes. The plugin fills this structure for
   stageBytePatch.
 published: true
-date: '2026-12-06T23:09:00.640Z'
+date: '2026-12-07T01:02:08.979Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:00.640Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/mutations.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/mutations.h</span></div>
 
 <p>D2RLoader copies both byte arrays before stageBytePatch returns. The arrays must have the same size.</p>
 
