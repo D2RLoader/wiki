@@ -4,7 +4,7 @@ description: >-
   Tells D2RLoader whether to continue delivering a UI message after a listener
   returns.
 published: true
-date: '2026-12-07T01:03:00.526Z'
+date: '2026-12-07T01:38:14.598Z'
 tags:
   - sdk-generated
 editor: markdown
