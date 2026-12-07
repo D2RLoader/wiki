@@ -4,14 +4,14 @@ description: >-
   Describes a call to an item or skill effect handler before it runs. D2RLoader
   fills the event. The listener can change action to skip the handler.
 published: true
-date: '2026-12-06T23:08:30.433Z'
+date: '2026-12-07T01:00:36.822Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:30.433Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <p>Mirrored Blades uses its own rule for Crushing Blow in place of handler 16. It still sends this event with handler 16.</p>
 
