@@ -2,14 +2,14 @@
 title: Lifecycle::Result
 description: Reports the outcome of registering or removing a lifecycle listener.
 published: true
-date: '2026-12-06T23:08:59.681Z'
+date: '2026-12-07T01:02:06.053Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:59.681Z'
 ---
 
-<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
+<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
 
 <h2>Values</h2>
 
