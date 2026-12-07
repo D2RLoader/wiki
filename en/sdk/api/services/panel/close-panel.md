@@ -2,7 +2,7 @@
 title: PanelService.closePanel
 description: Closes a registered panel without removing its registration.
 published: true
-date: '2026-12-07T01:00:00.886Z'
+date: '2026-12-07T01:37:25.250Z'
 tags:
   - sdk-generated
 editor: markdown
