@@ -4,14 +4,14 @@ description: >-
   Sets the dimensions of a custom player page. The plugin fills this structure
   before calling configurePlayerPage.
 published: true
-date: '2026-12-06T23:08:49.082Z'
+date: '2026-12-07T01:01:30.775Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:49.082Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
 
 <p>D2S stores each item coordinate in four bits, so each dimension accepts 1 to 16 cells. After the native grid has been used, a different size returns Busy. Restart the game before changing it.</p>
 
