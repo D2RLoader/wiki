@@ -4,7 +4,7 @@ description: >-
   Identifies the plugin folder that D2RLoader used. D2RLoader sets the load
   scope in PluginContext.
 published: true
-date: '2026-12-07T01:01:56.351Z'
+date: '2026-12-07T01:37:57.847Z'
 tags:
   - sdk-generated
 editor: markdown
