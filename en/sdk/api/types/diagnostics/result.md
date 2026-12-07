@@ -2,7 +2,7 @@
 title: Diagnostics::Result
 description: Reports the result of a DiagnosticsService operation.
 published: true
-date: '2026-12-07T01:00:58.830Z'
+date: '2026-12-07T01:37:43.642Z'
 tags:
   - sdk-generated
 editor: markdown
