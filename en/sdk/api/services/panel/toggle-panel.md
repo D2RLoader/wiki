@@ -2,7 +2,7 @@
 title: PanelService.togglePanel
 description: Closes an open panel or opens a panel that is not open.
 published: true
-date: '2026-12-07T01:00:03.545Z'
+date: '2026-12-07T01:37:25.965Z'
 tags:
   - sdk-generated
 editor: markdown
