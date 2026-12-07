@@ -2,7 +2,7 @@
 title: Types
 description: The structs, enums, callback types, and handles of the Plugin SDK, by header.
 published: true
-date: '2026-12-07T01:00:28.188Z'
+date: '2026-12-07T01:37:33.369Z'
 tags:
   - sdk-generated
 editor: markdown
