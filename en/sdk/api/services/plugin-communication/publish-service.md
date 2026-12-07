@@ -4,7 +4,7 @@ description: >-
   Publishes a named function table for other plugins. The calling plugin is the
   provider.
 published: true
-date: '2026-12-07T01:00:06.475Z'
+date: '2026-12-07T01:37:26.835Z'
 tags:
   - sdk-generated
 editor: markdown
