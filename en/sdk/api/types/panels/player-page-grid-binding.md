@@ -5,7 +5,7 @@ description: >-
   page. The plugin fills this structure during load, while both registrations
   are staged.
 published: true
-date: '2026-12-07T01:02:42.367Z'
+date: '2026-12-07T01:38:09.057Z'
 tags:
   - sdk-generated
 editor: markdown
