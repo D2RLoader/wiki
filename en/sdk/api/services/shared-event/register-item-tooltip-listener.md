@@ -2,7 +2,7 @@
 title: SharedEventService.registerItemTooltipListener
 description: Registers a listener that adds text to a displayed item tooltip.
 published: true
-date: '2026-12-06T23:08:21.201Z'
+date: '2026-12-07T01:00:10.967Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:08:21.201Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/shared-events/result">Result</a> registerItemTooltipListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/shared-events/item-tooltip-listener">const ItemTooltipListener*</a> listener, <a class="d2rl-type" href="/en/sdk/api/types/shared-events">ListenerHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/shared_events.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/shared_events.h</span></div>
 
 <p>Choose Description, Attributes, or ActionFooter. Top and Bottom require anchor None and fallback Omit. AboveAnchor and BelowAnchor require a named anchor and work in Description and Attributes. If the named field is missing, fallback selects the top or bottom of the region or omits the text.</p>
 
