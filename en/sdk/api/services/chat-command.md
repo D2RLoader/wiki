@@ -2,7 +2,7 @@
 title: ChatCommandService
 description: The 4 functions of ChatCommandService, declared in D2RLPlugin/chat_commands.h.
 published: true
-date: '2026-12-07T00:59:06.039Z'
+date: '2026-12-07T01:37:08.895Z'
 tags:
   - sdk-generated
 editor: markdown
