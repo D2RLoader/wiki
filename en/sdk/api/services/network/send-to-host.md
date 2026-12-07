@@ -2,7 +2,7 @@
 title: NetworkService.sendToHost
 description: Sends one plugin message to the host on a connected channel.
 published: true
-date: '2026-12-06T23:08:14.541Z'
+date: '2026-12-07T00:59:50.661Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,11 +11,11 @@ dateCreated: '2026-12-06T23:08:14.541Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/network/result">Result</a> sendToHost( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/network">ChannelHandle</a> handle, <span class="d2rl-type">uint16_t</span> messageId, <span class="d2rl-type">const void*</span> data, <span class="d2rl-type">uint32_t</span> size )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/network.h</span></div>
 
 <p>D2RLoader copies the payload before the call returns. A remote message uses one packet. In the same process, the host message callback can run before the call returns.</p>
 
-<p>Call on the UI thread or the game thread. D2RLoader does not check the calling thread. The packet functions of the game have no lock, and the game may end the process when a different thread calls them.</p>
+<p>D2RLoader does not check the calling thread. The packet functions of the game have no lock, and the game may end the process when another thread calls them.</p>
 
 <h2>Arguments</h2>
 
