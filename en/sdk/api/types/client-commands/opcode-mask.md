@@ -2,7 +2,7 @@
 title: ClientCommands::OpcodeMask
 description: Holds the opcodes a plugin selects. A zero-filled mask holds no opcode.
 published: true
-date: '2026-12-07T01:00:31.759Z'
+date: '2026-12-07T01:37:34.501Z'
 tags:
   - sdk-generated
 editor: markdown
