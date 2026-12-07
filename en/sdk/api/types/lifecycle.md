@@ -2,7 +2,7 @@
 title: Types of lifecycle.h
 description: 'The types of D2RLPlugin/lifecycle.h: 1 struct, 2 enums.'
 published: true
-date: '2026-12-06T23:08:57.042Z'
+date: '2026-12-07T01:01:55.790Z'
 tags:
   - sdk-generated
 editor: markdown
