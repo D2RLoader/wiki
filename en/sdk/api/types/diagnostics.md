@@ -2,7 +2,7 @@
 title: Types of diagnostics.h
 description: 'The types of D2RLPlugin/diagnostics.h: 3 structs, 4 enums, 1 handle.'
 published: true
-date: '2026-12-06T23:08:38.347Z'
+date: '2026-12-07T01:00:56.067Z'
 tags:
   - sdk-generated
 editor: markdown
