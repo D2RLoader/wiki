@@ -2,7 +2,7 @@
 title: WidgetService.setToggleState
 description: Sets the state of a toggle widget. The call does not send a UI message.
 published: true
-date: '2026-12-07T01:00:25.722Z'
+date: '2026-12-07T01:37:32.652Z'
 tags:
   - sdk-generated
 editor: markdown
