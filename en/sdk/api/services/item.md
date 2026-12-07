@@ -2,7 +2,7 @@
 title: ItemService
 description: The 13 functions of ItemService, declared in D2RLPlugin/item.h.
 published: true
-date: '2026-12-07T00:59:33.040Z'
+date: '2026-12-07T01:37:17.106Z'
 tags:
   - sdk-generated
 editor: markdown
