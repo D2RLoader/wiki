@@ -4,7 +4,7 @@ description: >-
   The plugin returns this value to say whether its listener consumed a key
   event.
 published: true
-date: '2026-12-07T01:01:21.334Z'
+date: '2026-12-07T01:37:48.871Z'
 tags:
   - sdk-generated
 editor: markdown
