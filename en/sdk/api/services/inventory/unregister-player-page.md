@@ -4,7 +4,7 @@ description: >-
   Removes a page registration and releases its slot. The plugin can call this
   during unload.
 published: true
-date: '2026-12-07T00:59:31.422Z'
+date: '2026-12-07T01:37:16.621Z'
 tags:
   - sdk-generated
 editor: markdown
