@@ -4,14 +4,14 @@ description: >-
   Holds a service table acquired from another plugin. D2RLoader fills this
   structure after the consumer sets structSize.
 published: true
-date: '2026-12-06T23:09:12.360Z'
+date: '2026-12-07T01:02:45.532Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:12.360Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
 
 <p>Keep the handle until the last call through the table finishes. While the handle is held, the consumer unloads before the provider. Releasing the handle removes that unload dependency for this acquisition.</p>
 
