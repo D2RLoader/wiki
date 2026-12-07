@@ -4,7 +4,7 @@ description: >-
   Runs the next outgoing wrapper layer or the base sender. Each wrapper can do
   this once per command.
 published: true
-date: '2026-12-07T01:02:22.262Z'
+date: '2026-12-07T01:38:03.682Z'
 tags:
   - sdk-generated
 editor: markdown
