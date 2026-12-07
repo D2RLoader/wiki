@@ -4,7 +4,7 @@ description: >-
   Removes a resource that the calling plugin registered. The handle is no longer
   valid after removal.
 published: true
-date: '2026-12-06T23:08:20.625Z'
+date: '2026-12-07T01:00:09.336Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T23:08:20.625Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/resources/result">Result</a> unregisterResource( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/resources">RegistrationHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/resources.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/resources.h</span></div>
 
-<p>The call also accepts a plugin in the Faulted or Closing phase. Removing an active string file attempts to refresh the string tables. Success confirms removal even if that refresh fails.</p>
+<p>A plugin in the Faulted or Closing phase can also call it. The removal of an active string file also refreshes the string tables. Success confirms the removal even if that refresh fails.</p>
 
 <h2>Arguments</h2>
 
