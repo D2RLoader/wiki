@@ -2,7 +2,7 @@
 title: Types of mutations.h
 description: 'The types of D2RLPlugin/mutations.h: 5 structs, 3 enums, 2 handles.'
 published: true
-date: '2026-12-06T23:09:00.469Z'
+date: '2026-12-07T01:02:08.472Z'
 tags:
   - sdk-generated
 editor: markdown
