@@ -4,7 +4,7 @@ description: >-
   Closes a panel and removes its registration. Remove any routes for the panel
   first.
 published: true
-date: '2026-12-07T01:00:04.871Z'
+date: '2026-12-07T01:37:26.328Z'
 tags:
   - sdk-generated
 editor: markdown
