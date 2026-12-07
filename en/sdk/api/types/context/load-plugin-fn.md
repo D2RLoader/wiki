@@ -4,7 +4,7 @@ description: >-
   Initializes a plugin after D2RLoader accepts its information and prepares its
   context.
 published: true
-date: '2026-12-07T01:00:49.263Z'
+date: '2026-12-07T01:37:40.652Z'
 tags:
   - sdk-generated
 editor: markdown
