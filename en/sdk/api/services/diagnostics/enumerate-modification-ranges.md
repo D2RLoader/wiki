@@ -2,7 +2,7 @@
 title: DiagnosticsService.enumerateModificationRanges
 description: Lists the exact byte ranges that differ from the expected bytes at a game RVA.
 published: true
-date: '2026-12-06T23:08:02.013Z'
+date: '2026-12-07T00:59:16.194Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,9 @@ dateCreated: '2026-12-06T23:08:02.013Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/diagnostics/result">Result</a> enumerateModificationRanges( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/diagnostics/hook-query">const HookQuery*</a> query, <a class="d2rl-type" href="/en/sdk/api/types/diagnostics/modification-range">ModificationRange*</a> ranges, <span class="d2rl-type">uint32_t</span> capacity, <span class="d2rl-type">uint32_t*</span> count )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/diagnostics.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.3.0</span><span>D2RLPlugin/diagnostics.h</span></div>
+
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasDiagnosticsServiceField(service, DiagnosticsServiceEnumerateModificationRangesFieldEnd)</code> is true.</p>
 
 <p>Each tracked entry covers the changed bytes that overlap one known plugin patch or hook. Entries can overlap. Untracked entries cover changed bytes with no known owner. Entries are sorted by RVA, then size, then plugin ID. For an inline hook, callThrough is Yes if its recorded call-through address is executable, and No otherwise. Byte patches and untracked changes report Unknown. An executable address alone does not prove a call is safe.</p>
 
