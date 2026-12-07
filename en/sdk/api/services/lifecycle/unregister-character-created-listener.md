@@ -2,7 +2,7 @@
 title: LifecycleService.unregisterCharacterCreatedListener
 description: Removes a character-created listener owned by the calling plugin.
 published: true
-date: '2026-12-07T00:59:40.616Z'
+date: '2026-12-07T01:37:19.372Z'
 tags:
   - sdk-generated
 editor: markdown
