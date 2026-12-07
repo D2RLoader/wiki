@@ -4,7 +4,7 @@ description: >-
   Chooses changes for a natural monster spawn in an active Terror Zone with a
   positive Herald tier. The host also calls it for HeraldBossGroup tests.
 published: true
-date: '2026-12-07T01:01:02.576Z'
+date: '2026-12-07T01:37:44.682Z'
 tags:
   - sdk-generated
 editor: markdown
