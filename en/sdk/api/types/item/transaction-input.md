@@ -2,14 +2,14 @@
 title: Items::TransactionInput
 description: Describes one item that the plugin wants to consume in an exchange.
 published: true
-date: '2026-12-06T23:08:55.437Z'
+date: '2026-12-07T01:01:50.550Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:55.437Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/item.h</span></div>
 
 <h2>Fields</h2>
 
