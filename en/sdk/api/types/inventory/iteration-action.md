@@ -4,7 +4,7 @@ description: >-
   Tells D2RLoader whether to visit more items after an ItemCallback call. The
   plugin returns this value.
 published: true
-date: '2026-12-07T01:01:27.265Z'
+date: '2026-12-07T01:37:50.353Z'
 tags:
   - sdk-generated
 editor: markdown
