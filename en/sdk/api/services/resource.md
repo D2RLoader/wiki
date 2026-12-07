@@ -2,7 +2,7 @@
 title: ResourceService
 description: The 3 functions of ResourceService, declared in D2RLPlugin/resources.h.
 published: true
-date: '2026-12-07T01:00:08.092Z'
+date: '2026-12-07T01:37:27.351Z'
 tags:
   - sdk-generated
 editor: markdown
