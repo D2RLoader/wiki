@@ -2,7 +2,7 @@
 title: SharedEvents::UiMessageCallback
 description: Observes a UI message before normal handling and can stop its delivery.
 published: true
-date: '2026-12-06T23:09:18.261Z'
+date: '2026-12-07T01:03:00.910Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:09:18.261Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/shared-events/ui-message-action">UiMessageAction</a> SharedEvents::UiMessageCallback( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/shared-events/ui-message-event">const UiMessageEvent*</a> event, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Called on the UI thread</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/shared_events.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Called on the UI thread</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/shared_events.h</span></div>
 
 <h2>Arguments</h2>
 
