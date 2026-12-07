@@ -4,7 +4,7 @@ description: >-
   Compares live bytes at a game RVA with the expected bytes and reports the
   status of the whole range.
 published: true
-date: '2026-12-07T00:59:17.009Z'
+date: '2026-12-07T01:37:12.296Z'
 tags:
   - sdk-generated
 editor: markdown
