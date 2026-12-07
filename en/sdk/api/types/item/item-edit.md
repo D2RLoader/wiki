@@ -4,14 +4,14 @@ description: >-
   Describes an edit that the plugin requests on an existing item. The item keeps
   its handle and native unit.
 published: true
-date: '2026-12-06T23:08:53.114Z'
+date: '2026-12-07T01:01:43.436Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:53.114Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/item.h</span></div>
 
 <p>D2RLoader cannot safely reverse the game's 3/2 base stat adjustment for ethereal items. An edit cannot turn the ethereal state off.</p>
 
