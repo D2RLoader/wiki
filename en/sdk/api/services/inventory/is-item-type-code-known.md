@@ -2,7 +2,7 @@
 title: InventoryService.isItemTypeCodeKnown
 description: Tests whether the active RotW ItemTypes table contains an item type code.
 published: true
-date: '2026-12-06T23:08:07.482Z'
+date: '2026-12-07T00:59:30.602Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,9 @@ dateCreated: '2026-12-06T23:08:07.482Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/inventory/result">Result</a> isItemTypeCodeKnown( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/inventory/item-type-four-cc">ItemTypeFourCC</a> itemType, <span class="d2rl-type">bool*</span> known )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
 
-<p>Call on the UI thread or the game thread. D2RLoader does not check the calling thread. The call reads the table rows in place, and a table reload can free them while a different thread reads them.</p>
+<p>D2RLoader does not check the calling thread. The call reads the table rows in place, and a table reload can free them while a different thread reads them.</p>
 
 <h2>Arguments</h2>
 
