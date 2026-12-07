@@ -5,7 +5,7 @@ description: >-
   Overlay coordinates use the top-left corner of the client area as (0, 0). The
   frame pointer is valid only during the callback.
 published: true
-date: '2026-12-07T01:02:32.967Z'
+date: '2026-12-07T01:38:06.278Z'
 tags:
   - sdk-generated
 editor: markdown
