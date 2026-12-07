@@ -5,7 +5,7 @@ description: >-
   calling getMetrics. D2RLoader samples metrics even if the plugin has no frame
   callback.
 published: true
-date: '2026-12-07T01:02:34.724Z'
+date: '2026-12-07T01:38:06.727Z'
 tags:
   - sdk-generated
 editor: markdown
