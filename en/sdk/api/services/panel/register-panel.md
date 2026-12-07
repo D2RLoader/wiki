@@ -4,7 +4,7 @@ description: >-
   Registers a panel by its plugin-local name and writes its handle. This call
   does not open the panel.
 published: true
-date: '2026-12-07T01:00:03.104Z'
+date: '2026-12-07T01:37:25.842Z'
 tags:
   - sdk-generated
 editor: markdown
