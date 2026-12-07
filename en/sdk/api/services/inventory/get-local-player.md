@@ -4,7 +4,7 @@ description: >-
   Gets a handle for the local client player. The handle belongs to the plugin
   and becomes stale in a new session.
 published: true
-date: '2026-12-06T23:08:07.043Z'
+date: '2026-12-07T00:59:29.430Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T23:08:07.043Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/inventory/result">Result</a> getLocalPlayer( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/handles">PlayerHandle*</a> player )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
 
-<p>Capture the handle on the UI thread. Use it for reads on that thread or in a game-thread callback.</p>
+<p>Use the handle for reads on the UI thread or in a game-thread callback.</p>
 
 <h2>Arguments</h2>
 
