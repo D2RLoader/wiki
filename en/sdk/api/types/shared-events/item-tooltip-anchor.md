@@ -2,7 +2,7 @@
 title: SharedEvents::ItemTooltipAnchor
 description: Selects the tooltip line to place an item text addition next to.
 published: true
-date: '2026-12-07T01:02:55.888Z'
+date: '2026-12-07T01:38:13.167Z'
 tags:
   - sdk-generated
 editor: markdown
