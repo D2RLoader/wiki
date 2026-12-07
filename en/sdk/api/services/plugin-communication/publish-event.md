@@ -4,7 +4,7 @@ description: >-
   Sends an event from the calling plugin to matching subscribers in the same
   process.
 published: true
-date: '2026-12-07T01:00:06.079Z'
+date: '2026-12-07T01:37:26.709Z'
 tags:
   - sdk-generated
 editor: markdown
