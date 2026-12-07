@@ -4,7 +4,7 @@ description: >-
   Sets or clears the item admission policy for one registered page. The plugin
   fills this structure.
 published: true
-date: '2026-12-07T01:01:32.132Z'
+date: '2026-12-07T01:37:51.608Z'
 tags:
   - sdk-generated
 editor: markdown
