@@ -2,7 +2,7 @@
 title: SharedEventService.unregisterItemTooltipEditListener
 description: Removes a listener that edits existing item tooltip text.
 published: true
-date: '2026-12-07T01:00:12.155Z'
+date: '2026-12-07T01:37:28.571Z'
 tags:
   - sdk-generated
 editor: markdown
