@@ -2,7 +2,7 @@
 title: PluginApi.queryService
 description: Gets a D2RLoader service table by ID and exact ABI version.
 published: true
-date: '2026-12-06T22:22:46.571Z'
+date: '2026-12-07T00:59:04.015Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,9 @@ dateCreated: '2026-12-06T22:22:46.571Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/services/service-query-result">ServiceQueryResult</a> queryService( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/services/service-id">ServiceId</a> serviceId, <span class="d2rl-type">uint32_t</span> serviceVersion, <span class="d2rl-type">const void**</span> service )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/context.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/context.h</span></div>
+
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasPluginApiField(api, PluginApiQueryServiceSize)</code> is true.</p>
 
 <p>D2RLoader owns the table. Do not change or free it. Check the table size before using fields that may be absent. A query can also succeed during plugin cleanup. Each function in the table has its own call rules.</p>
 
