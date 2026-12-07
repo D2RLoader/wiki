@@ -5,18 +5,18 @@ description: >-
   after curse resistance and immunity checks, but before it decides what to do
   with an existing state.
 published: true
-date: '2026-12-06T23:08:33.185Z'
+date: '2026-12-07T01:00:44.348Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:33.185Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <p>The listener can change value, duration, action, and the level of an ordinary state. For burn and poison, a value or duration of zero or less prevents the application, as Reject does. With stacking poison, the existing state matches the source, skill ID, level, and contributor ID.</p>
 
-<p>D2RLoader 1.4.1 added the fields from difficulty through sourceRootOwnerUnit and support for changing level. Before accessing those fields, call HasTimedStateEventField with TimedStateEventRootOwnerFieldEnd. Older versions send a smaller event and ignore changes to level.</p>
+<p>Before you read the fields from difficulty through sourceRootOwnerUnit, call HasTimedStateEventField with TimedStateEventRootOwnerFieldEnd. A D2RLoader that sends a smaller event also ignores changes to level.</p>
 
 <h2>Fields</h2>
 
@@ -40,10 +40,10 @@ dateCreated: '2026-12-06T23:08:33.185Z'
 <tr><td><span class="d2rl-name">existingFramesLeft</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The matching state's remaining game frames, or zero if there is no future expiry or no matching state.</td></tr>
 <tr><td><span class="d2rl-name">action</span></td><td><a class="d2rl-type" href="/en/sdk/api/types/combat/state-action">StateAction</a></td><td>The rule to use for the state application. D2RLoader starts with Native. The listener can change it.</td></tr>
 <tr><td><span class="d2rl-name">reserved</span></td><td><span class="d2rl-type">uint32_t</span></td><td>Reserved for future use. D2RLoader sets it to zero.</td></tr>
-<tr><td><span class="d2rl-name">difficulty</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The game's difficulty. Zero is Normal, one is Nightmare, and two is Hell. <span class="d2rl-since">Since SDK 0.5.0</span> <span class="d2rl-new">NEW</span></td></tr>
-<tr><td><span class="d2rl-name">existingLevel</span></td><td><span class="d2rl-type">int32_t</span></td><td>The matching state's stored level. Burn and events without a matching state supply zero. <span class="d2rl-since">Since SDK 0.5.0</span> <span class="d2rl-new">NEW</span></td></tr>
-<tr><td><span class="d2rl-name">sourceRootOwner</span></td><td><a class="d2rl-type" href="/en/sdk/api/types/lifecycle-events/unit-identity">Lifecycle::UnitIdentity</a></td><td>The identity of the root owner. D2RLoader first resolves a missile to its shooter if it can find the shooter. It then follows up to 16 monster owners, including owners of minions, summons, and hirelings. A player's summon or its missile can resolve to the player. With no owner, this is the source itself. With no source, the type is Invalid. <span class="d2rl-since">Since SDK 0.5.0</span> <span class="d2rl-new">NEW</span></td></tr>
-<tr><td><span class="d2rl-name">sourceRootOwnerUnit</span></td><td><span class="d2rl-type">void*</span></td><td>The native Unit object for sourceRootOwner, or null if there is no source. <span class="d2rl-since">Since SDK 0.5.0</span> <span class="d2rl-new">NEW</span></td></tr>
+<tr><td><span class="d2rl-name">difficulty</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The game's difficulty. Zero is Normal, one is Nightmare, and two is Hell. <span class="d2rl-since">API v0.5.0</span> <span class="d2rl-new">NEW</span></td></tr>
+<tr><td><span class="d2rl-name">existingLevel</span></td><td><span class="d2rl-type">int32_t</span></td><td>The matching state's stored level. Burn and events without a matching state supply zero. <span class="d2rl-since">API v0.5.0</span> <span class="d2rl-new">NEW</span></td></tr>
+<tr><td><span class="d2rl-name">sourceRootOwner</span></td><td><a class="d2rl-type" href="/en/sdk/api/types/lifecycle-events/unit-identity">Lifecycle::UnitIdentity</a></td><td>The identity of the root owner. D2RLoader first resolves a missile to its shooter if it can find the shooter. It then follows up to 16 monster owners, including owners of minions, summons, and hirelings. A player's summon or its missile can resolve to the player. With no owner, this is the source itself. With no source, the type is Invalid. <span class="d2rl-since">API v0.5.0</span> <span class="d2rl-new">NEW</span></td></tr>
+<tr><td><span class="d2rl-name">sourceRootOwnerUnit</span></td><td><span class="d2rl-type">void*</span></td><td>The native Unit object for sourceRootOwner, or null if there is no source. <span class="d2rl-since">API v0.5.0</span> <span class="d2rl-new">NEW</span></td></tr>
 </tbody></table>
 
 <h2>Used by</h2>
