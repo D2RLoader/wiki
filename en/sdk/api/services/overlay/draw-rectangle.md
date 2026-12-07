@@ -2,7 +2,7 @@
 title: OverlayService.drawRectangle
 description: Draws a rectangle outline with sharp corners.
 published: true
-date: '2026-12-06T23:08:16.429Z'
+date: '2026-12-07T00:59:56.674Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,9 @@ dateCreated: '2026-12-06T23:08:16.429Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/overlay/result">Result</a> drawRectangle( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/overlay/rectangle-request">const RectangleRequest*</a> request )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Inside its callback</span><span>After load</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Inside its callback</span><span>After load</span><span>API v0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
 
-<p>Call from inside the frame callback with the canvas of that callback. A positive rounding value leaves the corners sharp.</p>
+<p>Use the canvas of the current frame callback. A positive rounding value leaves the corners sharp.</p>
 
 <h2>Arguments</h2>
 
