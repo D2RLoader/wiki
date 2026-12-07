@@ -4,7 +4,7 @@ description: >-
   Removes a custom table owned by the calling plugin. The handle no longer
   identifies a registered table.
 published: true
-date: '2026-12-07T00:59:13.248Z'
+date: '2026-12-07T01:37:11.189Z'
 tags:
   - sdk-generated
 editor: markdown
