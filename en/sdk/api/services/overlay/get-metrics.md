@@ -4,7 +4,7 @@ description: >-
   Reads the metrics of the latest overlay frame. A plugin does not need to
   register a callback to read them.
 published: true
-date: '2026-12-07T00:59:57.492Z'
+date: '2026-12-07T01:37:24.256Z'
 tags:
   - sdk-generated
 editor: markdown
