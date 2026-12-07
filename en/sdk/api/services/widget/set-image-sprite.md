@@ -4,7 +4,7 @@ description: >-
   Changes the sprite of an ImageWidget and fits it inside a box without a change
   of its proportions.
 published: true
-date: '2026-12-06T23:08:25.868Z'
+date: '2026-12-07T01:00:24.063Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,9 @@ dateCreated: '2026-12-06T23:08:25.868Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/widgets/result">Result</a> setImageSprite( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/widgets">WidgetHandle</a> handle, <span class="d2rl-type">const char*</span> filename, <a class="d2rl-type" href="/en/sdk/api/types/widgets/rect">const Rect*</a> box )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/widgets.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>API v0.4.0</span><span>D2RLPlugin/widgets.h</span></div>
+
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasWidgetServiceField(service, WidgetServiceSetImageSpriteFieldEnd)</code> is true.</p>
 
 <h2>Arguments</h2>
 
