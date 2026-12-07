@@ -2,14 +2,14 @@
 title: Input::KeyListenerRegistration
 description: Describes a key listener that the plugin registers while it loads.
 published: true
-date: '2026-12-06T23:08:46.221Z'
+date: '2026-12-07T01:01:22.269Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:46.221Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/input.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/input.h</span></div>
 
 <p>On the key-down path, listeners run before plugin actions and D2R key bindings. Return Block to consume the event. On the global key-up path, listeners run before plugin action releases. Bound releases can bypass listeners.</p>
 
