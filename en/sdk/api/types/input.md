@@ -4,7 +4,7 @@ description: >-
   The types of D2RLPlugin/input.h: 5 structs, 8 enums, 2 callback types, 2
   handles.
 published: true
-date: '2026-12-06T23:08:44.316Z'
+date: '2026-12-07T01:01:15.598Z'
 tags:
   - sdk-generated
 editor: markdown
