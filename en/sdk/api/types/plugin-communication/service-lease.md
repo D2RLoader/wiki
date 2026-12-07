@@ -4,7 +4,7 @@ description: >-
   Holds a typed service table and owns its acquisition handle. The SDK fills
   this lease on a successful Acquire call.
 published: true
-date: '2026-12-07T01:02:48.593Z'
+date: '2026-12-07T01:38:11.007Z'
 tags:
   - sdk-generated
 editor: markdown
