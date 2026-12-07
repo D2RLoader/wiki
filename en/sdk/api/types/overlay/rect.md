@@ -5,7 +5,7 @@ description: >-
   must be finite. The left edge cannot exceed the right edge, and the top edge
   cannot exceed the bottom edge.
 published: true
-date: '2026-12-07T01:02:35.996Z'
+date: '2026-12-07T01:38:07.071Z'
 tags:
   - sdk-generated
 editor: markdown
