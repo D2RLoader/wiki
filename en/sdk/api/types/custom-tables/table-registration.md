@@ -4,7 +4,7 @@ description: >-
   Describes a custom table and its row layout. The plugin fills this structure
   before calling registerTable.
 published: true
-date: '2026-12-07T01:00:52.898Z'
+date: '2026-12-07T01:37:41.878Z'
 tags:
   - sdk-generated
 editor: markdown
