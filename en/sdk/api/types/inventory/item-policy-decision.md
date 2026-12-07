@@ -4,14 +4,14 @@ description: >-
   Tells D2RLoader whether an item can enter a custom player page. The plugin
   returns this value.
 published: true
-date: '2026-12-06T23:08:47.456Z'
+date: '2026-12-07T01:01:25.923Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:47.456Z'
 ---
 
-<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
+<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
 
 <h2>Values</h2>
 
