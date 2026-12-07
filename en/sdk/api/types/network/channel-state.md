@@ -2,7 +2,7 @@
 title: Network::ChannelState
 description: Describes the channel registration, separate from its connection to the host.
 published: true
-date: '2026-12-07T01:02:14.731Z'
+date: '2026-12-07T01:38:01.745Z'
 tags:
   - sdk-generated
 editor: markdown
