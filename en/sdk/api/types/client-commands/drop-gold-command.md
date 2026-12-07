@@ -4,7 +4,7 @@ description: >-
   Requests that the host drop part or all of the player's carried gold on the
   ground.
 published: true
-date: '2026-12-07T01:00:31.369Z'
+date: '2026-12-07T01:37:34.386Z'
 tags:
   - sdk-generated
 editor: markdown
