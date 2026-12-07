@@ -2,7 +2,7 @@
 title: InventoryService
 description: The 14 functions of InventoryService, declared in D2RLPlugin/inventory.h.
 published: true
-date: '2026-12-07T00:59:25.863Z'
+date: '2026-12-07T01:37:14.926Z'
 tags:
   - sdk-generated
 editor: markdown
