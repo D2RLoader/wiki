@@ -2,7 +2,7 @@
 title: WidgetService.getText
 description: Reads the label of a TextBoxWidget. It does not read an input box.
 published: true
-date: '2026-12-06T23:08:24.764Z'
+date: '2026-12-07T01:00:20.690Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,9 @@ dateCreated: '2026-12-06T23:08:24.764Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/widgets/result">Result</a> getText( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/widgets">WidgetHandle</a> handle, <span class="d2rl-type">char*</span> output, <span class="d2rl-type">uint32_t</span> outputSize, <span class="d2rl-type">uint32_t*</span> requiredSize )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/widgets.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>API v0.4.0</span><span>D2RLPlugin/widgets.h</span></div>
+
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasWidgetServiceField(service, WidgetServiceGetTextFieldEnd)</code> is true.</p>
 
 <h2>Arguments</h2>
 
