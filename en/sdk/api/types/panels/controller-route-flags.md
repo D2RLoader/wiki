@@ -4,7 +4,7 @@ description: >-
   Selects how a controller route presents its panel. The plugin sets these bits
   in ControllerRouteRegistration.
 published: true
-date: '2026-12-07T01:02:39.880Z'
+date: '2026-12-07T01:38:08.236Z'
 tags:
   - sdk-generated
 editor: markdown
