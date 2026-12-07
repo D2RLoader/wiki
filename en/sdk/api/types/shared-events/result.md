@@ -2,7 +2,7 @@
 title: SharedEvents::Result
 description: Reports the result of registering or unregistering a shared event listener.
 published: true
-date: '2026-12-07T01:03:00.140Z'
+date: '2026-12-07T01:38:14.486Z'
 tags:
   - sdk-generated
 editor: markdown
