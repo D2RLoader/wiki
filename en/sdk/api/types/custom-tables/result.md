@@ -2,7 +2,7 @@
 title: CustomTables::Result
 description: Reports the outcome of a CustomTableService call.
 published: true
-date: '2026-12-07T01:00:51.707Z'
+date: '2026-12-07T01:37:41.511Z'
 tags:
   - sdk-generated
 editor: markdown
