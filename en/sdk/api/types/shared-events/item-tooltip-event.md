@@ -4,14 +4,14 @@ description: >-
   Holds one listener's text addition just before the game shows an item tooltip.
   D2RLoader fills this structure.
 published: true
-date: '2026-12-06T23:09:17.255Z'
+date: '2026-12-07T01:02:58.240Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:17.255Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/shared_events.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/shared_events.h</span></div>
 
 <p>Item text starts in neutral white so it does not inherit a requirement or property color. An inline D2R color marker can change it. The event and text buffer are valid only during the callback on the UI thread.</p>
 
