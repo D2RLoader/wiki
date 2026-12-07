@@ -4,7 +4,7 @@ description: >-
   Lets the plugin release its resources when D2RLoader unloads it. The
   D2RLoaderUnloadPlugin export is optional.
 published: true
-date: '2026-12-07T01:00:50.140Z'
+date: '2026-12-07T01:37:40.974Z'
 tags:
   - sdk-generated
 editor: markdown
