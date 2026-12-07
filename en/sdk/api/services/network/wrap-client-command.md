@@ -4,7 +4,7 @@ description: >-
   Adds a wrapper to one client command on the host. The wrapper can run the next
   layer or stop the command.
 published: true
-date: '2026-12-06T23:08:15.557Z'
+date: '2026-12-07T00:59:54.037Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,13 @@ dateCreated: '2026-12-06T23:08:15.557Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/network/result">Result</a> wrapClientCommand( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/network/client-command-wrapper-registration">const ClientCommandWrapperRegistration*</a> registration, <a class="d2rl-type" href="/en/sdk/api/types/network">ClientCommandWrapperHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/network.h</span></div>
 
-<p>The host game thread runs wrappers in plugin load order, then calls the handler if the chain reaches it. A local game also has a host. A remote client gets no calls. The request and its bytes are read-only and valid only during the callback. Call callNext at most once and only on that thread. Return PassThrough to keep the result of callNext. The host can retry a command, so the wrapper can see it again. Return quickly, without waiting. A wrapper registered during load starts after the plugin loads. D2RLoader removes it when the plugin unloads. D2RLoader logs the chain for the opcode when a wrapper is added or removed. Older V1 tables may omit this member. Check NetworkServiceWrapClientCommandFieldEnd with HasNetworkServiceField.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasNetworkServiceField(service, NetworkServiceWrapClientCommandFieldEnd)</code> is true.</p>
+
+<p>The host game thread runs wrappers in plugin load order, then calls the handler if the chain reaches it. A local game also has a host, but a remote client gets no calls. The request and its bytes are read-only and valid only during the callback. Call callNext at most once and only on that thread. Return PassThrough to keep the result of callNext. The host can retry a command, so the wrapper can see it again.</p>
+
+<p>Return quickly, without waiting. A wrapper registered during load starts after the plugin loads, and D2RLoader removes it when the plugin unloads. D2RLoader logs the chain for the opcode when a wrapper is added or removed.</p>
 
 <h2>Arguments</h2>
 
