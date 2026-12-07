@@ -4,7 +4,7 @@ description: >-
   Describes an event to send to plugins in the same process. The publishing
   plugin fills this request.
 published: true
-date: '2026-12-07T01:02:47.453Z'
+date: '2026-12-07T01:38:10.648Z'
 tags:
   - sdk-generated
 editor: markdown
