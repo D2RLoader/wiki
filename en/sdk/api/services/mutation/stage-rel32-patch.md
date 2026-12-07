@@ -4,7 +4,7 @@ description: >-
   Stages a near relative call or jump. It copies the request and expected bytes
   without changing game memory.
 published: true
-date: '2026-12-06T23:08:13.087Z'
+date: '2026-12-07T00:59:46.200Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:13.087Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/mutations/result">Result</a> stageRel32Patch( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/mutations">TransactionHandle</a> transaction, <a class="d2rl-type" href="/en/sdk/api/types/mutations/rel32-patch-request">const Rel32PatchRequest*</a> request, <a class="d2rl-type" href="/en/sdk/api/types/mutations">OperationHandle*</a> operation )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/mutations.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.3.0</span><span>D2RLPlugin/mutations.h</span></div>
 
 <p>Both RVAs must be inside D2R.exe. Use stageRelay for a destination outside the image. A relay target must start at a slot that this plugin staged in this transaction or wrote in an earlier transaction that is still committed. Commit checks these rules and fills any bytes after the five-byte instruction with NOPs.</p>
 
