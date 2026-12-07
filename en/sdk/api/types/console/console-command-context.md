@@ -4,14 +4,14 @@ description: >-
   Holds the command input and the plugin context. D2RLoader fills this structure
   for the command callback.
 published: true
-date: '2026-12-06T23:08:33.907Z'
+date: '2026-12-07T01:00:46.351Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:33.907Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/console.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/console.h</span></div>
 
 <p>The structure and its text are valid only during the callback.</p>
 
