@@ -4,14 +4,14 @@ description: >-
   Tells the client to move a unit to a tile without walking. The game calls this
   a warp. The command has 11 bytes.
 published: true
-date: '2026-12-06T23:09:15.039Z'
+date: '2026-12-07T01:02:52.455Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:15.039Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/server_commands.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>API v0.5.0</span><span>D2RLPlugin/server_commands.h</span></div>
 
 <p>The client ignores the command if the unit is already on the destination tile. Example: unitType 1, unitId 0x2A, x 5120, y 5730, and flags 0 move that monster to tile (5120, 5730).</p>
 
