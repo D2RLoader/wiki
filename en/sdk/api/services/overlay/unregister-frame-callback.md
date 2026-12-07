@@ -4,7 +4,7 @@ description: >-
   Removes a frame callback. This call waits for a running callback to finish
   unless the callback removes itself.
 published: true
-date: '2026-12-06T23:08:17.411Z'
+date: '2026-12-07T00:59:59.548Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,7 @@ dateCreated: '2026-12-06T23:08:17.411Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/overlay/result">Result</a> unregisterFrameCallback( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/overlay">CallbackHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
-
-<p>The plugin can remove a callback while it loads, while it is active, or during cleanup.</p>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>API v0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
 
 <h2>Arguments</h2>
 
