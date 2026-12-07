@@ -4,7 +4,7 @@ description: >-
   The types of D2RLPlugin/network.h: 13 structs, 11 enums, 11 callback types, 7
   handles.
 published: true
-date: '2026-12-07T01:02:13.284Z'
+date: '2026-12-07T01:38:01.389Z'
 tags:
   - sdk-generated
 editor: markdown
