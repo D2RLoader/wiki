@@ -4,7 +4,7 @@ description: >-
   Reports a completed data-table load. D2RLoader fills this structure for the
   listener. The event pointer is valid only until the listener returns.
 published: true
-date: '2026-12-07T01:02:01.299Z'
+date: '2026-12-07T01:37:58.757Z'
 tags:
   - sdk-generated
 editor: markdown
