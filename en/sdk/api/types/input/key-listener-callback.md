@@ -2,7 +2,7 @@
 title: Input::KeyListenerCallback
 description: Receives a local keyboard event before action dispatch on the listener path.
 published: true
-date: '2026-12-06T23:08:46.059Z'
+date: '2026-12-07T01:01:21.809Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,9 @@ dateCreated: '2026-12-06T23:08:46.059Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/input/key-event-result">KeyEventResult</a> Input::KeyListenerCallback( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/input/key-event">const KeyEvent*</a> event, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Called on the UI thread</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/input.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Called on the UI thread</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/input.h</span></div>
 
-<p>D2RLoader calls listeners in registration order. For a tracked key, a blocked press also marks its release as consumed. Blocking a release on the global key-up path does not stop matching action releases. D2RLoader calls the listener during UI input dispatch and does not check the calling thread.</p>
+<p>D2RLoader calls listeners in registration order. For a tracked key, a blocked press also marks its release as consumed. Blocking a release on the global key-up path does not stop matching action releases.</p>
 
 <h2>Arguments</h2>
 
