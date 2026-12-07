@@ -4,7 +4,7 @@ description: >-
   Describes a Crushing Blow before it removes life. D2RLoader fills the event,
   and the listener can change damage.
 published: true
-date: '2026-12-07T01:00:33.714Z'
+date: '2026-12-07T01:37:35.134Z'
 tags:
   - sdk-generated
 editor: markdown
