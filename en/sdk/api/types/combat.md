@@ -4,7 +4,7 @@ description: >-
   The types of D2RLPlugin/combat.h: 14 structs, 9 enums, 7 callback types, 1
   handle.
 published: true
-date: '2026-12-07T01:00:32.938Z'
+date: '2026-12-07T01:37:34.878Z'
 tags:
   - sdk-generated
 editor: markdown
