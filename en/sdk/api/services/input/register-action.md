@@ -2,7 +2,7 @@
 title: InputService.registerAction
 description: Registers a named keyboard action for the local game's Controls menu.
 published: true
-date: '2026-12-07T00:59:24.187Z'
+date: '2026-12-07T01:37:14.461Z'
 tags:
   - sdk-generated
 editor: markdown
