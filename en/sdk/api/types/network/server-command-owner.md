@@ -2,7 +2,7 @@
 title: Network::ServerCommandOwner
 description: Identifies who handled a server command, or who decided not to handle it.
 published: true
-date: '2026-12-07T01:02:28.768Z'
+date: '2026-12-07T01:38:05.236Z'
 tags:
   - sdk-generated
 editor: markdown
