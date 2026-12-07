@@ -2,7 +2,7 @@
 title: StatService.readUnitStat
 description: Reads one stat layer from a game unit, including a client copy.
 published: true
-date: '2026-12-06T23:08:22.187Z'
+date: '2026-12-07T01:00:13.774Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,9 @@ dateCreated: '2026-12-06T23:08:22.187Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/stats/result">Result</a> readUnitStat( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <span class="d2rl-type">void*</span> unit, <span class="d2rl-type">uint32_t</span> statId, <span class="d2rl-type">uint32_t</span> layer, <a class="d2rl-type" href="/en/sdk/api/types/stats/value-kind">ValueKind</a> kind, <span class="d2rl-type">int32_t*</span> value )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Owning thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/stats.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Owning thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/stats.h</span></div>
 
-<p>Base and Effective read the stored values without starting a calculation. A rule can read them in its callback. Native reads the game's result without applying the rules of that stat. It uses the effective value when no rule for the stat is active. When it calculates a value, it does not store it. The calculation can apply rules of other stats outside a stat rule callback. Native applies the game's read minimum, so it can differ from nativeValue. Call it on the thread that owns the unit. For a server unit, that is the game thread. D2RLoader does not check the calling thread.</p>
+<p>Base and Effective read the stored values without starting a calculation. A rule can read them in its callback. Native reads the game's result without applying the rules of that stat. It uses the effective value when no rule for the stat is active. When it calculates a value, it does not store it. The calculation can apply rules of other stats outside a stat rule callback. Native applies the game's read minimum, so it can differ from nativeValue. D2RLoader does not check the calling thread. For a server unit, the thread that owns the unit is the game thread.</p>
 
 <h2>Arguments</h2>
 
