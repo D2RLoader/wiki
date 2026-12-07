@@ -4,7 +4,7 @@ description: >-
   The plugin returns this value to say whether it consumed an action press.
   D2RLoader ignores the value for releases.
 published: true
-date: '2026-12-07T01:01:18.272Z'
+date: '2026-12-07T01:37:48.188Z'
 tags:
   - sdk-generated
 editor: markdown
