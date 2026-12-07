@@ -2,7 +2,7 @@
 title: PluginApi
 description: The 15 functions of PluginApi, declared in D2RLPlugin/context.h.
 published: true
-date: '2026-12-07T00:58:59.480Z'
+date: '2026-12-07T01:37:06.614Z'
 tags:
   - sdk-generated
 editor: markdown
