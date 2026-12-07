@@ -2,7 +2,7 @@
 title: EncounterService.unregisterProvider
 description: Removes the encounter provider that the plugin registered.
 published: true
-date: '2026-12-06T23:08:03.065Z'
+date: '2026-12-07T00:59:18.607Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:08:03.065Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/encounters/result">Result</a> unregisterProvider( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/encounters">ProviderHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/encounters.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/encounters.h</span></div>
 
 <p>A callback can still run after this call returns if D2RLoader already selected it.</p>
 
