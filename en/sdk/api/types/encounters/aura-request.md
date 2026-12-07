@@ -4,14 +4,14 @@ description: >-
   Describes the aura choices for a unique monster with Aura Enchanted. D2RLoader
   fills it for decideAura.
 published: true
-date: '2026-12-06T23:08:39.981Z'
+date: '2026-12-07T01:01:00.468Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:39.981Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/encounters.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/encounters.h</span></div>
 
 <p>The game can roll again for the same monster, for example when it binds a demon or loads a saved bound demon. Use only the request to choose auras, for example by using seed for a weighted roll. The request and its game and unit pointers are valid only during the callback.</p>
 
