@@ -2,7 +2,7 @@
 title: LifecycleService.unregisterMonsterDeathListener
 description: Removes a monster-death listener owned by the calling plugin.
 published: true
-date: '2026-12-07T00:59:41.813Z'
+date: '2026-12-07T01:37:19.734Z'
 tags:
   - sdk-generated
 editor: markdown
