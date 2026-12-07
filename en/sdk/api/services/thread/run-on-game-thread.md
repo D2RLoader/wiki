@@ -2,7 +2,7 @@
 title: ThreadService.runOnGameThread
 description: Queues a callback for a later update of the current game on the host.
 published: true
-date: '2026-12-06T23:08:23.009Z'
+date: '2026-12-07T01:00:16.244Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:08:23.009Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/threads/result">Result</a> runOnGameThread( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/threads/callback">Callback</a> callback, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/threads.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/threads.h</span></div>
 
 <p>This call does not wait for the callback. D2RLoader runs it at most once and discards it if the plugin unloads first. D2RLoader also discards it if the game session no longer matches when it processes the queue. Change items and use native item pointers only from a game callback. A remote TCP/IP client must ask the host.</p>
 
