@@ -4,7 +4,7 @@ description: >-
   Describes one stat calculation. D2RLoader fills this structure for each
   matching rule callback.
 published: true
-date: '2026-12-07T01:03:03.598Z'
+date: '2026-12-07T01:38:15.515Z'
 tags:
   - sdk-generated
 editor: markdown
