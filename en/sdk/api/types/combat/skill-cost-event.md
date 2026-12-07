@@ -4,7 +4,7 @@ description: >-
   Describes the resource cost of a player skill. D2RLoader fills the event
   during the affordability check or payment.
 published: true
-date: '2026-12-07T01:00:42.354Z'
+date: '2026-12-07T01:37:38.594Z'
 tags:
   - sdk-generated
 editor: markdown
