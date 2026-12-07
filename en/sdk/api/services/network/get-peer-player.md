@@ -4,7 +4,7 @@ description: >-
   Finds the host's player unit for a connected peer and returns a player handle
   for your plugin.
 published: true
-date: '2026-12-07T00:59:48.317Z'
+date: '2026-12-07T01:37:21.684Z'
 tags:
   - sdk-generated
 editor: markdown
