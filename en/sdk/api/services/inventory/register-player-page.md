@@ -4,7 +4,7 @@ description: >-
   Registers a custom player page and reserves its slot. A page registered during
   plugin load becomes active on commit.
 published: true
-date: '2026-12-06T23:08:07.619Z'
+date: '2026-12-07T00:59:30.999Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:07.619Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/inventory/result">Result</a> registerPlayerPage( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/inventory/player-page-registration">const PlayerPageRegistration*</a> registration, <a class="d2rl-type" href="/en/sdk/api/types/inventory">PageRegistrationHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
 
 <p>Retail saves allow one custom page and do not record its owner. Extended saves allow up to 247 custom pages and identify each page by plugin ID and logicalId. Keep both IDs stable between releases.</p>
 
