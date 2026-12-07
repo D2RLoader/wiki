@@ -2,7 +2,7 @@
 title: Inventory::ItemCallback
 description: Receives one matching item during forEachInventoryItem or forEachGroundItem.
 published: true
-date: '2026-12-06T23:08:46.825Z'
+date: '2026-12-07T01:01:24.154Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:08:46.825Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/inventory/iteration-action">IterationAction</a> Inventory::ItemCallback( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/item/item-info">const Items::ItemInfo*</a> item, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Called on the calling thread</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Called on the calling thread</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
 
 <p>D2RLoader calls this function before the enumeration call returns. On the game thread it visits server items. On the UI thread outside a game callback it visits client items. Returning an invalid value ends the enumeration with CallbackFault.</p>
 
