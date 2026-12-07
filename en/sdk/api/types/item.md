@@ -2,7 +2,7 @@
 title: Types of item.h
 description: 'The types of D2RLPlugin/item.h: 24 structs, 14 enums, 1 callback type.'
 published: true
-date: '2026-12-07T01:01:33.586Z'
+date: '2026-12-07T01:37:51.954Z'
 tags:
   - sdk-generated
 editor: markdown
