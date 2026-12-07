@@ -2,7 +2,7 @@
 title: WidgetService.setDropdownSelection
 description: Selects a state of a DropdownListWidget. The call does not send a UI message.
 published: true
-date: '2026-12-07T01:00:23.257Z'
+date: '2026-12-07T01:37:31.918Z'
 tags:
   - sdk-generated
 editor: markdown
