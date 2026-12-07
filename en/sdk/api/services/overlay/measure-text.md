@@ -2,7 +2,7 @@
 title: OverlayService.measureText
 description: Measures UTF-8 text in pixels without drawing it.
 published: true
-date: '2026-12-07T00:59:57.890Z'
+date: '2026-12-07T01:37:24.401Z'
 tags:
   - sdk-generated
 editor: markdown
