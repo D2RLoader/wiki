@@ -2,7 +2,7 @@
 title: WidgetService.getWidgetState
 description: Reports the current visibility, active state, and keyboard focus of a widget.
 published: true
-date: '2026-12-07T01:00:22.379Z'
+date: '2026-12-07T01:37:31.692Z'
 tags:
   - sdk-generated
 editor: markdown
