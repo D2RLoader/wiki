@@ -4,14 +4,14 @@ description: >-
   Describes an item skill cast after a successful roll. D2RLoader fills the
   event before the cast and updates it to report the result.
 published: true
-date: '2026-12-06T23:08:31.152Z'
+date: '2026-12-07T01:00:38.811Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:31.152Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <p>When result is Pending, the listener can set action to Cancel. The final result is Cast, Failed, or Cancelled. D2RLoader ignores edits to a final result event. It checks the active listeners again for that event, including listeners that did not receive Pending because an earlier listener cancelled the cast. Handler 20 sends no event when ItemTgtDo requires a target but there is none.</p>
 
