@@ -2,7 +2,7 @@
 title: LifecycleService.unregisterGameplayEventListener
 description: Removes a gameplay listener owned by the calling plugin.
 published: true
-date: '2026-12-07T00:59:41.421Z'
+date: '2026-12-07T01:37:19.620Z'
 tags:
   - sdk-generated
 editor: markdown
