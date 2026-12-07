@@ -4,14 +4,14 @@ description: >-
   Describes an item to create and where to place it. The plugin fills this
   structure.
 published: true
-date: '2026-12-06T23:08:52.684Z'
+date: '2026-12-07T01:01:42.056Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:52.684Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/item.h</span></div>
 
 <p>Affix slots use one-based IDs in the game's combined MagicSuffix, MagicPrefix, and AutoMagic table. For example, with 10 suffix rows, MagicPrefix table-local ID 1 has combined ID 11. The game's once-per-game rule for each Unique row applies unless the plugin sets AllowDuplicateUnique.</p>
 
