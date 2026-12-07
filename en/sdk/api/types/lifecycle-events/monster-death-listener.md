@@ -5,7 +5,7 @@ description: >-
   during D2RLoaderLoadPlugin. D2RLoader removes the listener when the plugin
   unloads.
 published: true
-date: '2026-12-07T01:02:05.515Z'
+date: '2026-12-07T01:37:59.636Z'
 tags:
   - sdk-generated
 editor: markdown
