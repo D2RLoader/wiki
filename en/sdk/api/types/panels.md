@@ -2,7 +2,7 @@
 title: Types of panels.h
 description: 'The types of D2RLPlugin/panels.h: 5 structs, 8 enums, 3 handles.'
 published: true
-date: '2026-12-06T23:09:09.854Z'
+date: '2026-12-07T01:02:38.323Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -35,8 +35,8 @@ dateCreated: '2026-12-06T23:09:09.854Z'
 <h2>Handles</h2>
 
 <table class="d2rl-functions"><thead><tr><th>Type</th><th>What it is</th><th>Since</th></tr></thead><tbody>
-<tr><td><span class="d2rl-type">Panels::ChildLayoutHandle</span> = <span class="d2rl-type">uint64_t</span></td><td>Identifies a registered child layout. The plugin receives it from registerChildLayout and uses it to unregister the layout. InvalidChildLayoutHandle (zero) identifies no child layout registration.</td><td>0.2.0</td></tr>
-<tr><td><span class="d2rl-type">Panels::ControllerRouteHandle</span> = <span class="d2rl-type">uint64_t</span></td><td>Identifies a registered controller route. The plugin receives it from registerControllerRoute and uses it to unregister the route. InvalidControllerRouteHandle (zero) identifies no controller route registration.</td><td>0.2.0</td></tr>
+<tr><td><span class="d2rl-type">Panels::ChildLayoutHandle</span> = <span class="d2rl-type">uint64_t</span></td><td>Identifies a registered child layout. The plugin receives it from registerChildLayout and uses it to remove the layout. InvalidChildLayoutHandle (zero) identifies no child layout registration.</td><td>0.2.0</td></tr>
+<tr><td><span class="d2rl-type">Panels::ControllerRouteHandle</span> = <span class="d2rl-type">uint64_t</span></td><td>Identifies a registered controller route. The plugin receives it from registerControllerRoute and uses it to remove the route. InvalidControllerRouteHandle (zero) identifies no controller route registration.</td><td>0.2.0</td></tr>
 <tr><td><span class="d2rl-type">Panels::RegistrationHandle</span> = <span class="d2rl-type">uint64_t</span></td><td>Identifies a panel registration that D2RLoader owns. The plugin receives it from registerPanel. InvalidHandle (zero) identifies no panel registration.</td><td>0.2.0</td></tr>
 </tbody></table>
 
