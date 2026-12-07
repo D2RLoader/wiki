@@ -4,7 +4,7 @@ description: >-
   Receives a player skill cost during Check or Payment. Change the cost or
   resource, or take over payment during Payment.
 published: true
-date: '2026-12-07T01:00:41.965Z'
+date: '2026-12-07T01:37:38.450Z'
 tags:
   - sdk-generated
 editor: markdown
