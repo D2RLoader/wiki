@@ -4,7 +4,7 @@ description: >-
   Describes whether D2RLoader reports that a failed commit left the original
   state restored.
 published: true
-date: '2026-12-07T01:02:09.473Z'
+date: '2026-12-07T01:38:00.561Z'
 tags:
   - sdk-generated
 editor: markdown
