@@ -2,7 +2,7 @@
 title: InputService.getBinding
 description: Reads the current binding in one slot of an action that the plugin registered.
 published: true
-date: '2026-12-06T23:08:04.997Z'
+date: '2026-12-07T00:59:23.802Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:08:04.997Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/input/result">Result</a> getBinding( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/input">ActionHandle</a> action, <a class="d2rl-type" href="/en/sdk/api/types/input/binding-slot">BindingSlot</a> slot, <a class="d2rl-type" href="/en/sdk/api/types/input/binding">Binding*</a> binding )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/input.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/input.h</span></div>
 
 <h2>Arguments</h2>
 
