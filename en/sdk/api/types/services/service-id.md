@@ -2,7 +2,7 @@
 title: ServiceId
 description: Identifies the service table that a plugin requests from D2RLoader.
 published: true
-date: '2026-12-07T01:02:53.216Z'
+date: '2026-12-07T01:38:12.359Z'
 tags:
   - sdk-generated
 editor: markdown
