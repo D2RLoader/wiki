@@ -4,7 +4,7 @@ description: >-
   Writes the full plugin config file. It replaces the contents of an existing
   file.
 published: true
-date: '2026-12-06T22:22:51.953Z'
+date: '2026-12-07T00:59:05.187Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T22:22:51.953Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">bool</span> writeConfig( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> ctx, <span class="d2rl-type">const char*</span> tomlText )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/context.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/context.h</span></div>
 
 <p>A true result confirms the write. It does not confirm that the text is valid TOML. If the write changes multiplayer compatibility, an active TCP/IP host must start a new game before accepting more players.</p>
 
