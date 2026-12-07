@@ -2,7 +2,7 @@
 title: OverlayService.drawFilledRectangle
 description: Draws a filled rectangle with sharp corners.
 published: true
-date: '2026-12-07T00:59:55.837Z'
+date: '2026-12-07T01:37:23.768Z'
 tags:
   - sdk-generated
 editor: markdown
