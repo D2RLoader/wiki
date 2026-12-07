@@ -4,7 +4,7 @@ description: >-
   Registers a file from memory at a virtual path. D2RLoader copies the path and
   bytes before the call returns.
 published: true
-date: '2026-12-07T01:00:08.929Z'
+date: '2026-12-07T01:37:27.598Z'
 tags:
   - sdk-generated
 editor: markdown
