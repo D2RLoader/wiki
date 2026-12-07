@@ -4,7 +4,7 @@ description: >-
   Reserves a 16-byte slot in the .relays section of D2R.exe and returns its RVA
   at once. The slot jumps to the requested target after commit writes it.
 published: true
-date: '2026-12-06T23:08:13.223Z'
+date: '2026-12-07T00:59:46.612Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,11 @@ dateCreated: '2026-12-06T23:08:13.223Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/mutations/result">Result</a> stageRelay( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/mutations">TransactionHandle</a> transaction, <a class="d2rl-type" href="/en/sdk/api/types/mutations/relay-request">const RelayRequest*</a> request, <a class="d2rl-type" href="/en/sdk/api/types/mutations">OperationHandle*</a> operation, <span class="d2rl-type">uint64_t*</span> relayRva )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/mutations.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.5.0</span><span>D2RLPlugin/mutations.h</span></div>
 
-<p>Check HasMutationServiceField with MutationServiceStageRelayFieldEnd before calling. Use the returned RVA as the target of a relative patch in the same transaction. Commit writes the slot before the patches that use it. Only a relay operation can write inside the relay section.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasMutationServiceField(service, MutationServiceStageRelayFieldEnd)</code> is true.</p>
+
+<p>Use the returned RVA as the target of a relative patch in the same transaction. Commit writes the slot before the patches that use it. Only a relay operation can write inside the relay section.</p>
 
 <p>Each load of a plugin can use up to 256 slots. A slot that D2RLoader starts writing keeps its bytes after rollback or unload. D2RLoader never reuses it in the same process. It counts toward the limit until the next load.</p>
 
