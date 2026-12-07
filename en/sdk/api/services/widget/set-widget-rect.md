@@ -2,7 +2,7 @@
 title: WidgetService.setWidgetRect
 description: Changes the local bounds of a widget through the native layout setters of D2R.
 published: true
-date: '2026-12-07T01:00:27.345Z'
+date: '2026-12-07T01:37:33.129Z'
 tags:
   - sdk-generated
 editor: markdown
