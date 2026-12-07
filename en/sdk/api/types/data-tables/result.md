@@ -2,7 +2,7 @@
 title: DataTables::Result
 description: Reports the outcome of a DataTableService query. D2RLoader returns this value.
 published: true
-date: '2026-12-07T01:00:54.489Z'
+date: '2026-12-07T01:37:42.340Z'
 tags:
   - sdk-generated
 editor: markdown
