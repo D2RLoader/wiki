@@ -4,7 +4,7 @@ description: >-
   Holds the settings a plugin supplies to observe UI messages before normal
   handling.
 published: true
-date: '2026-12-07T01:03:01.684Z'
+date: '2026-12-07T01:38:14.941Z'
 tags:
   - sdk-generated
 editor: markdown
