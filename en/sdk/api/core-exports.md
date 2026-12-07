@@ -4,7 +4,7 @@ description: >-
   The 14 functions that D2RCore.dll exports by ordinal, declared in
   D2RLPlugin/core_exports.h.
 published: true
-date: '2026-12-07T01:03:08.018Z'
+date: '2026-12-07T01:38:16.873Z'
 tags:
   - sdk-generated
 editor: markdown
