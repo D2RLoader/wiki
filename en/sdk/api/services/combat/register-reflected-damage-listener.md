@@ -4,7 +4,7 @@ description: >-
   Registers a listener that can change damage an item stat returns to the
   attacker before the game applies it.
 published: true
-date: '2026-12-07T00:59:10.064Z'
+date: '2026-12-07T01:37:10.148Z'
 tags:
   - sdk-generated
 editor: markdown
