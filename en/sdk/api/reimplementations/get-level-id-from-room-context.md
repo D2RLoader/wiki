@@ -4,7 +4,7 @@ description: >-
   Returns the ID of the level of an active room, for example the room context of
   a unit.
 published: true
-date: '2026-12-07T01:03:11.766Z'
+date: '2026-12-07T01:38:18.726Z'
 tags:
   - sdk-generated
 editor: markdown
