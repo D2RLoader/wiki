@@ -2,7 +2,7 @@
 title: Types of http.h
 description: 'The types of D2RLPlugin/http.h: 3 structs, 2 enums, 1 callback type, 1 handle.'
 published: true
-date: '2026-12-06T23:08:43.272Z'
+date: '2026-12-07T01:01:11.741Z'
 tags:
   - sdk-generated
 editor: markdown
