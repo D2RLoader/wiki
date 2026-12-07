@@ -4,7 +4,7 @@ description: >-
   The 2 functions of ItemInteractionService, declared in
   D2RLPlugin/item_interactions.h.
 published: true
-date: '2026-12-07T00:59:31.823Z'
+date: '2026-12-07T01:37:16.738Z'
 tags:
   - sdk-generated
 editor: markdown
