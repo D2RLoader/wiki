@@ -4,7 +4,7 @@ description: >-
   Returns the string number of a key such as d2r:Key or mymod:Key. Give the
   number to GetNamespacedStringById.
 published: true
-date: '2026-12-07T01:03:13.736Z'
+date: '2026-12-07T01:38:19.730Z'
 tags:
   - sdk-generated
 editor: markdown
