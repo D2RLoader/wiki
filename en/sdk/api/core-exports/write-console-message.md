@@ -4,7 +4,7 @@ description: >-
   Writes text to the D2RLoader console. The message kind selects the label and
   the color of the text.
 published: true
-date: '2026-12-07T01:03:09.356Z'
+date: '2026-12-07T01:38:17.523Z'
 tags:
   - sdk-generated
 editor: markdown
