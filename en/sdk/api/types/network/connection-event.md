@@ -4,7 +4,7 @@ description: >-
   Reports a change in the local client's connection to the host. D2RLoader fills
   it for the connection callback.
 published: true
-date: '2026-12-07T01:02:20.429Z'
+date: '2026-12-07T01:38:03.216Z'
 tags:
   - sdk-generated
 editor: markdown
