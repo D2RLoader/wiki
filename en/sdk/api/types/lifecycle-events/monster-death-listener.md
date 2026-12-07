@@ -5,14 +5,14 @@ description: >-
   during D2RLoaderLoadPlugin. D2RLoader removes the listener when the plugin
   unloads.
 published: true
-date: '2026-12-06T23:08:59.538Z'
+date: '2026-12-07T01:02:05.515Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:59.538Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
 
 <h2>Fields</h2>
 
