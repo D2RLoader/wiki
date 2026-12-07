@@ -4,7 +4,7 @@ description: >-
   Recalculates all layers of one stat on a player or monster, including a client
   copy.
 published: true
-date: '2026-12-07T01:00:14.183Z'
+date: '2026-12-07T01:37:29.196Z'
 tags:
   - sdk-generated
 editor: markdown
