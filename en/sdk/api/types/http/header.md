@@ -2,7 +2,7 @@
 title: Http::Header
 description: Holds the name and value of one HTTP header as null-terminated UTF-8 strings.
 published: true
-date: '2026-12-07T01:01:12.301Z'
+date: '2026-12-07T01:37:46.917Z'
 tags:
   - sdk-generated
 editor: markdown
