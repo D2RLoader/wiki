@@ -4,7 +4,7 @@ description: >-
   Tells the client how to correct the local player's path. The command always
   has 206 bytes.
 published: true
-date: '2026-12-07T01:02:51.264Z'
+date: '2026-12-07T01:38:11.805Z'
 tags:
   - sdk-generated
 editor: markdown
