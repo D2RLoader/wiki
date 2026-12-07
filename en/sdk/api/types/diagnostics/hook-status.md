@@ -4,7 +4,7 @@ description: >-
   Holds the comparison result for a whole HookQuery range. D2RLoader fills it
   after the plugin sets structSize.
 published: true
-date: '2026-12-07T01:00:57.259Z'
+date: '2026-12-07T01:37:43.170Z'
 tags:
   - sdk-generated
 editor: markdown
