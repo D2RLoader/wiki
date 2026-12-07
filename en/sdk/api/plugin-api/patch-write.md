@@ -4,7 +4,7 @@ description: >-
   Writes an integer to the loaded D2R.exe image after checking the current
   bytes.
 published: true
-date: '2026-12-06T22:22:43.242Z'
+date: '2026-12-07T00:59:03.632Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T22:22:43.242Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">bool</span> patchWrite( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> ctx, <span class="d2rl-type">uint64_t</span> rva, <span class="d2rl-type">const void*</span> expected, <span class="d2rl-type">uint32_t</span> expectedSize, <span class="d2rl-type">uint64_t</span> value, <span class="d2rl-type">uint32_t</span> size )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/context.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/context.h</span></div>
 
 <p>D2RLoader applies this change immediately. A failed write or restore can leave changed bytes in memory.</p>
 
