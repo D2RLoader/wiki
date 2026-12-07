@@ -4,7 +4,7 @@ description: >-
   Lists items in a player's inventory and available shared stash. The inventory
   includes the cursor and equipment.
 published: true
-date: '2026-12-06T23:08:06.621Z'
+date: '2026-12-07T00:59:28.261Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:06.621Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/inventory/result">Result</a> forEachInventoryItem( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/handles">PlayerHandle</a> player, <a class="d2rl-type" href="/en/sdk/api/types/inventory/item-filter">const ItemFilter*</a> filter, <a class="d2rl-type" href="/en/sdk/api/types/inventory/item-callback">ItemCallback</a> callback, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
 
 <p>The game thread reads server units. The UI thread reads client units. The callback runs on the calling thread.</p>
 
