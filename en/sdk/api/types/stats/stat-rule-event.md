@@ -4,14 +4,14 @@ description: >-
   Describes one stat calculation. D2RLoader fills this structure for each
   matching rule callback.
 published: true
-date: '2026-12-06T23:09:19.360Z'
+date: '2026-12-07T01:03:03.598Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:19.360Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/stats.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/stats.h</span></div>
 
 <p>The structure and ownerUnit are valid only during the callback. D2RLoader uses only changes to value.</p>
 
