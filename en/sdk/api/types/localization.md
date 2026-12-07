@@ -2,7 +2,7 @@
 title: Types of localization.h
 description: 'The types of D2RLPlugin/localization.h: 1 enum.'
 published: true
-date: '2026-12-07T01:02:07.471Z'
+date: '2026-12-07T01:38:00.096Z'
 tags:
   - sdk-generated
 editor: markdown
