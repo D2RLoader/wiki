@@ -4,7 +4,7 @@ description: >-
   Reports the mode selected on the character creation panel for a
   CharacterCreate:Create UI message.
 published: true
-date: '2026-12-07T01:02:54.365Z'
+date: '2026-12-07T01:38:12.715Z'
 tags:
   - sdk-generated
 editor: markdown
