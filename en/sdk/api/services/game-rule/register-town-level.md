@@ -2,7 +2,7 @@
 title: GameRuleService.registerTownLevel
 description: Registers a level as a town for the game's town checks.
 published: true
-date: '2026-12-07T00:59:20.967Z'
+date: '2026-12-07T01:37:13.502Z'
 tags:
   - sdk-generated
 editor: markdown
