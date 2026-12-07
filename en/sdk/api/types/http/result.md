@@ -4,7 +4,7 @@ description: >-
   Reports the outcome of send, cancel, or the request itself. The request
   outcome is separate from the HTTP status code.
 published: true
-date: '2026-12-07T01:01:15.028Z'
+date: '2026-12-07T01:37:47.505Z'
 tags:
   - sdk-generated
 editor: markdown
