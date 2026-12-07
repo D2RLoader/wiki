@@ -2,7 +2,7 @@
 title: InventoryService.getCursorItem
 description: Gets the handle of the item on a player's cursor.
 published: true
-date: '2026-12-07T00:59:28.657Z'
+date: '2026-12-07T01:37:15.782Z'
 tags:
   - sdk-generated
 editor: markdown
