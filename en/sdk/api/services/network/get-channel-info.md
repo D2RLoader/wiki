@@ -4,7 +4,7 @@ description: >-
   Reads the channel state, the local client's connection state, and the reason
   for a rejection.
 published: true
-date: '2026-12-07T00:59:47.887Z'
+date: '2026-12-07T01:37:21.565Z'
 tags:
   - sdk-generated
 editor: markdown
