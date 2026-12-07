@@ -4,14 +4,14 @@ description: >-
   Describes a Crushing Blow before it removes life. D2RLoader fills the event,
   and the listener can change damage.
 published: true
-date: '2026-12-06T23:08:29.300Z'
+date: '2026-12-07T01:00:33.714Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:29.300Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <p>Life values use the game's 8.8 fixed-point format. A value of 256 is one hit point. If the effect is not cancelled, D2RLoader writes the remaining life, marks a kill when damage result data is available, and shows the Crushing Blow overlay when damage is positive.</p>
 
