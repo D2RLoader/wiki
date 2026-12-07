@@ -4,7 +4,7 @@ description: >-
   Identifies a compiled table in the DataTableService catalog. The plugin
   supplies the ID for each query.
 published: true
-date: '2026-12-07T01:00:55.290Z'
+date: '2026-12-07T01:37:42.586Z'
 tags:
   - sdk-generated
 editor: markdown
