@@ -4,7 +4,7 @@ description: >-
   Describes a client-side wrapper for one server opcode. The plugin fills it
   before calling wrapServerCommand.
 published: true
-date: '2026-12-07T01:02:30.149Z'
+date: '2026-12-07T01:38:05.598Z'
 tags:
   - sdk-generated
 editor: markdown
