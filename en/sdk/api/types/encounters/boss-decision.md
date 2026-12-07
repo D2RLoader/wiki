@@ -5,7 +5,7 @@ description: >-
   decideBoss. D2RLoader starts with no clones and no flags set. The decision
   pointer is valid only during the callback.
 published: true
-date: '2026-12-07T01:01:00.890Z'
+date: '2026-12-07T01:37:44.340Z'
 tags:
   - sdk-generated
 editor: markdown
