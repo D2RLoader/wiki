@@ -4,14 +4,14 @@ description: >-
   Selects item containers to search. The plugin can supply this filter to
   forEachInventoryItem or forEachGroundItem.
 published: true
-date: '2026-12-06T23:08:47.020Z'
+date: '2026-12-07T01:01:24.586Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:47.020Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
 
 <p>A null filter includes all containers that the call searches.</p>
 
