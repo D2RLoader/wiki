@@ -2,7 +2,7 @@
 title: Version
 description: Returns the version of D2RLoader as text, for example "1.4.1".
 published: true
-date: '2026-12-07T01:03:08.247Z'
+date: '2026-12-07T01:38:16.985Z'
 tags:
   - sdk-generated
 editor: markdown
