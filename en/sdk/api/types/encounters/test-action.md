@@ -2,7 +2,7 @@
 title: Encounters::TestAction
 description: Selects the kind of test encounter. The plugin sets it in TestSpawnRequest.
 published: true
-date: '2026-12-07T01:01:05.848Z'
+date: '2026-12-07T01:37:45.516Z'
 tags:
   - sdk-generated
 editor: markdown
