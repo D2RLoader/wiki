@@ -5,7 +5,7 @@ description: >-
   Herald or boss decision. Boss-native skills and existing modifiers stay in
   place.
 published: true
-date: '2026-12-07T01:01:04.423Z'
+date: '2026-12-07T01:37:45.165Z'
 tags:
   - sdk-generated
 editor: markdown
