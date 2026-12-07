@@ -2,7 +2,7 @@
 title: MutationService.beginTransaction
 description: Starts an empty transaction owned by the calling plugin.
 published: true
-date: '2026-12-07T00:59:43.814Z'
+date: '2026-12-07T01:37:20.347Z'
 tags:
   - sdk-generated
 editor: markdown
