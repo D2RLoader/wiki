@@ -4,7 +4,7 @@ description: >-
   Removes a stat rule. The game uses the remaining rules the next time it
   calculates the stat.
 published: true
-date: '2026-12-07T01:00:15.412Z'
+date: '2026-12-07T01:37:29.567Z'
 tags:
   - sdk-generated
 editor: markdown
