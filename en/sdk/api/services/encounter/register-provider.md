@@ -5,7 +5,7 @@ description: >-
   groups, and auras. Only one provider can be registered at a time, even for the
   same plugin.
 published: true
-date: '2026-12-07T00:59:17.806Z'
+date: '2026-12-07T01:37:12.537Z'
 tags:
   - sdk-generated
 editor: markdown
