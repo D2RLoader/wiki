@@ -2,7 +2,7 @@
 title: StatService.setUnitStat
 description: Sets the base value of one stat layer on a server unit.
 published: true
-date: '2026-12-07T01:00:15.006Z'
+date: '2026-12-07T01:37:29.444Z'
 tags:
   - sdk-generated
 editor: markdown
