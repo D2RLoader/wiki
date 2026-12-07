@@ -4,7 +4,7 @@ description: >-
   Chooses auras when the host applies Aura Enchanted. Use only the request to
   choose auras for a repeatable result.
 published: true
-date: '2026-12-07T01:01:02.122Z'
+date: '2026-12-07T01:37:44.563Z'
 tags:
   - sdk-generated
 editor: markdown
