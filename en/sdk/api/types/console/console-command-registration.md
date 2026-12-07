@@ -4,14 +4,14 @@ description: >-
   Describes a console command. The plugin fills this structure before it
   registers the command.
 published: true
-date: '2026-12-06T23:08:34.065Z'
+date: '2026-12-07T01:00:46.773Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:34.065Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/console.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/console.h</span></div>
 
 <p>D2RLoader copies the text during the call. It stores the callback and userData pointer for later calls.</p>
 
