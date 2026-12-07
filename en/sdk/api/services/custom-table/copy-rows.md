@@ -4,7 +4,7 @@ description: >-
   Copies all compiled rows of one Ready bank into a buffer owned by the calling
   plugin.
 published: true
-date: '2026-12-06T22:23:34.354Z'
+date: '2026-12-07T00:59:12.046Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T22:23:34.354Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/custom-tables/result">Result</a> copyRows( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/custom-tables">TableHandle</a> handle, <a class="d2rl-type" href="/en/sdk/api/types/custom-tables/table-bank">TableBank</a> bank, <span class="d2rl-type">uint64_t</span> expectedRevision, <span class="d2rl-type">void*</span> output, <span class="d2rl-type">uint64_t</span> outputByteCount )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/custom_tables.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/custom_tables.h</span></div>
 
-<p>D2RLoader owns the original rows. Use getTableInfo to read the revision and byte count before copying. If a reload publishes a different Ready revision before this call selects the rows, the call returns StaleRevision without writing to the buffer.</p>
+<p>Before the copy, read the revision and byte count with getTableInfo. If a reload publishes a new revision between the two calls, call getTableInfo again.</p>
 
 <h2>Arguments</h2>
 
