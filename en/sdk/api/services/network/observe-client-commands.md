@@ -2,7 +2,7 @@
 title: NetworkService.observeClientCommands
 description: Registers a read-only observer for selected client commands on the host.
 published: true
-date: '2026-12-07T00:59:48.748Z'
+date: '2026-12-07T01:37:21.814Z'
 tags:
   - sdk-generated
 editor: markdown
