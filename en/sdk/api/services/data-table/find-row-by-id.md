@@ -2,7 +2,7 @@
 title: DataTableService.findRowById
 description: Finds a compiled row by its ID and gives a read-only view of the row.
 published: true
-date: '2026-12-06T23:08:01.242Z'
+date: '2026-12-07T00:59:14.442Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,11 +11,11 @@ dateCreated: '2026-12-06T23:08:01.242Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/data-tables/result">Result</a> findRowById( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/data-tables/bank">Bank</a> bank, <a class="d2rl-type" href="/en/sdk/api/types/data-tables/table-id">TableId</a> tableId, <span class="d2rl-type">uint32_t</span> id, <a class="d2rl-type" href="/en/sdk/api/types/data-tables/row-view">RowView*</a> view )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Owning thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/data_tables.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Owning thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/data_tables.h</span></div>
 
-<p>Skills and Levels use logical IDs. The lookup uses the first matching row in table order. Items, ItemTypes, and TreasureClasses use zero-based row indexes as IDs.</p>
+<p>Skills and Levels use logical IDs, and the lookup uses the first matching row in table order. Items, ItemTypes, and TreasureClasses use zero-based row indexes as IDs.</p>
 
-<p>Call on the thread that loaded the tables, for example in a DataTablesLoadedEvent callback. Check rowSize against the layout of the running game before you cast row. Do not save, change, or free the row pointer. It expires when the next table load starts.</p>
+<p>Check rowSize against the layout of the running game before you cast row. Call it on the thread that loaded the tables, for example in a DataTablesLoadedEvent callback. Do not save, change, or free the row pointer. It expires when the next table load starts.</p>
 
 <h2>Arguments</h2>
 
