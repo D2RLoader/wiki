@@ -2,7 +2,7 @@
 title: GameRuleService.registerTownLevel
 description: Registers a level as a town for the game's town checks.
 published: true
-date: '2026-12-06T23:08:03.966Z'
+date: '2026-12-07T00:59:20.967Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,11 @@ dateCreated: '2026-12-06T23:08:03.966Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/game-rules/result">Result</a> registerTownLevel( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <span class="d2rl-type">uint32_t</span> levelId )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Load only</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/game_rules.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Load only</span><span>API v0.5.0</span><span>D2RLPlugin/game_rules.h</span></div>
 
-<p>The level stays a town until all plugins that registered it unload. A town rule can choose the level if it has a Levels.txt row for the act of the arrival. Before using the town functions, check HasGameRuleServiceField with GameRuleServiceUnregisterTownRuleFieldEnd.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasGameRuleServiceField(service, GameRuleServiceRegisterTownLevelFieldEnd)</code> is true.</p>
+
+<p>The level stays a town until all plugins that registered it unload. A town rule can choose the level if it has a Levels.txt row for the act of the arrival.</p>
 
 <h2>Arguments</h2>
 
