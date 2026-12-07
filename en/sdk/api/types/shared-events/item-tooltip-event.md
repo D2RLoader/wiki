@@ -4,7 +4,7 @@ description: >-
   Holds one listener's text addition just before the game shows an item tooltip.
   D2RLoader fills this structure.
 published: true
-date: '2026-12-07T01:02:58.240Z'
+date: '2026-12-07T01:38:13.905Z'
 tags:
   - sdk-generated
 editor: markdown
