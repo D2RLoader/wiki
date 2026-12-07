@@ -2,7 +2,7 @@
 title: Network::HostMessageCallback
 description: Receives a plugin message from a connected client on the host.
 published: true
-date: '2026-12-07T01:02:21.808Z'
+date: '2026-12-07T01:38:03.566Z'
 tags:
   - sdk-generated
 editor: markdown
