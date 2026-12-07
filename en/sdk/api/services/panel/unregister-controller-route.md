@@ -5,7 +5,7 @@ description: >-
   longer staged, this call also closes the panel. If the route was selected,
   this call closes the controller UI switcher.
 published: true
-date: '2026-12-06T23:08:18.947Z'
+date: '2026-12-07T01:00:04.452Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -14,7 +14,7 @@ dateCreated: '2026-12-06T23:08:18.947Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/panels/result">Result</a> unregisterControllerRoute( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/panels">ControllerRouteHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/panels.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/panels.h</span></div>
 
 <p>While the route is staged, call from the thread that registered it. After that, use the thread D2RLoader recorded when it first made panel registrations active.</p>
 
