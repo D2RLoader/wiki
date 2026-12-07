@@ -2,7 +2,7 @@
 title: InputService.registerAction
 description: Registers a named keyboard action for the local game's Controls menu.
 published: true
-date: '2026-12-06T23:08:05.145Z'
+date: '2026-12-07T00:59:24.187Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,15 +11,11 @@ dateCreated: '2026-12-06T23:08:05.145Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/input/result">Result</a> registerAction( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/input/action-registration">const ActionRegistration*</a> registration, <a class="d2rl-type" href="/en/sdk/api/types/input">ActionHandle*</a> action )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Load only</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/input.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Load only</span><span>API v0.2.0</span><span>D2RLPlugin/input.h</span></div>
 
-<p>The action becomes active when the plugin finishes loading. Its callback runs in the normal in-game keyboard context. A focused input box in a TextEntry plugin panel suppresses action presses.</p>
+<p>The action becomes active when the plugin finishes loading. Its callback runs in the normal in-game keyboard context, and a focused input box in a TextEntry plugin panel suppresses its presses. D2RLoader copies the text and callback fields and uses saved player bindings in place of the supplied defaults. Keep logicalId stable and unique within the plugin so that the player keeps those bindings.</p>
 
-<p>D2RLoader copies the text and callback fields. It uses saved bindings in place of the supplied defaults. Keep logicalId stable and unique within the plugin so the player keeps those bindings.</p>
-
-<p>Use a nonempty, null-terminated logicalId. It accepts lowercase ASCII letters, digits, hyphens, underscores, and periods. Use null-terminated UTF-8 for displayName and category. Each can have at most 2,147,483,647 bytes before the null. displayName must not be empty. An empty category uses Extensions. A null category is invalid.</p>
-
-<p>Each default binding uses a supported key and at most one modifier. Shift, Control, and Alt cannot be the key. Use Key::None with Modifier::None for an unbound slot.</p>
+<p>logicalId is nonempty, null-terminated ASCII with only lowercase letters, digits, hyphens, underscores, and periods. displayName and category are null-terminated UTF-8 with at most 2,147,483,647 bytes before the null. displayName must not be empty. An empty category uses Extensions, and a null category is invalid. Each default binding uses a supported key and at most one modifier. Shift, Control, and Alt cannot be the key. Use Key::None with Modifier::None for an unbound slot.</p>
 
 <h2>Arguments</h2>
 
@@ -40,7 +36,7 @@ dateCreated: '2026-12-06T23:08:05.145Z'
 <tr><td><span class="d2rl-type">Conflict</span></td><td>An action with this logicalId is already registered for this plugin ID and is not closing.</td></tr>
 <tr><td><span class="d2rl-type">Unsupported</span></td><td>flags is not zero.</td></tr>
 <tr><td><span class="d2rl-type">InvalidArgument</span></td><td>A required pointer is null, the plugin ID is empty, structSize is less than ActionRegistrationRequiredSize, or the registration text or a default binding is invalid.</td></tr>
-<tr><td><span class="d2rl-type">Busy</span></td><td>The plugin is active. Register an action while the plugin loads.</td></tr>
+<tr><td><span class="d2rl-type">Busy</span></td><td>The plugin is already active.</td></tr>
 <tr><td><span class="d2rl-type">OwnerInactive</span></td><td>D2RLoader could not grant access to the plugin context for registration.</td></tr>
 <tr><td><span class="d2rl-type">Unavailable</span></td><td>An exception prevented D2RLoader from preparing or storing the action.</td></tr>
 <tr><td><span class="d2rl-type">CallbackFault</span></td><td>D2RLoader caught a structured exception, for example when it read or wrote plugin memory.</td></tr>
