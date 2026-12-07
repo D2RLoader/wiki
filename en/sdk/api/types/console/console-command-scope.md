@@ -4,7 +4,7 @@ description: >-
   Selects whether a console command can run on a remote host. The plugin sets
   this in ConsoleCommandRegistration.
 published: true
-date: '2026-12-07T01:00:47.580Z'
+date: '2026-12-07T01:37:40.179Z'
 tags:
   - sdk-generated
 editor: markdown
