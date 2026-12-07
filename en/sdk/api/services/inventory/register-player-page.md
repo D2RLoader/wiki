@@ -4,7 +4,7 @@ description: >-
   Registers a custom player page and reserves its slot. A page registered during
   plugin load becomes active on commit.
 published: true
-date: '2026-12-07T00:59:30.999Z'
+date: '2026-12-07T01:37:16.505Z'
 tags:
   - sdk-generated
 editor: markdown
