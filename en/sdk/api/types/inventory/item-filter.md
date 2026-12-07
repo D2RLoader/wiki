@@ -4,7 +4,7 @@ description: >-
   Selects item containers to search. The plugin can supply this filter to
   forEachInventoryItem or forEachGroundItem.
 published: true
-date: '2026-12-07T01:01:24.586Z'
+date: '2026-12-07T01:37:49.669Z'
 tags:
   - sdk-generated
 editor: markdown
