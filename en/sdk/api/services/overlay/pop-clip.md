@@ -2,7 +2,7 @@
 title: OverlayService.popClip
 description: Removes the most recent clip and restores the previous clip.
 published: true
-date: '2026-12-06T23:08:16.998Z'
+date: '2026-12-07T00:59:58.288Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,9 @@ dateCreated: '2026-12-06T23:08:16.998Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/overlay/result">Result</a> popClip( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/overlay">CanvasHandle</a> canvas )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Inside its callback</span><span>After load</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Inside its callback</span><span>After load</span><span>API v0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
 
-<p>Call from inside the frame callback with the canvas of that callback. Use popClip after a successful pushClip.</p>
+<p>Use the canvas of the current frame callback. Call popClip only after a successful pushClip.</p>
 
 <h2>Arguments</h2>
 
