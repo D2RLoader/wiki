@@ -2,7 +2,7 @@
 title: HttpService
 description: The 2 functions of HttpService, declared in D2RLPlugin/http.h.
 published: true
-date: '2026-12-07T00:59:22.245Z'
+date: '2026-12-07T01:37:13.859Z'
 tags:
   - sdk-generated
 editor: markdown
