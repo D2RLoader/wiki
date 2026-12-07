@@ -6,7 +6,7 @@ description: >-
   flags zero to decline a replacement. The decision pointer is valid only during
   the callback.
 published: true
-date: '2026-12-07T01:01:03.419Z'
+date: '2026-12-07T01:37:44.938Z'
 tags:
   - sdk-generated
 editor: markdown
