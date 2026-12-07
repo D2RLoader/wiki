@@ -4,7 +4,7 @@ description: >-
   Receives a change in the local client's connection to the host, including an
   in-process connection on the host.
 published: true
-date: '2026-12-07T01:02:21.329Z'
+date: '2026-12-07T01:38:03.450Z'
 tags:
   - sdk-generated
 editor: markdown
