@@ -2,7 +2,7 @@
 title: Inventory::ItemCallback
 description: Receives one matching item during forEachInventoryItem or forEachGroundItem.
 published: true
-date: '2026-12-07T01:01:24.154Z'
+date: '2026-12-07T01:37:49.550Z'
 tags:
   - sdk-generated
 editor: markdown
