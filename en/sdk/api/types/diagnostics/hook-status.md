@@ -4,14 +4,14 @@ description: >-
   Holds the comparison result for a whole HookQuery range. D2RLoader fills it
   after the plugin sets structSize.
 published: true
-date: '2026-12-06T23:08:38.810Z'
+date: '2026-12-07T01:00:57.259Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:38.810Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/diagnostics.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/diagnostics.h</span></div>
 
 <p>queryHookStatus compares expectedSize live bytes at the query's rva with expected. If any byte differs, the range is Tracked when a recorded plugin patch or inline hook overlaps any part of it. Otherwise it is Untracked.</p>
 
