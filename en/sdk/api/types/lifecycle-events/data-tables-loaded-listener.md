@@ -4,14 +4,14 @@ description: >-
   Describes a listener for completed data-table loads. The plugin fills it and
   registers it during D2RLoaderLoadPlugin.
 published: true
-date: '2026-12-06T23:08:58.535Z'
+date: '2026-12-07T01:02:01.837Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:58.535Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/lifecycle_events.h</span></div>
 
 <p>D2RLoader calls listeners in registration order on the thread that loads the tables. It calls them inline after it loads stock and plugin tables and finishes processing those tables. Keep each callback short. A plugin can register more than one listener. D2RLoader removes them all when the plugin unloads.</p>
 
