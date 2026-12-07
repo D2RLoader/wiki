@@ -4,7 +4,7 @@ description: >-
   Describes an edit that the plugin requests on an existing item. The item keeps
   its handle and native unit.
 published: true
-date: '2026-12-07T01:01:43.436Z'
+date: '2026-12-07T01:37:54.459Z'
 tags:
   - sdk-generated
 editor: markdown
