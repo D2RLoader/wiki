@@ -2,7 +2,7 @@
 title: NetworkService
 description: The 17 functions of NetworkService, declared in D2RLPlugin/network.h.
 published: true
-date: '2026-12-07T00:59:47.040Z'
+date: '2026-12-07T01:37:21.309Z'
 tags:
   - sdk-generated
 editor: markdown
