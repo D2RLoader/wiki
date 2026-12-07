@@ -4,7 +4,7 @@ description: >-
   Tells if a unit uses an item with one hand, two hands, or one or two hands.
   The class of a player can change the result.
 published: true
-date: '2026-12-07T01:03:11.998Z'
+date: '2026-12-07T01:38:18.837Z'
 tags:
   - sdk-generated
 editor: markdown
