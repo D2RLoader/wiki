@@ -4,7 +4,7 @@ description: >-
   Starts an asynchronous HTTP request. D2RLoader copies the URL, headers, and
   body before send returns.
 published: true
-date: '2026-12-06T23:08:04.707Z'
+date: '2026-12-07T00:59:23.026Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,15 +13,15 @@ dateCreated: '2026-12-06T23:08:04.707Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/http/result">Result</a> send( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/http/request">const Request*</a> request, <a class="d2rl-type" href="/en/sdk/api/types/http/response-callback">ResponseCallback</a> callback, <span class="d2rl-type">void*</span> userData, <a class="d2rl-type" href="/en/sdk/api/types/http">RequestHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/http.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/http.h</span></div>
 
-<p>Use GET, POST, PUT, PATCH, DELETE, or HEAD. Use HTTPS, or use HTTP with localhost, 127.0.0.1, or [::1]. URLs cannot include credentials. Local HTTP uses no proxy and does not follow redirects. HTTPS keeps normal certificate and host name checks and can redirect only to HTTPS. D2RLoader does not store cookies or send them automatically, even on redirects. To keep a session, read Set-Cookie from the response and supply a Cookie header in a later request.</p>
+<p>Use GET, POST, PUT, PATCH, DELETE, or HEAD. Use HTTPS, or use HTTP with localhost, 127.0.0.1, or [::1]. URLs cannot include credentials. Local HTTP uses no proxy and does not follow redirects. HTTPS keeps the normal certificate and host name checks and can redirect only to HTTPS. D2RLoader does not store or send cookies, also on redirects. To keep a session, read Set-Cookie from the response and send a Cookie header in a later request.</p>
 
-<p>Set structSize to RequestSize and set flags and reserved to zero. The URL, header names, and header values are null-terminated UTF-8. The URL must have 1 to 8,192 bytes. Supply at most 128 headers, with names of 1 to 256 bytes and values of 0 to 16,384 bytes. These lengths exclude the null terminator. Header names must be HTTP tokens. Header values cannot contain CR or LF. All headers share a 1 MiB limit, which includes four bytes of separator and line ending per header. The body can contain any bytes, up to 64 MiB. headers and body may be null if headerCount and bodySize, respectively, are zero.</p>
+<p>Set structSize to RequestSize and set flags and reserved to zero. The URL, header names, and header values are null-terminated UTF-8. The URL has 1 to 8,192 bytes. Supply at most 128 headers, with names of 1 to 256 bytes and values of 0 to 16,384 bytes, without the null terminator. Header names must be HTTP tokens, and header values cannot contain CR or LF. All headers share a 1 MiB limit, which counts four more bytes per header for the separator and line ending. The body can contain any bytes, up to 64 MiB. headers can be null if headerCount is zero, and body can be null if bodySize is zero.</p>
 
-<p>After request setup, timeoutMs sets one deadline for connecting, sending, and receiving the headers and body. Its range is 0 to 2,147,483,647 milliseconds. Zero uses 30,000 milliseconds. maxResponseSize limits the body in bytes. Zero uses 8 MiB, and the maximum is 64 MiB. The response body budget is 64 MiB per plugin and 256 MiB total. If the body exceeds its limit or the buffer cannot grow within its budget, the callback gets the bytes that fit and a result of ResponseTooLarge or BudgetExhausted, respectively.</p>
+<p>After request setup, timeoutMs sets one deadline for connecting, sending, and receiving the headers and body. Its range is 0 to 2,147,483,647 milliseconds, and zero uses 30,000 milliseconds. maxResponseSize limits the body in bytes. Zero uses 8 MiB, and the maximum is 64 MiB. The response body budget is 64 MiB per plugin and 256 MiB in total. If the body exceeds its limit, the callback gets the bytes that fit and ResponseTooLarge. If the buffer cannot grow within the budget, it gets the bytes that fit and BudgetExhausted.</p>
 
-<p>The callback reports the transport result separately from the HTTP status. A result of Success can have an HTTP error status such as 404. If the deadline stops the request, the callback reports Timeout. The response, its headers, strings, and body are valid only during the callback. At most eight D2RLoader worker threads run these callbacks. Keep callbacks short and use userData for per-request state rather than thread-local storage. Use ThreadService for UI or game work. A callback can start before send returns. D2RLoader starts delivery only if it can obtain access for an active plugin.</p>
+<p>The callback reports the transport result separately from the HTTP status, so Success can come with an HTTP error status such as 404. If the deadline stops the request, the callback reports Timeout. The response, its headers, strings, and body are valid only during the callback. At most eight D2RLoader worker threads run the callbacks, and a callback can start before send returns. Keep callbacks short, keep per-request state in userData instead of thread-local storage, and use ThreadService for UI or game work. D2RLoader starts delivery only if it can obtain access for an active plugin.</p>
 
 <h2>Arguments</h2>
 
