@@ -4,7 +4,7 @@ description: >-
   Registers a plugin layout as a child of the stock player inventory. It does
   not replace the stock layout.
 published: true
-date: '2026-12-07T01:00:02.221Z'
+date: '2026-12-07T01:37:25.611Z'
 tags:
   - sdk-generated
 editor: markdown
