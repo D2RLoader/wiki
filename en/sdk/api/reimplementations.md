@@ -4,7 +4,7 @@ description: >-
   The 12 functions that D2RCore.dll exports by ordinal, declared in
   D2RLPlugin/reimplementation_exports.h.
 published: true
-date: '2026-12-07T01:03:11.311Z'
+date: '2026-12-07T01:38:18.504Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -18,8 +18,6 @@ dateCreated: '2026-12-07T01:03:11.311Z'
 </code></pre>
 
 <p>D2RLPlugin/reimplementation_exports.h has the ordinal of each function in the constant <code>&lt;Name&gt;Info</code> and its function type <code>&lt;Name&gt;Fn</code>. Most plugins do not need these functions: use the services when they give what the plugin needs.</p>
-
-<p>D2RCore.dll also has private exports for its own use. They are not part of the Plugin SDK, and this list does not show them.</p>
 
 <h2>Functions</h2>
 
