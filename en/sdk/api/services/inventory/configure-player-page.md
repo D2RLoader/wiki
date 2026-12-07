@@ -2,7 +2,7 @@
 title: InventoryService.configurePlayerPage
 description: Sets the dimensions of a custom player page. Each dimension is 1 to 16 cells.
 published: true
-date: '2026-12-07T00:59:26.265Z'
+date: '2026-12-07T01:37:15.046Z'
 tags:
   - sdk-generated
 editor: markdown
