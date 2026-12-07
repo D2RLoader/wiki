@@ -4,7 +4,7 @@ description: >-
   Holds a copy of an item's identity, location, and basic state. D2RLoader fills
   this snapshot.
 published: true
-date: '2026-12-07T01:01:43.929Z'
+date: '2026-12-07T01:37:54.572Z'
 tags:
   - sdk-generated
 editor: markdown
