@@ -4,7 +4,7 @@ description: >-
   Selects one of the local gameplay events that D2RLoader observes on the
   client.
 published: true
-date: '2026-12-07T01:02:03.441Z'
+date: '2026-12-07T01:37:59.199Z'
 tags:
   - sdk-generated
 editor: markdown
