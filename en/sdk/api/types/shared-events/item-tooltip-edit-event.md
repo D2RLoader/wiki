@@ -4,14 +4,14 @@ description: >-
   Holds the text and any typed values for one item tooltip edit. D2RLoader fills
   this structure.
 published: true
-date: '2026-12-06T23:09:16.824Z'
+date: '2026-12-07T01:02:57.032Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:16.824Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/shared_events.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.5.0</span><span>D2RLPlugin/shared_events.h</span></div>
 
 <p>Text uses native storage order. The game renders body lines from bottom to top. Each listener sees the preceding valid edit. A fault or invalid edit keeps the preceding text. The event and its buffers are valid only during the callback.</p>
 
