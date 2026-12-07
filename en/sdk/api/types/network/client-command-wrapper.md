@@ -2,7 +2,7 @@
 title: Network::ClientCommandWrapper
 description: Wraps an incoming client command before the next host-side layer runs.
 published: true
-date: '2026-12-07T01:02:19.026Z'
+date: '2026-12-07T01:38:02.839Z'
 tags:
   - sdk-generated
 editor: markdown
