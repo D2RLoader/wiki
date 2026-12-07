@@ -2,14 +2,14 @@
 title: Input::KeyEvent
 description: Holds a local keyboard event. D2RLoader fills it for the listener callback.
 published: true
-date: '2026-12-06T23:08:45.637Z'
+date: '2026-12-07T01:01:20.454Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:45.637Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/input.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/input.h</span></div>
 
 <p>The event is valid only during the callback.</p>
 
