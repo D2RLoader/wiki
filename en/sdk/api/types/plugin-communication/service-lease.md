@@ -4,14 +4,14 @@ description: >-
   Holds a typed service table and owns its acquisition handle. The SDK fills
   this lease on a successful Acquire call.
 published: true
-date: '2026-12-06T23:09:13.526Z'
+date: '2026-12-07T01:02:48.593Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:13.526Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
 
 <p>The lease can move but cannot be copied. Reset and destruction attempt to release the handle. Keep the lease until the last call through the table finishes.</p>
 
