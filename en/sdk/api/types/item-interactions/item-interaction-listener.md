@@ -2,14 +2,14 @@
 title: ItemInteractions::ItemInteractionListener
 description: Holds the settings that a plugin supplies to registerListener.
 published: true
-date: '2026-12-06T23:08:56.617Z'
+date: '2026-12-07T01:01:54.107Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:56.617Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item_interactions.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/item_interactions.h</span></div>
 
 <p>D2RLoader copies the settings during registration. A listener registered during loading starts when the plugin is active. D2RLoader removes the listener when the plugin unloads.</p>
 
@@ -22,8 +22,8 @@ dateCreated: '2026-12-06T23:08:56.617Z'
 <tr><td><span class="d2rl-name">reserved</span></td><td><span class="d2rl-type">uint32_t</span></td><td>Reserved for future use. Set this field to zero.</td></tr>
 <tr><td><span class="d2rl-name">callback</span></td><td><a class="d2rl-type" href="/en/sdk/api/types/item-interactions/item-interaction-callback">ItemInteractionCallback</a></td><td>The function to call for matching item activations. It must not be null.</td></tr>
 <tr><td><span class="d2rl-name">userData</span></td><td><span class="d2rl-type">void*</span></td><td>The pointer D2RLoader passes unchanged to the callback. It may be null.</td></tr>
-<tr><td><span class="d2rl-name">containerMask</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The containers to receive, as bits from Items::ContainerBit. Zero or omission selects DefaultContainerMask. Before requesting SharedStash or Belt, check that the service has supportedContainerMask and reports the bit. <span class="d2rl-since">Since SDK 0.3.0</span></td></tr>
-<tr><td><span class="d2rl-name">reserved2</span></td><td><span class="d2rl-type">uint32_t</span></td><td>Reserved for future use. Set this field to zero. <span class="d2rl-since">Since SDK 0.3.0</span></td></tr>
+<tr><td><span class="d2rl-name">containerMask</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The containers to receive, as bits from Items::ContainerBit. Zero or omission selects DefaultContainerMask. Before requesting SharedStash or Belt, check that the service has supportedContainerMask and reports the bit. <span class="d2rl-since">API v0.3.0</span></td></tr>
+<tr><td><span class="d2rl-name">reserved2</span></td><td><span class="d2rl-type">uint32_t</span></td><td>Reserved for future use. Set this field to zero. <span class="d2rl-since">API v0.3.0</span></td></tr>
 </tbody></table>
 
 <h2>Used by</h2>
