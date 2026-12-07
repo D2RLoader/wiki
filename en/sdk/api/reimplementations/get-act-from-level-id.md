@@ -2,7 +2,7 @@
 title: GetActFromLevelId
 description: Returns the zero-based act of a level from the Act column of its Levels row.
 published: true
-date: '2026-12-07T01:03:13.304Z'
+date: '2026-12-07T01:38:19.508Z'
 tags:
   - sdk-generated
 editor: markdown
