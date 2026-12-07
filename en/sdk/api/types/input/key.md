@@ -5,14 +5,14 @@ description: >-
   for action bindings. D2R's private modifier encoding is not part of the plugin
   ABI.
 published: true
-date: '2026-12-06T23:08:45.494Z'
+date: '2026-12-07T01:01:19.980Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:45.494Z'
 ---
 
-<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>Native (D2R)</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/input.h</span></div>
+<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>Native (D2R)</span><span>API v0.2.0</span><span>D2RLPlugin/input.h</span></div>
 
 <h2>Values</h2>
 
@@ -21,9 +21,9 @@ dateCreated: '2026-12-06T23:08:45.494Z'
 <tr><td><span class="d2rl-type">Backspace</span></td><td>8</td><td>The Backspace key, distinct from Delete.</td></tr>
 <tr><td><span class="d2rl-type">Tab</span></td><td>9</td><td>The Tab key, without any modifier bits.</td></tr>
 <tr><td><span class="d2rl-type">Enter</span></td><td>13</td><td>The Enter virtual-key code, also named Return.</td></tr>
-<tr><td><span class="d2rl-type">Shift</span></td><td>16</td><td>Either Shift key in a key event. Action bindings cannot use this as their main key. <span class="d2rl-since">Since SDK 0.4.0</span></td></tr>
-<tr><td><span class="d2rl-type">Control</span></td><td>17</td><td>Either Ctrl key in a key event. Action bindings cannot use this as their main key. <span class="d2rl-since">Since SDK 0.4.0</span></td></tr>
-<tr><td><span class="d2rl-type">Alt</span></td><td>18</td><td>Either Alt key in a key event. Action bindings cannot use this as their main key. <span class="d2rl-since">Since SDK 0.4.0</span></td></tr>
+<tr><td><span class="d2rl-type">Shift</span></td><td>16</td><td>Either Shift key in a key event. Action bindings cannot use this as their main key. <span class="d2rl-since">API v0.4.0</span></td></tr>
+<tr><td><span class="d2rl-type">Control</span></td><td>17</td><td>Either Ctrl key in a key event. Action bindings cannot use this as their main key. <span class="d2rl-since">API v0.4.0</span></td></tr>
+<tr><td><span class="d2rl-type">Alt</span></td><td>18</td><td>Either Alt key in a key event. Action bindings cannot use this as their main key. <span class="d2rl-since">API v0.4.0</span></td></tr>
 <tr><td><span class="d2rl-type">Pause</span></td><td>19</td><td>The Pause key, often labeled Pause/Break.</td></tr>
 <tr><td><span class="d2rl-type">CapsLock</span></td><td>20</td><td>The Caps Lock key, not the current capitalization state.</td></tr>
 <tr><td><span class="d2rl-type">Space</span></td><td>32</td><td>The space bar, as a key rather than a text character.</td></tr>
