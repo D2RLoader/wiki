@@ -4,7 +4,7 @@ description: >-
   Validates and applies all staged operations in a transaction. A transaction
   can enter commit only once.
 published: true
-date: '2026-12-07T00:59:44.608Z'
+date: '2026-12-07T01:37:20.580Z'
 tags:
   - sdk-generated
 editor: markdown
