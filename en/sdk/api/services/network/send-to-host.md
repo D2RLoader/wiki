@@ -2,7 +2,7 @@
 title: NetworkService.sendToHost
 description: Sends one plugin message to the host on a connected channel.
 published: true
-date: '2026-12-07T00:59:50.661Z'
+date: '2026-12-07T01:37:22.374Z'
 tags:
   - sdk-generated
 editor: markdown
