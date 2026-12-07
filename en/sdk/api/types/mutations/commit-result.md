@@ -4,7 +4,7 @@ description: >-
   Receives the result of commit. The plugin sets structSize, and D2RLoader fills
   the structure.
 published: true
-date: '2026-12-07T01:02:09.965Z'
+date: '2026-12-07T01:38:00.690Z'
 tags:
   - sdk-generated
 editor: markdown
