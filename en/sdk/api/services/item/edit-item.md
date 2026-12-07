@@ -4,7 +4,7 @@ description: >-
   Changes selected fields of a stored item or cursor item. Its handle, runtime
   ID, and socket contents stay intact.
 published: true
-date: '2026-12-07T00:59:34.649Z'
+date: '2026-12-07T01:37:17.590Z'
 tags:
   - sdk-generated
 editor: markdown
