@@ -2,7 +2,7 @@
 title: LocalizationService.getStringById
 description: Copies the active UTF-8 text for an original game string ID.
 published: true
-date: '2026-12-07T00:59:42.609Z'
+date: '2026-12-07T01:37:19.976Z'
 tags:
   - sdk-generated
 editor: markdown
