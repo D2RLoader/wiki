@@ -2,7 +2,7 @@
 title: InventoryService.configurePlayerPage
 description: Sets the dimensions of a custom player page. Each dimension is 1 to 16 cells.
 published: true
-date: '2026-12-06T23:08:05.883Z'
+date: '2026-12-07T00:59:26.265Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,9 @@ dateCreated: '2026-12-06T23:08:05.883Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/inventory/result">Result</a> configurePlayerPage( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/inventory">PageRegistrationHandle</a> handle, <a class="d2rl-type" href="/en/sdk/api/types/inventory/player-page-configuration">const PlayerPageConfiguration*</a> configuration )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
 
-<p>Once D2R has used the native grid, changing its size returns Busy. Restart before changing it.</p>
+<p>After D2R uses the native grid, restart the game before you change the size.</p>
 
 <h2>Arguments</h2>
 
