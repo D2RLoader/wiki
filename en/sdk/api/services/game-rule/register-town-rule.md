@@ -4,7 +4,7 @@ description: >-
   Registers a callback that can choose the town of an act for a player restart,
   town portal, Portal Shrine, or preset blue portal.
 published: true
-date: '2026-12-06T23:08:04.113Z'
+date: '2026-12-07T00:59:21.359Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,13 +13,15 @@ dateCreated: '2026-12-06T23:08:04.113Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/game-rules/result">Result</a> registerTownRule( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/game-rules/town-rule">const TownRule*</a> rule, <a class="d2rl-type" href="/en/sdk/api/types/game-rules">TownRuleHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/game_rules.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>API v0.5.0</span><span>D2RLPlugin/game_rules.h</span></div>
 
-<p>A rule registered during load can run after the load succeeds. D2RLoader removes the rule when its plugin unloads. Rules run inline on the game server thread, highest priority first. Equal priorities run in registration order. The game reuses the final town for later queries for the same act during that arrival.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasGameRuleServiceField(service, GameRuleServiceRegisterTownRuleFieldEnd)</code> is true.</p>
 
-<p>The first rule sees defaultTown. Each later rule sees the town left by the previous rule. Set town to defaultTown, or to a stock or registered town with a Levels.txt row for the act. An invalid choice restores defaultTown and logs one warning for the rule. If a rule faults, D2RLoader logs the fault and ignores the change. Do not start game actions from a rule.</p>
+<p>Rules run inline on the game server thread, highest priority first, and equal priorities run in registration order. The game reuses the final town for later queries for the same act during that arrival. Do not start game actions from a rule.</p>
 
-<p>In the event, act is zero-based. sourceLevelId is the player's level, or the portal object's level for a preset blue portal. player is InvalidPlayerHandle for a preset blue portal or if D2RLoader cannot create the handle. game points to the game object and is valid only until the callback returns.</p>
+<p>The first rule sees defaultTown. Each later rule sees the town left by the previous rule. Set town to defaultTown, or to a stock or registered town with a Levels.txt row for the act. An invalid choice restores defaultTown and logs one warning for the rule. If a rule faults, D2RLoader logs the fault and ignores the change.</p>
+
+<p>A rule registered during load can run after the load succeeds. D2RLoader removes the rule when its plugin unloads. TownRuleEvent describes the other event fields.</p>
 
 <h2>Arguments</h2>
 
