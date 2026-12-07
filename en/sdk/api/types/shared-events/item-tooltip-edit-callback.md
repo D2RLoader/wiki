@@ -4,7 +4,7 @@ description: >-
   Edits existing tooltip text for the displayed item or its equipped comparison.
   It does not run for an SDK preview.
 published: true
-date: '2026-12-06T23:09:16.669Z'
+date: '2026-12-07T01:02:56.650Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:09:16.669Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">void</span> SharedEvents::ItemTooltipEditCallback( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/shared-events/item-tooltip-edit-event">ItemTooltipEditEvent*</a> event, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Called on the UI thread</span><span>D2RLoader</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/shared_events.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Called on the UI thread</span><span>D2RLoader</span><span>API v0.5.0</span><span>D2RLPlugin/shared_events.h</span></div>
 
 <h2>Arguments</h2>
 
