@@ -2,7 +2,7 @@
 title: CombatService.unregisterListener
 description: Removes a combat listener that belongs to the calling plugin.
 published: true
-date: '2026-12-07T00:59:11.236Z'
+date: '2026-12-07T01:37:10.514Z'
 tags:
   - sdk-generated
 editor: markdown
