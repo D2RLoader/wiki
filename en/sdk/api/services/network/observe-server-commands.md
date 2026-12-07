@@ -4,7 +4,7 @@ description: >-
   Registers a read-only observer for selected server commands on the game
   client.
 published: true
-date: '2026-12-07T00:59:49.179Z'
+date: '2026-12-07T01:37:21.959Z'
 tags:
   - sdk-generated
 editor: markdown
