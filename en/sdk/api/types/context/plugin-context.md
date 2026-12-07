@@ -4,14 +4,14 @@ description: >-
   Holds the data and API table for one plugin. D2RLoader fills it and passes it
   to the plugin during load.
 published: true
-date: '2026-12-06T23:08:35.125Z'
+date: '2026-12-07T01:00:49.708Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:35.125Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/context.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/context.h</span></div>
 
 <p>D2RLoader has already accepted abiVersion. Use contextSize to check which fields are present. Keep the original context pointer for SDK calls. The context and its per-plugin strings belong to D2RLoader.</p>
 
@@ -39,8 +39,8 @@ dateCreated: '2026-12-06T23:08:35.125Z'
 <tr><td><span class="d2rl-name">runtimeFlags</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The flags that the launcher recorded for this game process.</td></tr>
 <tr><td><span class="d2rl-name">launchPlatform</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The launch platform value that the launcher recorded for this game process.</td></tr>
 <tr><td><span class="d2rl-name">modDataVersionBuild</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The mod data version's build number that the launcher recorded for this game process.</td></tr>
-<tr><td><span class="d2rl-name">loaderVersionNumber</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The version of the running D2RLoader as one number that a plugin can compare: major * 65536 + minor * 256 + patch. MakeLoaderVersionNumber builds the same number. The value is 0 in a D2RLoader before 1.4.1. Those versions do not report their version. Example: D2RLoader 1.4.1 gives 0x010401. <span class="d2rl-since">Since SDK 0.5.0</span> <span class="d2rl-new">NEW</span></td></tr>
-<tr><td><span class="d2rl-name">loaderVersion</span></td><td><span class="d2rl-type">const char*</span></td><td>The version text of the running D2RLoader, for example &quot;1.4.1&quot; or &quot;1.4.1-preview.4&quot;. Use it for a log line or a message. Compare versions with loaderVersionNumber. The pointer is null in a D2RLoader before 1.4.1. The text stays valid until the process ends. <span class="d2rl-since">Since SDK 0.5.0</span> <span class="d2rl-new">NEW</span></td></tr>
+<tr><td><span class="d2rl-name">loaderVersionNumber</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The version of the running D2RLoader as one number that a plugin can compare: major * 65536 + minor * 256 + patch. MakeLoaderVersionNumber builds the same number. For example, D2RLoader 1.4.1 gives 0x010401. A D2RLoader older than 1.4.1 does not report its version and gives 0. <span class="d2rl-since">API v0.5.0</span> <span class="d2rl-new">NEW</span></td></tr>
+<tr><td><span class="d2rl-name">loaderVersion</span></td><td><span class="d2rl-type">const char*</span></td><td>The version text of the running D2RLoader, for example &quot;1.4.1&quot; or &quot;1.4.1-preview.4&quot;. Use it for a log line or a message, and compare versions with loaderVersionNumber. The text stays valid until the process ends. A D2RLoader older than 1.4.1 gives null. <span class="d2rl-since">API v0.5.0</span> <span class="d2rl-new">NEW</span></td></tr>
 <tr><td><span class="d2rl-name">reserved2</span></td><td><span class="d2rl-type">uintptr_t[3]</span></td><td>Reserved for a later SDK release. Keep it zero.</td></tr>
 </tbody></table>
 
