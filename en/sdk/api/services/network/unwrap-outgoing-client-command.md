@@ -4,7 +4,7 @@ description: >-
   Removes an outgoing client command wrapper and waits for its callback to
   finish if it runs on another thread.
 published: true
-date: '2026-12-06T23:08:15.255Z'
+date: '2026-12-07T00:59:53.178Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,11 @@ dateCreated: '2026-12-06T23:08:15.255Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/network/result">Result</a> unwrapOutgoingClientCommand( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/network">OutgoingClientCommandWrapperHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.5.0</span><span>D2RLPlugin/network.h</span></div>
 
-<p>Do not hold a lock that the callback needs. A callback can remove itself without waiting. A command already in progress keeps its chain, but skips the removed wrapper if it has not started. Older V1 tables may omit this member. Use HasNetworkServiceField with NetworkServiceUnwrapOutgoingClientCommandFieldEnd.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasNetworkServiceField(service, NetworkServiceUnwrapOutgoingClientCommandFieldEnd)</code> is true.</p>
+
+<p>Do not hold a lock that the callback needs. A callback can remove itself without waiting. A command already in progress keeps its chain, but skips the removed wrapper if it has not started.</p>
 
 <h2>Arguments</h2>
 
