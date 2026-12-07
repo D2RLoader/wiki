@@ -2,7 +2,7 @@
 title: WidgetService.setDropdownUpdateMessage
 description: Connects a DropdownListWidget to a UI message listener.
 published: true
-date: '2026-12-07T01:00:23.659Z'
+date: '2026-12-07T01:37:32.045Z'
 tags:
   - sdk-generated
 editor: markdown
