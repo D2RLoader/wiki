@@ -2,7 +2,7 @@
 title: ItemInteractions::Result
 description: Reports the outcome of registering or removing a listener.
 published: true
-date: '2026-12-07T01:01:55.356Z'
+date: '2026-12-07T01:37:57.620Z'
 tags:
   - sdk-generated
 editor: markdown
