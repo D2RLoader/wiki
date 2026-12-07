@@ -2,7 +2,7 @@
 title: DataTableService.getRow
 description: Gets a read-only view of one compiled row by its position in the table.
 published: true
-date: '2026-12-07T00:59:14.834Z'
+date: '2026-12-07T01:37:11.701Z'
 tags:
   - sdk-generated
 editor: markdown
