@@ -2,7 +2,7 @@
 title: SharedEventService.registerItemTooltipListener
 description: Registers a listener that adds text to a displayed item tooltip.
 published: true
-date: '2026-12-07T01:00:10.967Z'
+date: '2026-12-07T01:37:28.213Z'
 tags:
   - sdk-generated
 editor: markdown
