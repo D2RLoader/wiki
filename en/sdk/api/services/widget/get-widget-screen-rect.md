@@ -2,7 +2,7 @@
 title: WidgetService.getWidgetScreenRect
 description: Reads the scaled bounds of a widget in native UI screen coordinates.
 published: true
-date: '2026-12-07T01:00:21.937Z'
+date: '2026-12-07T01:37:31.575Z'
 tags:
   - sdk-generated
 editor: markdown
