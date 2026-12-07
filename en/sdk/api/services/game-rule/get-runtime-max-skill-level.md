@@ -4,7 +4,7 @@ description: >-
   Reads the maximum base level for a skill in the current game. A zero maxlvl in
   Skills.txt gives a limit of 20.
 published: true
-date: '2026-12-06T23:08:03.688Z'
+date: '2026-12-07T00:59:20.173Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:03.688Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/game-rules/result">Result</a> getRuntimeMaxSkillLevel( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <span class="d2rl-type">uint32_t</span> skillId, <span class="d2rl-type">uint32_t*</span> maximum )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/game_rules.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>UI or game thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/game_rules.h</span></div>
 
 <h2>Arguments</h2>
 
