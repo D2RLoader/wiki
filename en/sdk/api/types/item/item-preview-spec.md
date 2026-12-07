@@ -4,14 +4,14 @@ description: >-
   Describes a temporary display item for getItemPreviewTooltip. The plugin fills
   this structure.
 published: true
-date: '2026-12-06T23:08:53.409Z'
+date: '2026-12-07T01:01:44.404Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:53.409Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/item.h</span></div>
 
 <p>The preview does not change gameplay items, unique-drop flags, or the player's inventory. Unspecified rolls use the game's preview values. These examples do not predict the result of a purchase.</p>
 
