@@ -2,7 +2,7 @@
 title: DataTableService.getTable
 description: Gets a read-only view of an active compiled Excel table.
 published: true
-date: '2026-12-06T23:08:01.696Z'
+date: '2026-12-07T00:59:15.239Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,11 +11,11 @@ dateCreated: '2026-12-06T23:08:01.696Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/data-tables/result">Result</a> getTable( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/data-tables/bank">Bank</a> bank, <a class="d2rl-type" href="/en/sdk/api/types/data-tables/table-id">TableId</a> tableId, <a class="d2rl-type" href="/en/sdk/api/types/data-tables/table-view">TableView*</a> view )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Owning thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/data_tables.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Owning thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/data_tables.h</span></div>
 
-<p>The view reports the row pointer, count, size in bytes, bank, and load revision. The revision matches DataTablesLoadedEvent. Check rowSize against the layout of the running game before you cast rows. TreasureClasses uses the compiled runtime form of TreasureClassEx, which has a dynamic item list.</p>
+<p>The view reports the row pointer, count, size in bytes, bank, and the load revision of DataTablesLoadedEvent. Check rowSize against the layout of the running game before you cast rows. TreasureClasses uses the compiled runtime form of TreasureClassEx, which has a dynamic item list.</p>
 
-<p>Call on the thread that loaded the tables, for example in a DataTablesLoadedEvent callback. Do not save, change, or free the row pointer. It expires when the next table load starts.</p>
+<p>Call it on the thread that loaded the tables, for example in a DataTablesLoadedEvent callback. Do not save, change, or free the row pointer. It expires when the next table load starts.</p>
 
 <h2>Arguments</h2>
 
