@@ -4,7 +4,7 @@ description: >-
   Writes an integer to the loaded D2R.exe image after checking the current
   bytes.
 published: true
-date: '2026-12-07T00:59:03.632Z'
+date: '2026-12-07T01:37:08.098Z'
 tags:
   - sdk-generated
 editor: markdown
