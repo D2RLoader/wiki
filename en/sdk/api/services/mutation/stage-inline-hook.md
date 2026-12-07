@@ -4,7 +4,7 @@ description: >-
   Stages an inline hook. It copies the request and expected bytes without
   changing game memory.
 published: true
-date: '2026-12-07T00:59:45.808Z'
+date: '2026-12-07T01:37:20.940Z'
 tags:
   - sdk-generated
 editor: markdown
