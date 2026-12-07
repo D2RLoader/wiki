@@ -2,7 +2,7 @@
 title: PluginApi.logWarn
 description: Writes a warning entry to the plugin log.
 published: true
-date: '2026-12-07T00:59:01.980Z'
+date: '2026-12-07T01:37:07.591Z'
 tags:
   - sdk-generated
 editor: markdown
