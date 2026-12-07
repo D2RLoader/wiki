@@ -2,7 +2,7 @@
 title: Input::ActionCallback
 description: Receives an action press or release for a binding on the local client.
 published: true
-date: '2026-12-06T23:08:44.482Z'
+date: '2026-12-07T01:01:16.134Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,7 @@ dateCreated: '2026-12-06T23:08:44.482Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/input/action-result">ActionResult</a> Input::ActionCallback( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/input/action-event">const ActionEvent*</a> event, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Called on the UI thread</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/input.h</span></div>
-
-<p>D2RLoader calls the callback during UI input dispatch and does not check the calling thread.</p>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Called on the UI thread</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/input.h</span></div>
 
 <h2>Arguments</h2>
 
