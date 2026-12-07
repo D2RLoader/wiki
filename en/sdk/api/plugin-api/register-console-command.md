@@ -4,7 +4,7 @@ description: >-
   Registers a command for the D2R console. Local commands run in the local
   console, and a TCP/IP client can send a remote-enabled command to its host.
 published: true
-date: '2026-12-07T00:59:04.783Z'
+date: '2026-12-07T01:37:08.524Z'
 tags:
   - sdk-generated
 editor: markdown
