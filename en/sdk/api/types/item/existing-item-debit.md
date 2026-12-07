@@ -4,7 +4,7 @@ description: >-
   Describes a partial debit that the plugin requests in an existing item
   transaction.
 published: true
-date: '2026-12-07T01:01:36.648Z'
+date: '2026-12-07T01:37:52.750Z'
 tags:
   - sdk-generated
 editor: markdown
