@@ -4,7 +4,7 @@ description: >-
   Reports the outcome of an item service call. Each function lists the results
   it can return.
 published: true
-date: '2026-12-07T01:01:47.890Z'
+date: '2026-12-07T01:37:55.610Z'
 tags:
   - sdk-generated
 editor: markdown
