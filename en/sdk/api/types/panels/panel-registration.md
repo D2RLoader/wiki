@@ -2,7 +2,7 @@
 title: Panels::PanelRegistration
 description: Describes a panel that the plugin registers from D2RLoaderLoadPlugin.
 published: true
-date: '2026-12-07T01:02:41.956Z'
+date: '2026-12-07T01:38:08.928Z'
 tags:
   - sdk-generated
 editor: markdown
