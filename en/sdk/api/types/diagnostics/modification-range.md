@@ -4,14 +4,14 @@ description: >-
   Describes one entry that D2RLoader writes when it lists changed ranges or
   tracked modifications.
 published: true
-date: '2026-12-06T23:08:39.084Z'
+date: '2026-12-07T01:00:58.044Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:39.084Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/diagnostics.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/diagnostics.h</span></div>
 
 <p>In a comparison, a tracked entry covers the changed bytes that overlap one recorded patch or hook. An untracked entry covers changed bytes with no recorded owner. In the tracked list, each entry covers a whole recorded change.</p>
 
