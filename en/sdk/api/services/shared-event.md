@@ -2,7 +2,7 @@
 title: SharedEventService
 description: The 8 functions of SharedEventService, declared in D2RLPlugin/shared_events.h.
 published: true
-date: '2026-12-07T01:00:09.741Z'
+date: '2026-12-07T01:37:27.837Z'
 tags:
   - sdk-generated
 editor: markdown
