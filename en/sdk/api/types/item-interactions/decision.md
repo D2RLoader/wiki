@@ -2,7 +2,7 @@
 title: ItemInteractions::Decision
 description: Tells D2RLoader what to do after the plugin handles an item activation.
 published: true
-date: '2026-12-07T01:01:52.263Z'
+date: '2026-12-07T01:37:56.938Z'
 tags:
   - sdk-generated
 editor: markdown
