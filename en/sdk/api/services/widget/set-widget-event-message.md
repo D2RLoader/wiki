@@ -4,7 +4,7 @@ description: >-
   Sends a button click, an input change, an input Enter, or a dropdown change to
   a target and a command.
 published: true
-date: '2026-12-06T23:08:26.833Z'
+date: '2026-12-07T01:00:26.941Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,9 @@ dateCreated: '2026-12-06T23:08:26.833Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/widgets/result">Result</a> setWidgetEventMessage( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/widgets">WidgetHandle</a> handle, <a class="d2rl-type" href="/en/sdk/api/types/widgets/event-kind">EventKind</a> event, <span class="d2rl-type">const char*</span> target, <span class="d2rl-type">const char*</span> command )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/widgets.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>API v0.4.0</span><span>D2RLPlugin/widgets.h</span></div>
+
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasWidgetServiceField(service, WidgetServiceSetWidgetEventMessageFieldEnd)</code> is true.</p>
 
 <p>Call it after each open of the panel. For these events, omit the matching message field from the layout and read the UiMessageEvent that results.</p>
 
