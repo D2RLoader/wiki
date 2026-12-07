@@ -4,7 +4,7 @@ description: >-
   Describes one compiled table row. D2RLoader fills this structure on a
   successful row query.
 published: true
-date: '2026-12-07T01:00:54.881Z'
+date: '2026-12-07T01:37:42.468Z'
 tags:
   - sdk-generated
 editor: markdown
