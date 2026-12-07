@@ -2,7 +2,7 @@
 title: OverlayService.drawRectangle
 description: Draws a rectangle outline with sharp corners.
 published: true
-date: '2026-12-07T00:59:56.674Z'
+date: '2026-12-07T01:37:24.010Z'
 tags:
   - sdk-generated
 editor: markdown
