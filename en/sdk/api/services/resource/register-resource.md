@@ -4,7 +4,7 @@ description: >-
   Registers a file from memory at a virtual path. D2RLoader copies the path and
   bytes before the call returns.
 published: true
-date: '2026-12-06T23:08:20.487Z'
+date: '2026-12-07T01:00:08.929Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,13 +13,13 @@ dateCreated: '2026-12-06T23:08:20.487Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/resources/result">Result</a> registerResource( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/resources/resource-registration">const ResourceRegistration*</a> registration, <a class="d2rl-type" href="/en/sdk/api/types/resources">RegistrationHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/resources.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/resources.h</span></div>
 
-<p>Use a null-terminated path of at most 512 printable ASCII characters. Start with data/ and use forward slashes. Include d2rloader/ followed by the plugin ID and the file path, or use the plugin's panel layout namespace under data/global/ui/layouts/. Do not use empty path segments, . or .. segments, or the characters colon, asterisk, question mark, double quote, less than, greater than, or vertical bar.</p>
+<p>The path is null-terminated, has at most 512 printable ASCII characters, starts with data/, and uses forward slashes. Put it under d2rloader/ followed by the plugin ID, or under the plugin's panel layout namespace in data/global/ui/layouts/. Do not use empty, . or .. segments, or the characters colon, asterisk, question mark, double quote, less than, greater than, or vertical bar.</p>
 
 <p>A resource registered during plugin load starts as Staged. It becomes Active when D2RLoader commits the plugin's resources. A new resource is immediately Active if the plugin already has an active resource record. If the plugin finishes loading without a resource record, later registrations stay Staged.</p>
 
-<p>An active registration takes the place of the same file in the plugin's companion MPQ. The active mod can still override the file. D2RLoader removes remaining registrations when the plugin unloads.</p>
+<p>An active registration takes the place of the same file in the plugin's companion MPQ, and the active mod can still override it. D2RLoader removes the remaining registrations when the plugin unloads.</p>
 
 <h2>Arguments</h2>
 
