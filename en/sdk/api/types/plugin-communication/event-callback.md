@@ -4,7 +4,7 @@ description: >-
   Receives a matching event while the subscriber plugin is active. D2RLoader
   calls it before publishEvent returns.
 published: true
-date: '2026-12-07T01:02:46.301Z'
+date: '2026-12-07T01:38:10.307Z'
 tags:
   - sdk-generated
 editor: markdown
