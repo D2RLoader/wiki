@@ -2,7 +2,7 @@
 title: GameRules::TownRuleEvent
 description: Describes a town choice that D2RLoader gives to a rule callback for one act.
 published: true
-date: '2026-12-07T01:01:09.233Z'
+date: '2026-12-07T01:37:46.338Z'
 tags:
   - sdk-generated
 editor: markdown
