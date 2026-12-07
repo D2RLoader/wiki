@@ -4,7 +4,7 @@ description: >-
   Describes a replacement of game bytes. The plugin fills this structure for
   stageBytePatch.
 published: true
-date: '2026-12-07T01:02:08.979Z'
+date: '2026-12-07T01:38:00.445Z'
 tags:
   - sdk-generated
 editor: markdown
