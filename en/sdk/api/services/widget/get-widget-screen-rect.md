@@ -2,7 +2,7 @@
 title: WidgetService.getWidgetScreenRect
 description: Reads the scaled bounds of a widget in native UI screen coordinates.
 published: true
-date: '2026-12-06T23:08:25.181Z'
+date: '2026-12-07T01:00:21.937Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,11 +11,11 @@ dateCreated: '2026-12-06T23:08:25.181Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/widgets/result">Result</a> getWidgetScreenRect( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/widgets">WidgetHandle</a> handle, <a class="d2rl-type" href="/en/sdk/api/types/widgets/screen-rect">ScreenRect*</a> rect )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/widgets.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>API v0.4.0</span><span>D2RLPlugin/widgets.h</span></div>
 
-<p>Use this function to compare two widgets. Do not mix these bounds with local Rect values or with overlay canvas coordinates. The call can also measure a hidden widget.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasWidgetServiceField(service, WidgetServiceGetWidgetScreenRectFieldEnd)</code> is true.</p>
 
-<p>For example, show a wider left panel only when its right edge stays left of the left edge of the inventory. Leave space between the two frames.</p>
+<p>Use it to compare two widgets, also a hidden widget. Do not mix these bounds with local Rect values or with overlay canvas coordinates. For example, show a wider left panel only when its right edge stays left of the left edge of the inventory, with space between the two frames.</p>
 
 <h2>Arguments</h2>
 
