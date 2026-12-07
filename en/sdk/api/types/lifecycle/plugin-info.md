@@ -4,7 +4,7 @@ description: >-
   Describes a plugin to D2RLoader. The plugin fills this structure and returns
   its address from D2RLoaderGetPluginInfo.
 published: true
-date: '2026-12-07T01:01:57.826Z'
+date: '2026-12-07T01:37:58.065Z'
 tags:
   - sdk-generated
 editor: markdown
