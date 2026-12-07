@@ -4,7 +4,7 @@ description: >-
   Holds a D2 item type code as four bytes. D2RLoader copies the code from
   ItemTypes for item policy callbacks.
 published: true
-date: '2026-12-07T01:01:26.821Z'
+date: '2026-12-07T01:37:50.242Z'
 tags:
   - sdk-generated
 editor: markdown
