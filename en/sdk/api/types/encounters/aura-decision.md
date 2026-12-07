@@ -4,7 +4,7 @@ description: >-
   Holds the aura choices after decideAura. D2RLoader fills it with the request's
   choices before the callback.
 published: true
-date: '2026-12-07T01:01:00.060Z'
+date: '2026-12-07T01:37:43.990Z'
 tags:
   - sdk-generated
 editor: markdown
