@@ -4,7 +4,7 @@ description: >-
   Registers a panel by its plugin-local name and writes its handle. This call
   does not open the panel.
 published: true
-date: '2026-12-06T23:08:18.528Z'
+date: '2026-12-07T01:00:03.104Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T23:08:18.528Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/panels/result">Result</a> registerPanel( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/panels/panel-registration">const PanelRegistration*</a> registration, <a class="d2rl-type" href="/en/sdk/api/types/panels">RegistrationHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Load only</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/panels.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Load only</span><span>API v0.2.0</span><span>D2RLPlugin/panels.h</span></div>
 
-<p>Call from D2RLoaderLoadPlugin. If the service has already recorded a panel thread, use that thread. Use the same thread for all panel and child layout registrations of this plugin.</p>
+<p>Use the same thread for all panel and child layout registrations of this plugin. If the service has already recorded a panel thread, use that thread.</p>
 
 <p>D2RLoader copies localId and joins the plugin ID and localId with a slash to form the logical name. For plugin charm-inv and local ID CharmInvPanel, use data/global/ui/layouts/charm-inv/CharmInvPanelhd.json. The root must be a Panel or a derived panel type. Its name must match the logical name exactly. CloseOnEscape lets Escape close the panel. GameplayLeftSlot puts the panel beside player inventory and closes incompatible panels. If D2RLoader opened the inventory, it closes it with the panel. TextEntry suppresses plugin actions and D2R hotkeys while an input text box in the panel has focus.</p>
 
