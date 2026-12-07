@@ -2,7 +2,7 @@
 title: ThreadService.runOnUiThread
 description: Queues a callback for a later update of the local game's root widget.
 published: true
-date: '2026-12-07T01:00:16.644Z'
+date: '2026-12-07T01:37:29.964Z'
 tags:
   - sdk-generated
 editor: markdown
