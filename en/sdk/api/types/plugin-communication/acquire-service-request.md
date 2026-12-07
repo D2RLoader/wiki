@@ -2,7 +2,7 @@
 title: PluginCommunication::AcquireServiceRequest
 description: Selects a service table to acquire. The consumer plugin fills this request.
 published: true
-date: '2026-12-07T01:02:45.918Z'
+date: '2026-12-07T01:38:10.180Z'
 tags:
   - sdk-generated
 editor: markdown
