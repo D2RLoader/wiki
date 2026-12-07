@@ -4,7 +4,7 @@ description: >-
   Selects the data banks of a custom table. getTableInfo and copyRows take
   exactly one bank: Base or Rotw.
 published: true
-date: '2026-12-07T01:00:52.101Z'
+date: '2026-12-07T01:37:41.646Z'
 tags:
   - sdk-generated
 editor: markdown
