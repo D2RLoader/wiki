@@ -4,7 +4,7 @@ description: >-
   The types of D2RLPlugin/lifecycle_events.h: 9 structs, 3 enums, 4 callback
   types, 1 handle.
 published: true
-date: '2026-12-06T23:08:57.620Z'
+date: '2026-12-07T01:01:58.568Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -39,7 +39,7 @@ dateCreated: '2026-12-06T23:08:57.620Z'
 <tr><td><a href="/en/sdk/api/types/lifecycle-events/character-created-callback">Lifecycle::CharacterCreatedCallback</a></td><td>Receives a new character during server setup. D2RLoader does not send this event for a loaded character.</td><td>0.4.0</td></tr>
 <tr><td><a href="/en/sdk/api/types/lifecycle-events/data-tables-loaded-callback">Lifecycle::DataTablesLoadedCallback</a></td><td>Receives notice that D2RLoader finished loading and processing the data tables.</td><td>0.2.0</td></tr>
 <tr><td><a href="/en/sdk/api/types/lifecycle-events/gameplay-event-callback">Lifecycle::GameplayEventCallback</a></td><td>Receives a gameplay event of the kind the plugin registered. D2RLoader calls listeners in registration order.</td><td>0.2.0</td></tr>
-<tr><td><a href="/en/sdk/api/types/lifecycle-events/monster-death-callback">Lifecycle::MonsterDeathCallback</a></td><td>Observes a monster death after D2R processes the normal drop. D2RLoader calls the listener inline on the authoritative server thread. Use it only to observe the death. Return quickly.</td><td>0.3.0</td></tr>
+<tr><td><a href="/en/sdk/api/types/lifecycle-events/monster-death-callback">Lifecycle::MonsterDeathCallback</a></td><td>Observes a monster death after D2R processes the normal drop.</td><td>0.3.0</td></tr>
 </tbody></table>
 
 <h2>Handles</h2>
