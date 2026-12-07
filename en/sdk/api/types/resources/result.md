@@ -4,7 +4,7 @@ description: >-
   Reports the outcome of a ResourceService call. D2RLoader returns one of these
   values.
 published: true
-date: '2026-12-07T01:02:50.500Z'
+date: '2026-12-07T01:38:11.582Z'
 tags:
   - sdk-generated
 editor: markdown
