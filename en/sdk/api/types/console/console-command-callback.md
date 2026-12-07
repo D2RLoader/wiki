@@ -4,7 +4,7 @@ description: >-
   Runs a registered console command. D2RLoader calls it only while the plugin is
   active.
 published: true
-date: '2026-12-07T01:00:45.953Z'
+date: '2026-12-07T01:37:39.690Z'
 tags:
   - sdk-generated
 editor: markdown
