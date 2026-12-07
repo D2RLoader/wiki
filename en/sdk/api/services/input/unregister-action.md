@@ -2,7 +2,7 @@
 title: InputService.unregisterAction
 description: Removes an action that the plugin registered.
 published: true
-date: '2026-12-06T23:08:05.424Z'
+date: '2026-12-07T00:59:25.011Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:08:05.424Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/input/result">Result</a> unregisterAction( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/input">ActionHandle</a> action )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/input.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/input.h</span></div>
 
 <p>The call waits for callbacks for this action to finish, unless the action's callback is making the call.</p>
 
