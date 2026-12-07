@@ -2,7 +2,7 @@
 title: Lifecycle::Result
 description: Reports the outcome of registering or removing a lifecycle listener.
 published: true
-date: '2026-12-07T01:02:06.053Z'
+date: '2026-12-07T01:37:59.754Z'
 tags:
   - sdk-generated
 editor: markdown
