@@ -4,7 +4,7 @@ description: >-
   Moves part of a stored stack to an empty cursor. The source keeps its handle
   and saved identity.
 published: true
-date: '2026-12-06T23:08:10.275Z'
+date: '2026-12-07T00:59:38.251Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,11 @@ dateCreated: '2026-12-06T23:08:10.275Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/item/result">Result</a> splitStack( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/item/split-stack-request">const SplitStackRequest*</a> request, <a class="d2rl-type" href="/en/sdk/api/types/item/split-stack-result">SplitStackResult*</a> result )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>API v0.3.0</span><span>D2RLPlugin/item.h</span></div>
 
-<p>The new stack has its own saved identity. Check ItemServiceSplitStackFieldEnd before calling this optional member. If the final checks fail, D2RLoader removes the copy and tries to restore the source quantity.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasItemServiceField(service, ItemServiceSplitStackFieldEnd)</code> is true.</p>
+
+<p>The new stack has its own saved identity. If the final checks fail, D2RLoader removes the copy and tries to restore the source quantity.</p>
 
 <h2>Arguments</h2>
 
