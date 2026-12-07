@@ -4,14 +4,14 @@ description: >-
   Describes a server command before the next client-side layer runs. D2RLoader
   builds the request on the stack.
 published: true
-date: '2026-12-06T23:09:06.855Z'
+date: '2026-12-07T01:02:29.225Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:06.855Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/network.h</span></div>
 
 <p>The request and its bytes are valid only during the wrapper call. Copy what you need. There is no sender client ID because the host always sends these commands. The first version includes fields through callNextToken. Check structSize before reading a newer field.</p>
 
