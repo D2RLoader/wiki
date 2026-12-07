@@ -2,7 +2,7 @@
 title: LifecycleService.registerMonsterDeathListener
 description: Registers a listener for monster deaths after D2R processes the normal drop.
 published: true
-date: '2026-12-07T00:59:40.221Z'
+date: '2026-12-07T01:37:19.261Z'
 tags:
   - sdk-generated
 editor: markdown
