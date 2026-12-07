@@ -4,7 +4,7 @@ description: >-
   Tells if a unit can hold two items in its two hands at the same time, with the
   item-pair rules of D2R 3.2.
 published: true
-date: '2026-12-07T01:03:12.216Z'
+date: '2026-12-07T01:38:18.955Z'
 tags:
   - sdk-generated
 editor: markdown
