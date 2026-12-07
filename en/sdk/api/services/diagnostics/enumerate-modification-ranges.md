@@ -2,7 +2,7 @@
 title: DiagnosticsService.enumerateModificationRanges
 description: Lists the exact byte ranges that differ from the expected bytes at a game RVA.
 published: true
-date: '2026-12-07T00:59:16.194Z'
+date: '2026-12-07T01:37:12.065Z'
 tags:
   - sdk-generated
 editor: markdown
