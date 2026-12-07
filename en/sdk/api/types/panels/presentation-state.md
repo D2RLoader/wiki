@@ -4,7 +4,7 @@ description: >-
   Describes whether a panel is open. D2RLoader derives this state from the
   native widget and reports it in PanelInfo.
 published: true
-date: '2026-12-07T01:02:42.746Z'
+date: '2026-12-07T01:38:09.183Z'
 tags:
   - sdk-generated
 editor: markdown
