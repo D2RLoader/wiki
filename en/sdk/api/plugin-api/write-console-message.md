@@ -4,7 +4,7 @@ description: >-
   Writes a message to the local D2R console. It does nothing if the console does
   not exist.
 published: true
-date: '2026-12-07T00:59:05.655Z'
+date: '2026-12-07T01:37:08.782Z'
 tags:
   - sdk-generated
 editor: markdown
