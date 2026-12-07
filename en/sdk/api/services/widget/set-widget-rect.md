@@ -2,7 +2,7 @@
 title: WidgetService.setWidgetRect
 description: Changes the local bounds of a widget through the native layout setters of D2R.
 published: true
-date: '2026-12-06T23:08:26.972Z'
+date: '2026-12-07T01:00:27.345Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,9 @@ dateCreated: '2026-12-06T23:08:26.972Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/widgets/result">Result</a> setWidgetRect( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/widgets">WidgetHandle</a> handle, <a class="d2rl-type" href="/en/sdk/api/types/widgets/rect">const Rect*</a> rect )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/widgets.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>API v0.4.0</span><span>D2RLPlugin/widgets.h</span></div>
+
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasWidgetServiceField(service, WidgetServiceSetWidgetRectFieldEnd)</code> is true.</p>
 
 <h2>Arguments</h2>
 
