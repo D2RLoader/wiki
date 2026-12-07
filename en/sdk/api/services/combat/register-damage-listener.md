@@ -4,7 +4,7 @@ description: >-
   Registers a listener that can change one damage type of a hit after resistance
   and absorb, before the hit total.
 published: true
-date: '2026-12-07T00:59:08.856Z'
+date: '2026-12-07T01:37:09.776Z'
 tags:
   - sdk-generated
 editor: markdown
