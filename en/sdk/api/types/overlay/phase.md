@@ -2,7 +2,7 @@
 title: Overlay::Phase
 description: Selects when D2RLoader runs a frame callback.
 published: true
-date: '2026-12-07T01:02:35.146Z'
+date: '2026-12-07T01:38:06.835Z'
 tags:
   - sdk-generated
 editor: markdown
