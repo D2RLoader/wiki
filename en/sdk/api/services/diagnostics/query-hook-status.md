@@ -4,7 +4,7 @@ description: >-
   Compares live bytes at a game RVA with the expected bytes and reports the
   status of the whole range.
 published: true
-date: '2026-12-06T23:08:02.336Z'
+date: '2026-12-07T00:59:17.009Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:02.336Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/diagnostics/result">Result</a> queryHookStatus( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/diagnostics/hook-query">const HookQuery*</a> query, <a class="d2rl-type" href="/en/sdk/api/types/diagnostics/hook-status">HookStatus*</a> status )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/diagnostics.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/diagnostics.h</span></div>
 
 <p>If the bytes match, the range is Unchanged. If they differ and a plugin patch or hook overlaps any part of the range, the range is Tracked. Otherwise it is Untracked. For a Tracked range, kind is Multiple if both a byte patch and an inline hook overlap it. ownerCount counts distinct plugin owners, and ownerPluginId is set only when there is one owner. Use enumerateModificationRanges for the exact differences.</p>
 
