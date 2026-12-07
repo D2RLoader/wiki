@@ -4,7 +4,7 @@ description: >-
   Describes how a byte range relates to the expected bytes and to D2RLoader's
   records of plugin changes.
 published: true
-date: '2026-12-07T01:00:58.436Z'
+date: '2026-12-07T01:37:43.529Z'
 tags:
   - sdk-generated
 editor: markdown
