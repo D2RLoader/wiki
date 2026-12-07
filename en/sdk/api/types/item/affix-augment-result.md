@@ -4,14 +4,14 @@ description: >-
   Holds the outcome that D2RLoader writes to the plugin's buffer for
   augmentItemAffix.
 published: true
-date: '2026-12-06T23:08:50.431Z'
+date: '2026-12-07T01:01:34.939Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:50.431Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/item.h</span></div>
 
 <p>An ordinary failure leaves both items unchanged. RollbackFailed means D2RLoader cannot guarantee this. D2RLoader then rejects further affix changes until the next game session. A result write can fail after a change commits.</p>
 
