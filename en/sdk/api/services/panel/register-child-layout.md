@@ -4,7 +4,7 @@ description: >-
   Registers a plugin layout as a child of the stock player inventory. It does
   not replace the stock layout.
 published: true
-date: '2026-12-06T23:08:18.251Z'
+date: '2026-12-07T01:00:02.221Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,9 @@ dateCreated: '2026-12-06T23:08:18.251Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/panels/result">Result</a> registerChildLayout( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/panels/child-layout-registration">const ChildLayoutRegistration*</a> registration, <a class="d2rl-type" href="/en/sdk/api/types/panels">ChildLayoutHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Load only</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/panels.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Load only</span><span>API v0.2.0</span><span>D2RLPlugin/panels.h</span></div>
 
-<p>Call from D2RLoaderLoadPlugin. If the service has already recorded a panel thread, use that thread. Use the same thread for all panel and child layout registrations of this plugin.</p>
+<p>Use the same thread for all panel and child layout registrations of this plugin. If the service has already recorded a panel thread, use that thread.</p>
 
 <p>For plugin charm-inv and local ID InventoryButton, use data/global/ui/layouts/charm-inv/InventoryButtonhd.json. The file must be strict JSON with a native widget as its root. An active mod can replace the file. With no input flag, D2RLoader loads the child for both keyboard and mouse and controller HD layouts. A controller-only child can use a layout in the controller directory. Legacy non-HD layouts are not supported.</p>
 
