@@ -4,7 +4,7 @@ description: >-
   Registers a listener that can cancel an item skill proc and receive its
   result.
 published: true
-date: '2026-12-07T00:59:09.674Z'
+date: '2026-12-07T01:37:10.020Z'
 tags:
   - sdk-generated
 editor: markdown
