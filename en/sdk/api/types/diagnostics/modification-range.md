@@ -4,7 +4,7 @@ description: >-
   Describes one entry that D2RLoader writes when it lists changed ranges or
   tracked modifications.
 published: true
-date: '2026-12-07T01:00:58.044Z'
+date: '2026-12-07T01:37:43.405Z'
 tags:
   - sdk-generated
 editor: markdown
