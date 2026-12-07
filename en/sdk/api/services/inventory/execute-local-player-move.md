@@ -4,7 +4,7 @@ description: >-
   Moves an item between the cursor and a custom page of the local player on the
   game host.
 published: true
-date: '2026-12-07T00:59:27.463Z'
+date: '2026-12-07T01:37:15.412Z'
 tags:
   - sdk-generated
 editor: markdown
