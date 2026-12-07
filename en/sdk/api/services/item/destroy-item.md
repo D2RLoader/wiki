@@ -4,7 +4,7 @@ description: >-
   Destroys a whole item associated with the player. It accepts stored items,
   cursor items, and ground items.
 published: true
-date: '2026-12-07T00:59:34.255Z'
+date: '2026-12-07T01:37:17.466Z'
 tags:
   - sdk-generated
 editor: markdown
