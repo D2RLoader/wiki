@@ -2,7 +2,7 @@
 title: ChatCommandService.registerCommand
 description: Registers a slash command for the local player's chat input.
 published: true
-date: '2026-12-06T22:23:14.595Z'
+date: '2026-12-07T00:59:06.826Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,16 +11,16 @@ dateCreated: '2026-12-06T22:23:14.595Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/chat-commands/result">Result</a> registerCommand( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <span class="d2rl-type">const char*</span> name, <a class="d2rl-type" href="/en/sdk/api/types/chat-commands/callback">Callback</a> callback, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/chat_commands.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/chat_commands.h</span></div>
 
-<p>D2RLoader copies the name and matches it without regard to ASCII case. Native commands take priority even if a plugin registers the same name. A command registered during load becomes visible only after the plugin loads successfully. The chat input suggests plugin commands as the player types. Plugin commands do not appear in /help. The callback receives the unchanged UTF-8 text after the whitespace that separates the command and its arguments. The text can be empty and is valid only until the callback returns. D2RLoader removes the registration if the plugin fails to load or unloads.</p>
+<p>D2RLoader copies the name and matches it without regard to ASCII case. A native command with the same name takes priority. A command registered during load becomes visible only after the plugin loads successfully. The chat input suggests plugin commands as the player types, but /help does not list them. The callback receives the unchanged UTF-8 text after the whitespace that separates the command and its arguments. The text can be empty and is valid only until the callback returns. D2RLoader removes the registration if the plugin fails to load or unloads.</p>
 
 <h2>Arguments</h2>
 
 <div class="d2rl-args">
 <div><span class="d2rl-n">1</span><div><a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context<br>The plugin context.</div></div>
 <div><span class="d2rl-n">2</span><div><span class="d2rl-type">const char*</span> name<br>A null-terminated name of 1 to MaxNameBytes bytes. Use ASCII letters, digits, underscores, or hyphens. Omit the slash.</div></div>
-<div><span class="d2rl-n">3</span><div><a class="d2rl-type" href="/en/sdk/api/types/chat-commands/callback">Callback</a> callback<br>A non-null function that runs on the client chat thread when the player enters the command.</div></div>
+<div><span class="d2rl-n">3</span><div><a class="d2rl-type" href="/en/sdk/api/types/chat-commands/callback">Callback</a> callback<br>A non-null function that D2RLoader calls when the player enters the command.</div></div>
 <div><span class="d2rl-n">4</span><div><span class="d2rl-type">void*</span> userData<br>A pointer that D2RLoader passes unchanged to the callback. It can be null.</div></div>
 </div>
 
