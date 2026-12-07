@@ -2,7 +2,7 @@
 title: DiagnosticsService.enumerateTrackedModifications
 description: Lists all plugin patches and inline hooks that D2RLoader currently tracks.
 published: true
-date: '2026-12-06T23:08:02.190Z'
+date: '2026-12-07T00:59:16.608Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,9 @@ dateCreated: '2026-12-06T23:08:02.190Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/diagnostics/result">Result</a> enumerateTrackedModifications( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/diagnostics/modification-range">ModificationRange*</a> entries, <span class="d2rl-type">uint32_t</span> capacity, <span class="d2rl-type">uint32_t*</span> count )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/diagnostics.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.5.0</span><span>D2RLPlugin/diagnostics.h</span></div>
+
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasDiagnosticsServiceField(service, DiagnosticsServiceEnumerateTrackedModificationsFieldEnd)</code> is true.</p>
 
 <p>Each entry is Tracked and gives the full range, kind, and owner. Entries are sorted by RVA, then by registration order for equal RVAs. D2RLoader's own patches and bytes that a DLL writes directly are not in the list. For an inline hook, callThrough is Yes if its recorded call-through address is executable, and No otherwise. Byte patches report Unknown. An executable address alone does not prove a call is safe.</p>
 
