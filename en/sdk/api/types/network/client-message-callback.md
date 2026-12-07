@@ -2,7 +2,7 @@
 title: Network::ClientMessageCallback
 description: Receives a plugin message from the host at the client end of a channel.
 published: true
-date: '2026-12-07T01:02:19.965Z'
+date: '2026-12-07T01:38:03.096Z'
 tags:
   - sdk-generated
 editor: markdown
