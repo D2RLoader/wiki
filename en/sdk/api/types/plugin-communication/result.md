@@ -2,7 +2,7 @@
 title: PluginCommunication::Result
 description: Reports the result of a PluginCommunicationService operation.
 published: true
-date: '2026-12-07T01:02:48.211Z'
+date: '2026-12-07T01:38:10.872Z'
 tags:
   - sdk-generated
 editor: markdown
