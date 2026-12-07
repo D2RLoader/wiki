@@ -2,7 +2,7 @@
 title: CombatService.registerItemEffectListener
 description: Registers a listener that can skip a game effect handler before it runs.
 published: true
-date: '2026-12-07T00:59:09.249Z'
+date: '2026-12-07T01:37:09.894Z'
 tags:
   - sdk-generated
 editor: markdown
