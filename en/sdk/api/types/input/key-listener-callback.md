@@ -2,7 +2,7 @@
 title: Input::KeyListenerCallback
 description: Receives a local keyboard event before action dispatch on the listener path.
 published: true
-date: '2026-12-07T01:01:21.809Z'
+date: '2026-12-07T01:37:48.984Z'
 tags:
   - sdk-generated
 editor: markdown
