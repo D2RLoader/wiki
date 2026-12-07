@@ -2,14 +2,14 @@
 title: ServiceId
 description: Identifies the service table that a plugin requests from D2RLoader.
 published: true
-date: '2026-12-06T23:09:15.315Z'
+date: '2026-12-07T01:02:53.216Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:15.315Z'
 ---
 
-<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/services.h</span></div>
+<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/services.h</span></div>
 
 <p>These numeric IDs are permanent parts of the ABI. D2RLoader can supply a table only if it implements that version.</p>
 
@@ -34,12 +34,12 @@ dateCreated: '2026-12-06T23:09:15.315Z'
 <tr><td><span class="d2rl-type">Http</span></td><td>16</td><td>Selects HttpService for sending and canceling HTTP requests.</td></tr>
 <tr><td><span class="d2rl-type">ItemInteraction</span></td><td>17</td><td>Selects ItemInteractionService for extending item interactions.</td></tr>
 <tr><td><span class="d2rl-type">Encounter</span></td><td>18</td><td>Selects EncounterService for extending game encounters.</td></tr>
-<tr><td><span class="d2rl-type">Mutation</span></td><td>19</td><td>Selects MutationService for staging and applying patches and hooks in a transaction. <span class="d2rl-since">Since SDK 0.3.0</span></td></tr>
-<tr><td><span class="d2rl-type">Overlay</span></td><td>20</td><td>Selects OverlayService for drawing overlays. <span class="d2rl-since">Since SDK 0.3.0</span></td></tr>
-<tr><td><span class="d2rl-type">PluginCommunication</span></td><td>21</td><td>Selects PluginCommunicationService for exchanging interfaces and messages between plugins. <span class="d2rl-since">Since SDK 0.3.0</span></td></tr>
-<tr><td><span class="d2rl-type">ChatCommand</span></td><td>22</td><td>Selects ChatCommandService for registering commands entered in chat. <span class="d2rl-since">Since SDK 0.4.0</span></td></tr>
-<tr><td><span class="d2rl-type">Combat</span></td><td>23</td><td>Selects CombatService for registering combat listeners. <span class="d2rl-since">Since SDK 0.4.0</span></td></tr>
-<tr><td><span class="d2rl-type">Stat</span></td><td>24</td><td>Selects StatService for reading and changing unit stats. <span class="d2rl-since">Since SDK 0.4.0</span></td></tr>
+<tr><td><span class="d2rl-type">Mutation</span></td><td>19</td><td>Selects MutationService for staging and applying patches and hooks in a transaction. <span class="d2rl-since">API v0.3.0</span></td></tr>
+<tr><td><span class="d2rl-type">Overlay</span></td><td>20</td><td>Selects OverlayService for drawing overlays. <span class="d2rl-since">API v0.3.0</span></td></tr>
+<tr><td><span class="d2rl-type">PluginCommunication</span></td><td>21</td><td>Selects PluginCommunicationService for exchanging interfaces and messages between plugins. <span class="d2rl-since">API v0.3.0</span></td></tr>
+<tr><td><span class="d2rl-type">ChatCommand</span></td><td>22</td><td>Selects ChatCommandService for registering commands entered in chat. <span class="d2rl-since">API v0.4.0</span></td></tr>
+<tr><td><span class="d2rl-type">Combat</span></td><td>23</td><td>Selects CombatService for registering combat listeners. <span class="d2rl-since">API v0.4.0</span></td></tr>
+<tr><td><span class="d2rl-type">Stat</span></td><td>24</td><td>Selects StatService for reading and changing unit stats. <span class="d2rl-since">API v0.4.0</span></td></tr>
 </tbody></table>
 
 <h2>Used by</h2>
