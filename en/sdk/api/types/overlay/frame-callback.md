@@ -2,7 +2,7 @@
 title: Overlay::FrameCallback
 description: Lets a plugin draw an overlay during the local client's render pass.
 published: true
-date: '2026-12-07T01:02:33.392Z'
+date: '2026-12-07T01:38:06.392Z'
 tags:
   - sdk-generated
 editor: markdown
