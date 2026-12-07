@@ -2,7 +2,7 @@
 title: ChatCommandService.registerCommand
 description: Registers a slash command for the local player's chat input.
 published: true
-date: '2026-12-07T00:59:06.826Z'
+date: '2026-12-07T01:37:09.141Z'
 tags:
   - sdk-generated
 editor: markdown
