@@ -1,17 +1,17 @@
 ---
 title: Widgets::UiAction
 description: >-
-  Describes a native UI message to broadcast. The plugin fills this structure
+  Describes a native UI message to broadcast. The plugin fills this structure,
   and D2RLoader copies its strings during the call.
 published: true
-date: '2026-12-06T23:09:21.165Z'
+date: '2026-12-07T01:03:07.798Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:21.165Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/widgets.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/widgets.h</span></div>
 
 <h2>Fields</h2>
 
