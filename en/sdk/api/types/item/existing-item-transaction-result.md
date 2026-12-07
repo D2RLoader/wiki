@@ -4,7 +4,7 @@ description: >-
   Holds the batch outcome. The plugin supplies the buffer and D2RLoader fills it
   for executeExistingItemTransaction.
 published: true
-date: '2026-12-07T01:01:39.283Z'
+date: '2026-12-07T01:37:53.430Z'
 tags:
   - sdk-generated
 editor: markdown
