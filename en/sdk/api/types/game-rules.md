@@ -4,7 +4,7 @@ description: >-
   The types of D2RLPlugin/game_rules.h: 2 structs, 1 enum, 1 callback type, 1
   handle.
 published: true
-date: '2026-12-06T23:08:42.025Z'
+date: '2026-12-07T01:01:07.246Z'
 tags:
   - sdk-generated
 editor: markdown
