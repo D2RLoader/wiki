@@ -4,7 +4,7 @@ description: >-
   The types of D2RLPlugin/lifecycle_events.h: 9 structs, 3 enums, 4 callback
   types, 1 handle.
 published: true
-date: '2026-12-07T01:01:58.568Z'
+date: '2026-12-07T01:37:58.180Z'
 tags:
   - sdk-generated
 editor: markdown
