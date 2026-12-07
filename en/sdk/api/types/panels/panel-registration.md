@@ -2,14 +2,14 @@
 title: Panels::PanelRegistration
 description: Describes a panel that the plugin registers from D2RLoaderLoadPlugin.
 published: true
-date: '2026-12-06T23:09:11.036Z'
+date: '2026-12-07T01:02:41.956Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:11.036Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/panels.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/panels.h</span></div>
 
 <p>The layout root must be a Panel or a derived panel type. Its name must be exactly &lt;plugin -id&gt;/ &lt;localId &gt;. A generic Widget root is valid in a layout resource, but D2RLoader cannot open it as a panel.</p>
 
