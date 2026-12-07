@@ -4,7 +4,7 @@ description: >-
   The types of D2RLPlugin/plugin_communication.h: 7 structs, 1 enum, 1 callback
   type, 2 handles.
 published: true
-date: '2026-12-07T01:02:45.146Z'
+date: '2026-12-07T01:38:09.927Z'
 tags:
   - sdk-generated
 editor: markdown
