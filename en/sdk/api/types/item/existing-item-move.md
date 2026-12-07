@@ -2,7 +2,7 @@
 title: Items::ExistingItemMove
 description: Describes a move that the plugin requests in an existing item transaction.
 published: true
-date: '2026-12-07T01:01:37.521Z'
+date: '2026-12-07T01:37:52.967Z'
 tags:
   - sdk-generated
 editor: markdown
