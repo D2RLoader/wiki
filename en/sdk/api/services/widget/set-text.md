@@ -2,7 +2,7 @@
 title: WidgetService.setText
 description: Changes the label of a TextBoxWidget. It does not edit an input field.
 published: true
-date: '2026-12-07T01:00:25.313Z'
+date: '2026-12-07T01:37:32.528Z'
 tags:
   - sdk-generated
 editor: markdown
