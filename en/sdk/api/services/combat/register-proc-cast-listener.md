@@ -4,7 +4,7 @@ description: >-
   Registers a listener that can cancel an item skill proc and receive its
   result.
 published: true
-date: '2026-12-06T22:23:24.547Z'
+date: '2026-12-07T00:59:09.674Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T22:23:24.547Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/combat/result">Result</a> registerProcCastListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/combat/proc-cast-listener">const ProcCastListener*</a> listener, <a class="d2rl-type" href="/en/sdk/api/types/combat">ListenerHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <p>This covers handlers 20 (on hit or attack), 21 (when struck), and 30 (on death). After a successful roll and before the cast, result is Pending. Set action to Cancel to stop the cast and the rest of the Pending callbacks. The second event reports Cast, Failed, or Cancelled. It also reaches registered listeners that missed Pending because a listener cancelled the cast. D2RLoader ignores changes in the second event.</p>
 
