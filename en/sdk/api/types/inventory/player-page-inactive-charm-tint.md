@@ -4,7 +4,7 @@ description: >-
   Selects one of D2R's native stored item tint colors for charms with inactive
   bonuses.
 published: true
-date: '2026-12-07T01:01:31.694Z'
+date: '2026-12-07T01:37:51.498Z'
 tags:
   - sdk-generated
 editor: markdown
