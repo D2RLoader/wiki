@@ -2,7 +2,7 @@
 title: Overlay::FrameCallback
 description: Lets a plugin draw an overlay during the local client's render pass.
 published: true
-date: '2026-12-06T23:09:08.244Z'
+date: '2026-12-07T01:02:33.392Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:09:08.244Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">void</span> Overlay::FrameCallback( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/overlay/frame">const Frame*</a> frame, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Called on the UI thread</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Called on the UI thread</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/overlay.h</span></div>
 
 <h2>Arguments</h2>
 
