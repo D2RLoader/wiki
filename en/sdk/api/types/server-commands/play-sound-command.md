@@ -2,7 +2,7 @@
 title: ServerCommands::PlaySoundCommand
 description: Tells the client to play a sound from a unit. The command has 8 bytes.
 published: true
-date: '2026-12-07T01:02:52.055Z'
+date: '2026-12-07T01:38:12.026Z'
 tags:
   - sdk-generated
 editor: markdown
