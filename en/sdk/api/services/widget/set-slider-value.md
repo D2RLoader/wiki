@@ -2,7 +2,7 @@
 title: WidgetService.setSliderValue
 description: Sets the value of a slider widget. The call does not send a UI message.
 published: true
-date: '2026-12-07T01:00:24.895Z'
+date: '2026-12-07T01:37:32.409Z'
 tags:
   - sdk-generated
 editor: markdown
