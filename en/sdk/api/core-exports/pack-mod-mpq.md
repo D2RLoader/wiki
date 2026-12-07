@@ -4,7 +4,7 @@ description: >-
   Packs the folder-style .mpq of a mod into one MPQ file with the name <mod
   >.packed.mpq, next to the .mpq folder.
 published: true
-date: '2026-12-07T01:03:10.435Z'
+date: '2026-12-07T01:38:18.071Z'
 tags:
   - sdk-generated
 editor: markdown
