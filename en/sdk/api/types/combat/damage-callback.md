@@ -4,7 +4,7 @@ description: >-
   Receives a damage component after resistance. Change event.damage to select
   the amount that the game uses for this type.
 published: true
-date: '2026-12-07T01:00:34.496Z'
+date: '2026-12-07T01:37:35.376Z'
 tags:
   - sdk-generated
 editor: markdown
