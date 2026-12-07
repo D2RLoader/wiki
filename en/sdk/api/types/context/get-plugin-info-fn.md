@@ -4,7 +4,7 @@ description: >-
   Supplies the plugin information before D2RLoader decides whether to load the
   plugin.
 published: true
-date: '2026-12-07T01:00:48.750Z'
+date: '2026-12-07T01:37:40.528Z'
 tags:
   - sdk-generated
 editor: markdown
