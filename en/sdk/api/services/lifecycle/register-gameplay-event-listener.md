@@ -2,7 +2,7 @@
 title: LifecycleService.registerGameplayEventListener
 description: Registers a listener for one kind of local gameplay event.
 published: true
-date: '2026-12-07T00:59:39.823Z'
+date: '2026-12-07T01:37:19.136Z'
 tags:
   - sdk-generated
 editor: markdown
