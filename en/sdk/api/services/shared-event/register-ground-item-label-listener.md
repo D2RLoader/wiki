@@ -2,7 +2,7 @@
 title: SharedEventService.registerGroundItemLabelListener
 description: Registers a listener that edits the name or color on a ground item label.
 published: true
-date: '2026-12-07T01:00:10.156Z'
+date: '2026-12-07T01:37:27.958Z'
 tags:
   - sdk-generated
 editor: markdown
