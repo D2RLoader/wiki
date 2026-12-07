@@ -2,7 +2,7 @@
 title: HasActiveMod
 description: Tells if the game runs with a mod.
 published: true
-date: '2026-12-07T01:03:08.486Z'
+date: '2026-12-07T01:38:17.092Z'
 tags:
   - sdk-generated
 editor: markdown
