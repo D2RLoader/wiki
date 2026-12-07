@@ -2,7 +2,7 @@
 title: ItemInteractions::Modifier
 description: Gives the game bits for the modifier keys reported with an item activation.
 published: true
-date: '2026-12-07T01:01:54.880Z'
+date: '2026-12-07T01:37:57.505Z'
 tags:
   - sdk-generated
 editor: markdown
