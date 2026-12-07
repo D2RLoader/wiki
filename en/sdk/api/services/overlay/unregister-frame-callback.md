@@ -4,7 +4,7 @@ description: >-
   Removes a frame callback. This call waits for a running callback to finish
   unless the callback removes itself.
 published: true
-date: '2026-12-07T00:59:59.548Z'
+date: '2026-12-07T01:37:24.889Z'
 tags:
   - sdk-generated
 editor: markdown
