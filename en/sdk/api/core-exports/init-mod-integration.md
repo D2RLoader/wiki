@@ -4,7 +4,7 @@ description: >-
   Adds the d2rloader folder and its files to a mod. The console command "d2rl
   init" does the same.
 published: true
-date: '2026-12-07T01:03:09.789Z'
+date: '2026-12-07T01:38:17.755Z'
 tags:
   - sdk-generated
 editor: markdown
