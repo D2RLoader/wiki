@@ -4,14 +4,14 @@ description: >-
   Describes a widget layout that the plugin registers during load. D2RLoader
   adds it as a child of the selected stock panel.
 published: true
-date: '2026-12-06T23:09:10.187Z'
+date: '2026-12-07T01:02:39.432Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:10.187Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/panels.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/panels.h</span></div>
 
 <h2>Fields</h2>
 
