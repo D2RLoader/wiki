@@ -2,7 +2,7 @@
 title: SharedEventService.registerItemTooltipEditListener
 description: Registers a listener that edits existing item tooltip text.
 published: true
-date: '2026-12-06T23:08:21.061Z'
+date: '2026-12-07T01:00:10.567Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,13 +11,15 @@ dateCreated: '2026-12-06T23:08:21.061Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/shared-events/result">Result</a> registerItemTooltipEditListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/shared-events/item-tooltip-edit-listener">const ItemTooltipEditListener*</a> listener, <a class="d2rl-type" href="/en/sdk/api/types/shared-events">ListenerHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/shared_events.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>API v0.5.0</span><span>D2RLPlugin/shared_events.h</span></div>
 
-<p>Check HasSharedEventServiceField with SharedEventServiceItemTooltipEditFieldEnd before calling. The callback runs on the UI thread for the displayed item and the item in its equipped comparison. The item handle belongs to the receiving plugin. The edit does not change the item or an SDK tooltip preview.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasSharedEventServiceField(service, SharedEventServiceItemTooltipEditFieldEnd)</code> is true.</p>
+
+<p>The callback runs on the UI thread for the displayed item and the item in its equipped comparison. The item handle belongs to the receiving plugin. The edit does not change the item or an SDK tooltip preview.</p>
 
 <p>Stat gives the stat ID, full parameter, and actual stored value. Defense uses display units. If hasBounds is 1, minimum and maximum give verified bounds for Stat or Defense, even if the tooltip hides ranges. The bounds can be equal. Crafted items and items with socketed jewels do not have verified bounds. WeaponDamage gives the displayed endpoints in value and secondValue. For a single damage value they are equal.</p>
 
-<p>Body gives the complete item text after typed edits and text additions. Use it to edit grouped lines. Body excludes the action footer. The callback uses native text order, which D2R displays from bottom to top.</p>
+<p>Body gives the complete item text after typed edits and text additions, without the action footer. Use it to edit grouped lines. The callback uses native text order, which D2R displays from bottom to top.</p>
 
 <p>Write null-terminated UTF-8 to replacement. Set replacementLength to the byte count before the final null byte. replacementCapacity includes that byte. Leave replacementLength at zero to keep the text. The text and replacement pointers are valid only during the callback.</p>
 
