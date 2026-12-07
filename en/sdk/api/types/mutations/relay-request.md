@@ -4,14 +4,14 @@ description: >-
   Describes an image relay that jumps to an executable address. The plugin fills
   this structure for stageRelay.
 published: true
-date: '2026-12-06T23:09:01.495Z'
+date: '2026-12-07T01:02:11.998Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:01.495Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/mutations.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.5.0</span><span>D2RLPlugin/mutations.h</span></div>
 
 <p>A relay occupies a 16-byte slot in D2R.exe. Only relay operations can write inside the relay section. Each plugin load can use up to 256 slots. Cancel frees slots that D2RLoader has not started writing. Once a write starts, D2RLoader never reuses that slot in the same process, even after rollback or unload. It counts toward the limit until the plugin loads again.</p>
 
