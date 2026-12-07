@@ -4,7 +4,7 @@ description: >-
   Chooses which carried pages grant charm bonuses. This does not affect which
   items can enter the custom page.
 published: true
-date: '2026-12-07T00:59:26.666Z'
+date: '2026-12-07T01:37:15.177Z'
 tags:
   - sdk-generated
 editor: markdown
