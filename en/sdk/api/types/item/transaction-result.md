@@ -4,7 +4,7 @@ description: >-
   Holds the output count of an exchange. The plugin supplies the buffer and
   D2RLoader fills it for executeTransaction.
 published: true
-date: '2026-12-07T01:01:50.970Z'
+date: '2026-12-07T01:37:56.421Z'
 tags:
   - sdk-generated
 editor: markdown
