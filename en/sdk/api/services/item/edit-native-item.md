@@ -4,7 +4,7 @@ description: >-
   Gives a synchronous callback a native pointer to an existing item on the game
   thread.
 published: true
-date: '2026-12-06T23:08:09.153Z'
+date: '2026-12-07T00:59:35.045Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:09.153Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/item/result">Result</a> editNativeItem( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/handles">ItemHandle</a> item, <a class="d2rl-type" href="/en/sdk/api/types/item/native-item-edit-callback">NativeItemEditCallback</a> callback, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/item.h</span></div>
 
 <p>The plugin must declare PluginFlags::NativeHooks. The pointer expires when the callback returns. D2RLoader does not validate or publish the changes that the callback makes.</p>
 
