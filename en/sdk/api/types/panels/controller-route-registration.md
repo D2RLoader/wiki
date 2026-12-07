@@ -2,7 +2,7 @@
 title: Panels::ControllerRouteRegistration
 description: Describes a controller UI switcher tab that the plugin registers during load.
 published: true
-date: '2026-12-07T01:02:40.686Z'
+date: '2026-12-07T01:38:08.537Z'
 tags:
   - sdk-generated
 editor: markdown
