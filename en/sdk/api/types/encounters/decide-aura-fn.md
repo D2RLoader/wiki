@@ -2,10 +2,9 @@
 title: Encounters::DecideAuraFn
 description: >-
   Chooses auras when the host applies Aura Enchanted. Use only the request to
-  choose auras for a repeatable result. D2RLoader does not check the calling
-  thread when it selects auras.
+  choose auras for a repeatable result.
 published: true
-date: '2026-12-06T23:08:40.389Z'
+date: '2026-12-07T01:01:02.122Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -14,7 +13,7 @@ dateCreated: '2026-12-06T23:08:40.389Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/encounters/result">Result</a> Encounters::DecideAuraFn( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/encounters/aura-request">const AuraRequest*</a> request, <a class="d2rl-type" href="/en/sdk/api/types/encounters/aura-decision">AuraDecision*</a> decision, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/encounters.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/encounters.h</span></div>
 
 <h2>Arguments</h2>
 
