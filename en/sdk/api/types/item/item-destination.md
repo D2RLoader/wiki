@@ -4,7 +4,7 @@ description: >-
   Describes where to place an item. The plugin fills it for item creation or a
   move.
 published: true
-date: '2026-12-07T01:01:42.524Z'
+date: '2026-12-07T01:37:54.219Z'
 tags:
   - sdk-generated
 editor: markdown
