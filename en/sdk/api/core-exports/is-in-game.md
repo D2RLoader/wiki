@@ -2,7 +2,7 @@
 title: IsInGame
 description: Tells if the local game client is in a game.
 published: true
-date: '2026-12-07T01:03:10.649Z'
+date: '2026-12-07T01:38:18.179Z'
 tags:
   - sdk-generated
 editor: markdown
