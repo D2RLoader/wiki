@@ -4,7 +4,7 @@ description: >-
   Opens a registered panel. If the panel has a player page binding, D2RLoader
   applies it when the panel opens.
 published: true
-date: '2026-12-07T01:00:01.786Z'
+date: '2026-12-07T01:37:25.496Z'
 tags:
   - sdk-generated
 editor: markdown
