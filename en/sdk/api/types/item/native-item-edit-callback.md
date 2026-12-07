@@ -4,7 +4,7 @@ description: >-
   Gives the plugin temporary access to the game's server item unit during
   editNativeItem.
 published: true
-date: '2026-12-07T01:01:46.128Z'
+date: '2026-12-07T01:37:55.141Z'
 tags:
   - sdk-generated
 editor: markdown
