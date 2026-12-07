@@ -5,14 +5,14 @@ description: >-
   resistance step, including any absorb that the step applies, and before the
   game adds the components to the total damage.
 published: true
-date: '2026-12-06T23:08:29.717Z'
+date: '2026-12-07T01:00:34.879Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:29.717Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <p>Only types with positive damage before resistance send an event. A listener can still see a hit on an immune target. Amounts use the game's 8.8 fixed-point format. A value of 256 is one hit point.</p>
 
