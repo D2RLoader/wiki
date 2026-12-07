@@ -2,7 +2,7 @@
 title: InventoryService.isItemTypeCodeKnown
 description: Tests whether the active RotW ItemTypes table contains an item type code.
 published: true
-date: '2026-12-07T00:59:30.602Z'
+date: '2026-12-07T01:37:16.388Z'
 tags:
   - sdk-generated
 editor: markdown
