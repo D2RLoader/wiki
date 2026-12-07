@@ -5,7 +5,7 @@ description: >-
   this value in ControllerRouteRegistration. Routes do not change the stock tab
   order. Pause stays the last stock tab in the stock layout.
 published: true
-date: '2026-12-07T01:02:40.301Z'
+date: '2026-12-07T01:38:08.381Z'
 tags:
   - sdk-generated
 editor: markdown
