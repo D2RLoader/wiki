@@ -4,7 +4,7 @@ description: >-
   Lets a plugin choose the destination town during arrival processing on the
   game server thread.
 published: true
-date: '2026-12-07T01:01:08.670Z'
+date: '2026-12-07T01:37:46.229Z'
 tags:
   - sdk-generated
 editor: markdown
