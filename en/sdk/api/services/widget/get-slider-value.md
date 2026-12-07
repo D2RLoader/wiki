@@ -2,7 +2,7 @@
 title: WidgetService.getSliderValue
 description: Reads the value of a slider widget.
 published: true
-date: '2026-12-07T01:00:20.281Z'
+date: '2026-12-07T01:37:31.107Z'
 tags:
   - sdk-generated
 editor: markdown
