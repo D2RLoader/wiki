@@ -4,7 +4,7 @@ description: >-
   Describes one exact stat total that the plugin requests across the preview
   item's magic stat lists.
 published: true
-date: '2026-12-07T01:01:44.833Z'
+date: '2026-12-07T01:37:54.805Z'
 tags:
   - sdk-generated
 editor: markdown
