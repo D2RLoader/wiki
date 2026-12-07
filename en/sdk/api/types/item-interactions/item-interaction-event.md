@@ -4,14 +4,14 @@ description: >-
   Describes an existing item activation. D2RLoader fills this structure before
   normal handling of the activation.
 published: true
-date: '2026-12-06T23:08:56.452Z'
+date: '2026-12-07T01:01:53.638Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:56.452Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item_interactions.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/item_interactions.h</span></div>
 
 <p>Events cover supported inventory, Cube, personal stash, custom page, shared stash, and belt controls. D2RLoader sends shared stash and belt events only to listeners that request them. Vendor, trade, corpse, ground, equipment, and cursor interactions do not produce these events.</p>
 
