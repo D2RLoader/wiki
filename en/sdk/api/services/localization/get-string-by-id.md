@@ -2,7 +2,7 @@
 title: LocalizationService.getStringById
 description: Copies the active UTF-8 text for an original game string ID.
 published: true
-date: '2026-12-06T23:08:11.795Z'
+date: '2026-12-07T00:59:42.609Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,9 @@ dateCreated: '2026-12-06T23:08:11.795Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/localization/result">Result</a> getStringById( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <span class="d2rl-type">uint32_t</span> stringId, <span class="d2rl-type">char*</span> output, <span class="d2rl-type">uint32_t</span> outputSize, <span class="d2rl-type">uint32_t*</span> requiredSize )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/localization.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/localization.h</span></div>
 
-<p>Package JSON defines strings by key. Custom id fields do not create numeric IDs. Pass a null or small output buffer and a non-null requiredSize to get the required byte count.</p>
+<p>Package JSON defines strings by key, and custom id fields do not create numeric IDs. Pass a null or small output buffer and a non-null requiredSize to get the required byte count.</p>
 
 <h2>Arguments</h2>
 
