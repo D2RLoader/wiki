@@ -4,7 +4,7 @@ description: >-
   Describes a call to an item or skill effect handler before it runs. D2RLoader
   fills the event. The listener can change action to skip the handler.
 published: true
-date: '2026-12-07T01:00:36.822Z'
+date: '2026-12-07T01:37:36.126Z'
 tags:
   - sdk-generated
 editor: markdown
