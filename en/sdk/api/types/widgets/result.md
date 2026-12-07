@@ -4,14 +4,14 @@ description: >-
   Reports the outcome of a WidgetService call. D2RLoader returns one of these
   values.
 published: true
-date: '2026-12-06T23:09:20.649Z'
+date: '2026-12-07T01:03:06.657Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:20.649Z'
 ---
 
-<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/widgets.h</span></div>
+<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/widgets.h</span></div>
 
 <h2>Values</h2>
 
@@ -26,7 +26,7 @@ dateCreated: '2026-12-06T23:09:20.649Z'
 <tr><td><span class="d2rl-type">OwnerMismatch</span></td><td>7</td><td>The handle belongs to a different plugin instance.</td></tr>
 <tr><td><span class="d2rl-type">StaleHandle</span></td><td>8</td><td>The handle no longer has a table entry, or its path does not currently resolve to a widget.</td></tr>
 <tr><td><span class="d2rl-type">CallbackFault</span></td><td>9</td><td>D2RLoader caught a fault during the call, for example while reading or writing plugin memory.</td></tr>
-<tr><td><span class="d2rl-type">BufferTooSmall</span></td><td>10</td><td>The text output buffer is null or too small. The required byte count includes the trailing null byte. <span class="d2rl-since">Since SDK 0.3.0</span></td></tr>
+<tr><td><span class="d2rl-type">BufferTooSmall</span></td><td>10</td><td>The text output buffer is null or too small. The required byte count includes the trailing null byte. <span class="d2rl-since">API v0.3.0</span></td></tr>
 </tbody></table>
 
 <h2>Used by</h2>
