@@ -4,7 +4,7 @@ description: >-
   Removes a child layout registration from future layout loads. Widgets already
   loaded stay until D2R reloads the stock panel or restarts.
 published: true
-date: '2026-12-06T23:08:18.811Z'
+date: '2026-12-07T01:00:04.004Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:18.811Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/panels/result">Result</a> unregisterChildLayout( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/panels">ChildLayoutHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/panels.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/panels.h</span></div>
 
 <p>While the registration is staged, call from the thread that registered it. After that, use the thread D2RLoader recorded when it first made panel registrations active.</p>
 
