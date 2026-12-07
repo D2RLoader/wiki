@@ -4,7 +4,7 @@ description: >-
   Reads a panel's registration and presentation states. It does not expose a
   native widget pointer.
 published: true
-date: '2026-12-06T23:08:17.983Z'
+date: '2026-12-07T01:00:01.343Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:17.983Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/panels/result">Result</a> getPanelInfo( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/panels">RegistrationHandle</a> handle, <a class="d2rl-type" href="/en/sdk/api/types/panels/panel-info">PanelInfo*</a> info )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/panels.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/panels.h</span></div>
 
 <p>While the registration is staged, call from the thread that registered it. After that, use the thread D2RLoader recorded when it first made panel registrations active. A staged panel or a missing widget reports Closed. A widget that is visible without being active, or active without being visible, reports Unknown.</p>
 
