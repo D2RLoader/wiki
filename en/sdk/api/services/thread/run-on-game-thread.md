@@ -2,7 +2,7 @@
 title: ThreadService.runOnGameThread
 description: Queues a callback for a later update of the current game on the host.
 published: true
-date: '2026-12-07T01:00:16.244Z'
+date: '2026-12-07T01:37:29.834Z'
 tags:
   - sdk-generated
 editor: markdown
