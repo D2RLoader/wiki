@@ -4,7 +4,7 @@ description: >-
   Identifies the kind of unit in a unit identity. The unit values match D2R's
   native unit types.
 published: true
-date: '2026-12-07T01:02:07.013Z'
+date: '2026-12-07T01:37:59.979Z'
 tags:
   - sdk-generated
 editor: markdown
