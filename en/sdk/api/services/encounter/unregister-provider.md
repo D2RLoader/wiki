@@ -2,7 +2,7 @@
 title: EncounterService.unregisterProvider
 description: Removes the encounter provider that the plugin registered.
 published: true
-date: '2026-12-07T00:59:18.607Z'
+date: '2026-12-07T01:37:12.772Z'
 tags:
   - sdk-generated
 editor: markdown
