@@ -4,7 +4,7 @@ description: >-
   The 8 functions of LifecycleService, declared in
   D2RLPlugin/lifecycle_events.h.
 published: true
-date: '2026-12-07T00:59:38.642Z'
+date: '2026-12-07T01:37:18.791Z'
 tags:
   - sdk-generated
 editor: markdown
