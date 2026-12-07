@@ -4,7 +4,7 @@ description: >-
   Identifies which part of skill cost handling raised the event. D2RLoader sets
   this value.
 published: true
-date: '2026-12-07T01:00:43.128Z'
+date: '2026-12-07T01:37:38.844Z'
 tags:
   - sdk-generated
 editor: markdown
