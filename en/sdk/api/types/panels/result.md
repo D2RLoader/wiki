@@ -4,7 +4,7 @@ description: >-
   Reports the outcome of a PanelService call. D2RLoader returns one of these
   values.
 published: true
-date: '2026-12-07T01:02:43.550Z'
+date: '2026-12-07T01:38:09.404Z'
 tags:
   - sdk-generated
 editor: markdown
