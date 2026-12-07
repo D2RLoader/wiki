@@ -4,14 +4,14 @@ description: >-
   Describes a file to register from memory. The plugin fills this structure
   before calling registerResource.
 published: true
-date: '2026-12-06T23:09:14.174Z'
+date: '2026-12-07T01:02:50.120Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:14.174Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/resources.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/resources.h</span></div>
 
 <p>D2RLoader copies the path and file contents before registerResource returns. The plugin can then release both buffers.</p>
 
