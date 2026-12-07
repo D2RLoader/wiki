@@ -4,7 +4,7 @@ description: >-
   Describes a near relative call or jump. The plugin fills this structure for
   stageRel32Patch.
 published: true
-date: '2026-12-07T01:02:11.491Z'
+date: '2026-12-07T01:38:01.034Z'
 tags:
   - sdk-generated
 editor: markdown
