@@ -2,7 +2,7 @@
 title: Items::Placement
 description: Selects how D2RLoader chooses a position in an ItemDestination.
 published: true
-date: '2026-12-07T01:01:46.557Z'
+date: '2026-12-07T01:37:55.255Z'
 tags:
   - sdk-generated
 editor: markdown
