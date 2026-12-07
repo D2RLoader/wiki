@@ -4,7 +4,7 @@ description: >-
   Identifies the damage component that D2RLoader selected from the hit. These
   values are not game element IDs.
 published: true
-date: '2026-12-07T01:00:35.672Z'
+date: '2026-12-07T01:37:35.713Z'
 tags:
   - sdk-generated
 editor: markdown
