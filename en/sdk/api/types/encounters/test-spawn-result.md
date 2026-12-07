@@ -5,7 +5,7 @@ description: >-
   calling runTestSpawn. D2RLoader writes this structure on Success. It can also
   write it on SpawnFailed when no monster spawns.
 published: true
-date: '2026-12-07T01:01:06.780Z'
+date: '2026-12-07T01:37:45.757Z'
 tags:
   - sdk-generated
 editor: markdown
