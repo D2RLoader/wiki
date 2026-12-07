@@ -2,7 +2,7 @@
 title: OverlayService.drawText
 description: Draws UTF-8 text on the overlay.
 published: true
-date: '2026-12-07T00:59:57.087Z'
+date: '2026-12-07T01:37:24.141Z'
 tags:
   - sdk-generated
 editor: markdown
