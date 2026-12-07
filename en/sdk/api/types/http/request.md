@@ -4,14 +4,14 @@ description: >-
   Describes an asynchronous HTTP request. The plugin fills this structure before
   calling send.
 published: true
-date: '2026-12-06T23:08:43.723Z'
+date: '2026-12-07T01:01:13.410Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:43.723Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/http.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/http.h</span></div>
 
 <p>D2RLoader copies the URL, headers, and body before send returns. Set reserved to zero.</p>
 
