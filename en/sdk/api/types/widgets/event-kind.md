@@ -4,7 +4,7 @@ description: >-
   Selects which native widget event message the plugin configures with
   setWidgetEventMessage.
 published: true
-date: '2026-12-07T01:03:05.870Z'
+date: '2026-12-07T01:38:16.192Z'
 tags:
   - sdk-generated
 editor: markdown
