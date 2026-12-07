@@ -2,7 +2,7 @@
 title: PluginCommunicationService.unsubscribeEvent
 description: Removes a subscription created by subscribeEvent.
 published: true
-date: '2026-12-06T23:08:20.053Z'
+date: '2026-12-07T01:00:07.684Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:08:20.053Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/plugin-communication/result">Result</a> unsubscribeEvent( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/plugin-communication">SubscriptionHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
 
 <p>The call can wait for callbacks for this subscription on other threads. The call also accepts faulted or closing plugins.</p>
 
