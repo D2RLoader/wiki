@@ -4,7 +4,7 @@ description: >-
   Prepares the environment manifest of a dedicated server that does not use the
   host UI of D2RLoader.
 published: true
-date: '2026-12-07T01:03:11.085Z'
+date: '2026-12-07T01:38:18.394Z'
 tags:
   - sdk-generated
 editor: markdown
