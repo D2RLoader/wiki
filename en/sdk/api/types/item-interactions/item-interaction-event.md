@@ -4,7 +4,7 @@ description: >-
   Describes an existing item activation. D2RLoader fills this structure before
   normal handling of the activation.
 published: true
-date: '2026-12-07T01:01:53.638Z'
+date: '2026-12-07T01:37:57.276Z'
 tags:
   - sdk-generated
 editor: markdown
