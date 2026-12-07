@@ -4,7 +4,7 @@ description: >-
   Identifies an item's location as classified by D2RLoader or selects a
   destination for an item.
 published: true
-date: '2026-12-07T01:01:41.085Z'
+date: '2026-12-07T01:37:53.874Z'
 tags:
   - sdk-generated
 editor: markdown
