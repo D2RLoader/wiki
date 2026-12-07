@@ -4,7 +4,7 @@ description: >-
   The types of D2RLPlugin/overlay.h: 13 structs, 2 enums, 1 callback type, 2
   handles.
 published: true
-date: '2026-12-06T23:09:07.343Z'
+date: '2026-12-07T01:02:30.746Z'
 tags:
   - sdk-generated
 editor: markdown
