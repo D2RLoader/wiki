@@ -4,14 +4,14 @@ description: >-
   Selects which events a callback receives. The subscribing plugin fills this
   request.
 published: true
-date: '2026-12-06T23:09:12.813Z'
+date: '2026-12-07T01:02:46.679Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:12.813Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
 
 <p>A plugin can subscribe before the publisher loads. The callback runs on the thread that calls publishEvent.</p>
 
