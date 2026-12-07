@@ -4,7 +4,7 @@ description: >-
   Receives a Crushing Blow before it removes life. Change event.damage to select
   the amount of life to remove.
 published: true
-date: '2026-12-07T01:00:33.324Z'
+date: '2026-12-07T01:37:35.001Z'
 tags:
   - sdk-generated
 editor: markdown
