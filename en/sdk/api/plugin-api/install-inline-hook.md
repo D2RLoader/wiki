@@ -4,7 +4,7 @@ description: >-
   Installs an inline hook in the loaded D2R.exe image after checking the current
   bytes.
 published: true
-date: '2026-12-07T00:59:00.787Z'
+date: '2026-12-07T01:37:07.163Z'
 tags:
   - sdk-generated
 editor: markdown
