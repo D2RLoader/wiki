@@ -4,14 +4,14 @@ description: >-
   Describes a private plugin channel. The plugin fills this structure before
   calling registerChannel.
 published: true
-date: '2026-12-06T23:09:02.202Z'
+date: '2026-12-07T01:02:14.279Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:02.202Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/network.h</span></div>
 
 <p>Set reserved and reserved2 to zero. Supply at least one of hostMessage and clientMessage.</p>
 
