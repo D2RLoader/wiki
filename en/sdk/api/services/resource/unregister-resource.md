@@ -4,7 +4,7 @@ description: >-
   Removes a resource that the calling plugin registered. The handle is no longer
   valid after removal.
 published: true
-date: '2026-12-07T01:00:09.336Z'
+date: '2026-12-07T01:37:27.714Z'
 tags:
   - sdk-generated
 editor: markdown
