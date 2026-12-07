@@ -4,7 +4,7 @@ description: >-
   Consumes items or part of a stack and creates new items for the same player in
   one exchange.
 published: true
-date: '2026-12-06T23:08:09.440Z'
+date: '2026-12-07T00:59:35.886Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:09.440Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/item/result">Result</a> executeTransaction( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/item/transaction">const Transaction*</a> transaction, <a class="d2rl-type" href="/en/sdk/api/types/item/transaction-result">TransactionResult*</a> result )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/item.h</span></div>
 
 <p>A non-stackable item has a logical quantity of one. Whole inputs must be stored or on the cursor. RejectIfNotEmpty protects socket contents when the whole item is consumed. DestroyContents deletes them. Outputs use the same destinations as createItem. The output buffer must hold every requested handle. If staging fails, D2RLoader removes staged outputs and tries to restore detached inputs. D2RLoader writes the output handles only after the exchange commits.</p>
 
