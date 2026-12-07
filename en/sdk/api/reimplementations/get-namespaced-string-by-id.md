@@ -4,7 +4,7 @@ description: >-
   Returns the text of a string number in the current language, or the
   missing-string text of the game.
 published: true
-date: '2026-12-07T01:03:13.957Z'
+date: '2026-12-07T01:38:19.841Z'
 tags:
   - sdk-generated
 editor: markdown
