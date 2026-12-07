@@ -4,14 +4,14 @@ description: >-
   Describes a custom table and its row layout. The plugin fills this structure
   before calling registerTable.
 published: true
-date: '2026-12-06T23:08:37.117Z'
+date: '2026-12-07T01:00:52.898Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:37.117Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/custom_tables.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/custom_tables.h</span></div>
 
 <p>D2RLoader copies the name, columns, and each column name before registerTable returns. Put Rotw resources under data/global/excel/ and Base resources under data/global/excel/base/.</p>
 
@@ -27,7 +27,7 @@ dateCreated: '2026-12-06T23:08:37.117Z'
 <tr><td><span class="d2rl-name">rowSize</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The size in bytes of each compiled row. Use 1 byte to 1 MiB.</td></tr>
 <tr><td><span class="d2rl-name">columns</span></td><td><a class="d2rl-type" href="/en/sdk/api/types/custom-tables/column-definition">const ColumnDefinition*</a></td><td>The array of non-overlapping column definitions. This pointer cannot be null.</td></tr>
 <tr><td><span class="d2rl-name">columnCount</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The number of definitions in columns. Use 1 to 349 columns.</td></tr>
-<tr><td><span class="d2rl-name">columnStride</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The distance in bytes between consecutive definitions. Set this to ColumnDefinitionSize for a version 1 array. The limit is 4,096 bytes. This stride lets later SDK versions append fields without changing how version 1 arrays are read.</td></tr>
+<tr><td><span class="d2rl-name">columnStride</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The distance in bytes between consecutive definitions. Set this to ColumnDefinitionSize for a version 1 array. The limit is 4,096 bytes. With this stride, a later SDK version can add fields and still read version 1 arrays.</td></tr>
 </tbody></table>
 
 <h2>Used by</h2>
