@@ -2,14 +2,14 @@
 title: CustomTables::Result
 description: Reports the outcome of a CustomTableService call.
 published: true
-date: '2026-12-06T23:08:36.671Z'
+date: '2026-12-07T01:00:51.707Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:36.671Z'
 ---
 
-<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/custom_tables.h</span></div>
+<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/custom_tables.h</span></div>
 
 <h2>Values</h2>
 
