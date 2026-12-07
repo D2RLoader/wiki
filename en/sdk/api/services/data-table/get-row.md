@@ -2,7 +2,7 @@
 title: DataTableService.getRow
 description: Gets a read-only view of one compiled row by its position in the table.
 published: true
-date: '2026-12-06T23:08:01.523Z'
+date: '2026-12-07T00:59:14.834Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,9 @@ dateCreated: '2026-12-06T23:08:01.523Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/data-tables/result">Result</a> getRow( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/data-tables/bank">Bank</a> bank, <a class="d2rl-type" href="/en/sdk/api/types/data-tables/table-id">TableId</a> tableId, <span class="d2rl-type">uint32_t</span> rowIndex, <a class="d2rl-type" href="/en/sdk/api/types/data-tables/row-view">RowView*</a> view )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Owning thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/data_tables.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Owning thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/data_tables.h</span></div>
 
-<p>Call on the thread that loaded the tables, for example in a DataTablesLoadedEvent callback. Check rowSize against the layout of the running game before you cast row. Do not save, change, or free the row pointer. It expires when the next table load starts.</p>
+<p>Check rowSize against the layout of the running game before you cast row. Call it on the thread that loaded the tables, for example in a DataTablesLoadedEvent callback. Do not save, change, or free the row pointer. It expires when the next table load starts.</p>
 
 <h2>Arguments</h2>
 
