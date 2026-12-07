@@ -4,7 +4,7 @@ description: >-
   Describes a Herald spawn. D2RLoader fills it for decideHerald. The request
   pointer is valid only during the callback.
 published: true
-date: '2026-12-07T01:01:03.947Z'
+date: '2026-12-07T01:37:45.054Z'
 tags:
   - sdk-generated
 editor: markdown
