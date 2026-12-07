@@ -4,7 +4,7 @@ description: >-
   Defines a rule for the effective value of one stat. The plugin fills this
   structure before registerStatRule.
 published: true
-date: '2026-12-07T01:03:02.836Z'
+date: '2026-12-07T01:38:15.275Z'
 tags:
   - sdk-generated
 editor: markdown
