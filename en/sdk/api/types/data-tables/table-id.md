@@ -4,14 +4,14 @@ description: >-
   Identifies a compiled table in the DataTableService catalog. The plugin
   supplies the ID for each query.
 published: true
-date: '2026-12-06T23:08:38.041Z'
+date: '2026-12-07T01:00:55.290Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:38.041Z'
 ---
 
-<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/data_tables.h</span></div>
+<div class="d2rl-tags"><span>Enum</span><span><span class="d2rl-type">uint32_t</span></span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/data_tables.h</span></div>
 
 <p>These SDK IDs keep the same values across releases. New releases can add IDs.</p>
 
@@ -94,7 +94,7 @@ dateCreated: '2026-12-06T23:08:38.041Z'
 <tr><td><span class="d2rl-type">Shrines</span></td><td>73</td><td>Shrine definitions from Shrines.</td></tr>
 <tr><td><span class="d2rl-type">Composit</span></td><td>74</td><td>Names of animation components from Composit.</td></tr>
 <tr><td><span class="d2rl-type">ArmType</span></td><td>75</td><td>Names of arm types from ArmType.</td></tr>
-<tr><td><span class="d2rl-type">TreasureClasses</span></td><td>76</td><td>Compiled runtime treasure classes from TreasureClassEx, with dynamic item lists. findRowById uses the row index. <span class="d2rl-since">Since SDK 0.3.0</span></td></tr>
+<tr><td><span class="d2rl-type">TreasureClasses</span></td><td>76</td><td>Compiled runtime treasure classes from TreasureClassEx, with dynamic item lists. findRowById uses the row index. <span class="d2rl-since">API v0.3.0</span></td></tr>
 </tbody></table>
 
 <h2>Used by</h2>
