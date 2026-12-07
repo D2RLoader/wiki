@@ -4,7 +4,7 @@ description: >-
   Describes the plugin's request to add one eligible prefix or suffix to an
   existing Magic or Rare item.
 published: true
-date: '2026-12-07T01:01:34.497Z'
+date: '2026-12-07T01:37:52.183Z'
 tags:
   - sdk-generated
 editor: markdown
