@@ -4,7 +4,7 @@ description: >-
   Reports the result of registering or removing a chat command or posting local
   chat text.
 published: true
-date: '2026-12-07T01:00:29.420Z'
+date: '2026-12-07T01:37:33.742Z'
 tags:
   - sdk-generated
 editor: markdown
