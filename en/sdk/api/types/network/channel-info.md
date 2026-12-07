@@ -4,7 +4,7 @@ description: >-
   Holds a channel snapshot. The plugin supplies the buffer size and D2RLoader
   fills the buffer in getChannelInfo.
 published: true
-date: '2026-12-07T01:02:13.801Z'
+date: '2026-12-07T01:38:01.507Z'
 tags:
   - sdk-generated
 editor: markdown
