@@ -2,7 +2,7 @@
 title: Mutations::InlineHookRequest
 description: Describes an inline hook. The plugin fills this structure for stageInlineHook.
 published: true
-date: '2026-12-07T01:02:10.964Z'
+date: '2026-12-07T01:38:00.916Z'
 tags:
   - sdk-generated
 editor: markdown
