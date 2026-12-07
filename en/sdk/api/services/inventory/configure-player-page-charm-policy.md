@@ -4,7 +4,7 @@ description: >-
   Chooses which carried pages grant charm bonuses. This does not affect which
   items can enter the custom page.
 published: true
-date: '2026-12-06T23:08:06.045Z'
+date: '2026-12-07T00:59:26.666Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:06.045Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/inventory/result">Result</a> configurePlayerPageCharmPolicy( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/inventory/player-page-charm-policy-configuration">const PlayerPageCharmPolicyConfiguration*</a> configuration )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Load only</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Load only</span><span>API v0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
 
 <p>Configure the policy while the page is staged during plugin load. StockInventoryOnly is the default. PlayerPageOnly and StockInventoryAndPlayerPage can require a base item in the main inventory grid. The page stays inactive if activation would cause a carry-one conflict. This does not change page access or remove stored items.</p>
 
