@@ -4,7 +4,7 @@ description: >-
   Receives a proposed timed state before D2RLoader applies it. Change its value,
   duration, or action, or change the level of an ordinary state.
 published: true
-date: '2026-12-07T01:00:43.940Z'
+date: '2026-12-07T01:37:39.081Z'
 tags:
   - sdk-generated
 editor: markdown
