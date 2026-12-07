@@ -4,7 +4,7 @@ description: >-
   Selects what to do with a tooltip addition if D2RLoader cannot find the named
   anchor line.
 published: true
-date: '2026-12-07T01:02:58.614Z'
+date: '2026-12-07T01:38:14.025Z'
 tags:
   - sdk-generated
 editor: markdown
