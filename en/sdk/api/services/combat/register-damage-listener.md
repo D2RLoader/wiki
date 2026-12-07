@@ -4,7 +4,7 @@ description: >-
   Registers a listener that can change one damage type of a hit after resistance
   and absorb, before the hit total.
 published: true
-date: '2026-12-06T22:23:22.452Z'
+date: '2026-12-07T00:59:08.856Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T22:23:22.452Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/combat/result">Result</a> registerDamageListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/combat/damage-listener">const DamageListener*</a> listener, <a class="d2rl-type" href="/en/sdk/api/types/combat">ListenerHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <p>This covers physical, fire, lightning, cold, magic, and poison damage. A type sends an event only if baseDamage was positive before resistance. This includes hits against immune targets. Set damage in 8.8 fixed-point units. A value of 256 is one hit point. Negative damage counts as zero. For a missile hit, attacker is the missile.</p>
 
