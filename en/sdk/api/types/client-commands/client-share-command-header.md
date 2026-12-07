@@ -4,16 +4,16 @@ description: >-
   Starts the command that shares one player's data. The host stores the whole
   command and relays the data to other players.
 published: true
-date: '2026-12-06T23:08:28.149Z'
+date: '2026-12-07T01:00:30.591Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:28.149Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/client_commands.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>API v0.4.0</span><span>D2RLPlugin/client_commands.h</span></div>
 
-<p>The payload follows this three-byte header. D2RLoader accepts commands of 3 to 255 bytes in total. It drops a command outside that range or with a size other than 3 plus payloadLength. The event has the Dropped flag.</p>
+<p>The payload follows this three-byte header. D2RLoader accepts commands of 3 to 255 bytes in total. It drops a command outside that range or with a size other than 3 plus payloadLength, and sets the Dropped flag on the event.</p>
 
 <h2>Fields</h2>
 
