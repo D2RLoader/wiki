@@ -4,14 +4,14 @@ description: >-
   Sets or clears the item admission policy for one registered page. The plugin
   fills this structure.
 published: true
-date: '2026-12-06T23:08:49.495Z'
+date: '2026-12-07T01:01:32.132Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:49.495Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
 
 <p>D2RLoader copies the callback and userData pointers before configurePlayerPageItemPolicy returns.</p>
 
