@@ -2,7 +2,7 @@
 title: ClientCommands::StatChangeCommand
 description: Requests that the host spend the player's free stat points on one base stat.
 published: true
-date: '2026-12-07T01:00:32.541Z'
+date: '2026-12-07T01:37:34.751Z'
 tags:
   - sdk-generated
 editor: markdown
