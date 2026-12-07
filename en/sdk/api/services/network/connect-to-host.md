@@ -2,7 +2,7 @@
 title: NetworkService.connectToHost
 description: Connects a channel to the host of the current game.
 published: true
-date: '2026-12-07T00:59:47.461Z'
+date: '2026-12-07T01:37:21.441Z'
 tags:
   - sdk-generated
 editor: markdown
