@@ -5,7 +5,7 @@ description: >-
   flags, or cold duration. A later listener can restore damage that an earlier
   one set to zero.
 published: true
-date: '2026-12-06T23:08:31.601Z'
+date: '2026-12-07T01:00:40.026Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -14,7 +14,7 @@ dateCreated: '2026-12-06T23:08:31.601Z'
 
 <div class="d2rl-signature"><span class="d2rl-type">void</span> Combat::ReflectedDamageCallback( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/combat/reflected-damage-event">ReflectedDamageEvent*</a> event, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Called on the game thread</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <p>Do not free units or start a new effect on the target during this call.</p>
 
