@@ -2,7 +2,7 @@
 title: DataTableService.findRowById
 description: Finds a compiled row by its ID and gives a read-only view of the row.
 published: true
-date: '2026-12-07T00:59:14.442Z'
+date: '2026-12-07T01:37:11.582Z'
 tags:
   - sdk-generated
 editor: markdown
