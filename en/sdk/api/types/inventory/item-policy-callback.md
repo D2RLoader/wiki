@@ -2,7 +2,7 @@
 title: Inventory::ItemPolicyCallback
 description: Decides whether a custom player page accepts an item.
 published: true
-date: '2026-12-06T23:08:47.303Z'
+date: '2026-12-07T01:01:25.486Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:08:47.303Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/inventory/item-policy-decision">ItemPolicyDecision</a> Inventory::ItemPolicyCallback( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/inventory/item-policy-request">const ItemPolicyRequest*</a> request, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Called on the UI or game thread</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Called on the UI or game thread</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/inventory.h</span></div>
 
 <p>D2RLoader calls this function synchronously during host placement or client preview. An Unknown decision or any unrecognized value blocks placement as a callback fault.</p>
 
