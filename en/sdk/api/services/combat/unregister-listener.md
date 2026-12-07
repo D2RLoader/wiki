@@ -2,7 +2,7 @@
 title: CombatService.unregisterListener
 description: Removes a combat listener that belongs to the calling plugin.
 published: true
-date: '2026-12-06T22:23:28.786Z'
+date: '2026-12-07T00:59:11.236Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T22:23:28.786Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/combat/result">Result</a> unregisterListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/combat">ListenerHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/combat.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/combat.h</span></div>
 
 <p>A listener can remove itself from its callback. Other removals wait for running calls to that listener to finish. Cleanup also accepts a plugin that is faulted or closing.</p>
 
