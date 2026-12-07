@@ -2,7 +2,7 @@
 title: GameRuleService.getMaxSockets
 description: Reads the maximum number of sockets for an item under the current game rules.
 published: true
-date: '2026-12-07T00:59:19.789Z'
+date: '2026-12-07T01:37:13.138Z'
 tags:
   - sdk-generated
 editor: markdown
