@@ -4,7 +4,7 @@ description: >-
   Sends a button click, an input change, an input Enter, or a dropdown change to
   a target and a command.
 published: true
-date: '2026-12-07T01:00:26.941Z'
+date: '2026-12-07T01:37:33.017Z'
 tags:
   - sdk-generated
 editor: markdown
