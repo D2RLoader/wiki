@@ -4,7 +4,7 @@ description: >-
   Holds the details that D2RLoader returns from getRegistrationInfo. The plugin
   supplies the output buffer.
 published: true
-date: '2026-12-07T01:01:29.029Z'
+date: '2026-12-07T01:37:50.828Z'
 tags:
   - sdk-generated
 editor: markdown
