@@ -4,7 +4,7 @@ description: >-
   Describes one column in the table layout that the plugin supplies to
   registerTable.
 published: true
-date: '2026-12-07T01:00:50.928Z'
+date: '2026-12-07T01:37:41.228Z'
 tags:
   - sdk-generated
 editor: markdown
