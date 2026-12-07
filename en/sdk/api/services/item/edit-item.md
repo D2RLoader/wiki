@@ -4,7 +4,7 @@ description: >-
   Changes selected fields of a stored item or cursor item. Its handle, runtime
   ID, and socket contents stay intact.
 published: true
-date: '2026-12-06T23:08:09.017Z'
+date: '2026-12-07T00:59:34.649Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:09.017Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/item/result">Result</a> editItem( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/handles">PlayerHandle</a> player, <a class="d2rl-type" href="/en/sdk/api/types/handles">ItemHandle</a> item, <a class="d2rl-type" href="/en/sdk/api/types/item/item-edit">const ItemEdit*</a> edit )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/item.h</span></div>
 
 <p>You can change quantity, durability, identified state, item level, or socket count, or turn ethereal on. You cannot turn ethereal off. Shared-stash items are not supported.</p>
 
