@@ -2,7 +2,7 @@
 title: Threads::Result
 description: Reports whether D2RLoader queued a callback for a later update.
 published: true
-date: '2026-12-07T01:03:05.109Z'
+date: '2026-12-07T01:38:15.970Z'
 tags:
   - sdk-generated
 editor: markdown
