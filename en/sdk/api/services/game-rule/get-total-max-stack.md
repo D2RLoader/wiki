@@ -2,7 +2,7 @@
 title: GameRuleService.getTotalMaxStack
 description: Reads the maximum total stack size for an item under the current game rules.
 published: true
-date: '2026-12-07T00:59:20.577Z'
+date: '2026-12-07T01:37:13.387Z'
 tags:
   - sdk-generated
 editor: markdown
