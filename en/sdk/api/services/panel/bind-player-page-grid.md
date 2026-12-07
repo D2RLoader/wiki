@@ -4,7 +4,7 @@ description: >-
   Connects an InventoryGridWidget child of a registered panel to a custom player
   page.
 published: true
-date: '2026-12-07T01:00:00.448Z'
+date: '2026-12-07T01:37:25.139Z'
 tags:
   - sdk-generated
 editor: markdown
