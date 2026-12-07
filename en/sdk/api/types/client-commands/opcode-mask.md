@@ -2,14 +2,14 @@
 title: ClientCommands::OpcodeMask
 description: Holds the opcodes a plugin selects. A zero-filled mask holds no opcode.
 published: true
-date: '2026-12-06T23:08:28.561Z'
+date: '2026-12-07T01:00:31.759Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:28.561Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/client_commands.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.4.0</span><span>D2RLPlugin/client_commands.h</span></div>
 
 <p>Example: MakeOpcodeMask(DropGoldOpcode, StatChangeOpcode) holds 0x3A and 0x47.</p>
 
