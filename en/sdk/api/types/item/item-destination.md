@@ -4,14 +4,14 @@ description: >-
   Describes where to place an item. The plugin fills it for item creation or a
   move.
 published: true
-date: '2026-12-06T23:08:52.826Z'
+date: '2026-12-07T01:01:42.524Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:52.826Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/item.h</span></div>
 
 <h2>Fields</h2>
 
@@ -23,8 +23,8 @@ dateCreated: '2026-12-06T23:08:52.826Z'
 <tr><td><span class="d2rl-name">customPageHandle</span></td><td><span class="d2rl-type">uint64_t</span></td><td>The page registration handle for a CustomPage destination. Set it to zero for other containers.</td></tr>
 <tr><td><span class="d2rl-name">x</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The horizontal coordinate of the top-left grid cell or ground position for Exact placement.</td></tr>
 <tr><td><span class="d2rl-name">y</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The vertical coordinate of the top-left grid cell or ground position for Exact placement.</td></tr>
-<tr><td><span class="d2rl-name">sharedStashPage</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The zero-based normal tab number for SharedStash. The destination and request sizes must include this field. <span class="d2rl-since">Since SDK 0.3.0</span></td></tr>
-<tr><td><span class="d2rl-name">reserved</span></td><td><span class="d2rl-type">uint32_t</span></td><td>Reserved. Set this field to zero. <span class="d2rl-since">Since SDK 0.3.0</span></td></tr>
+<tr><td><span class="d2rl-name">sharedStashPage</span></td><td><span class="d2rl-type">uint32_t</span></td><td>The zero-based normal tab number for SharedStash. The destination and request sizes must include this field. <span class="d2rl-since">API v0.3.0</span></td></tr>
+<tr><td><span class="d2rl-name">reserved</span></td><td><span class="d2rl-type">uint32_t</span></td><td>Reserved. Set this field to zero. <span class="d2rl-since">API v0.3.0</span></td></tr>
 </tbody></table>
 
 <h2>Used by</h2>
