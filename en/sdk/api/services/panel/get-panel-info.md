@@ -4,7 +4,7 @@ description: >-
   Reads a panel's registration and presentation states. It does not expose a
   native widget pointer.
 published: true
-date: '2026-12-07T01:00:01.343Z'
+date: '2026-12-07T01:37:25.382Z'
 tags:
   - sdk-generated
 editor: markdown
