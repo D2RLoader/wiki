@@ -2,7 +2,7 @@
 title: LifecycleService.unregisterDataTablesLoadedListener
 description: Removes a data-table load listener owned by the calling plugin.
 published: true
-date: '2026-12-07T00:59:41.006Z'
+date: '2026-12-07T01:37:19.494Z'
 tags:
   - sdk-generated
 editor: markdown
