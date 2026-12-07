@@ -4,7 +4,7 @@ description: >-
   Builds a tooltip from a temporary display item. It does not create an item
   handle or change gameplay items, unique-drop flags, or player inventory.
 published: true
-date: '2026-12-06T23:08:09.849Z'
+date: '2026-12-07T00:59:37.073Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,11 @@ dateCreated: '2026-12-06T23:08:09.849Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/item/result">Result</a> getItemPreviewTooltip( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/item/item-preview-spec">const ItemPreviewSpec*</a> spec, <span class="d2rl-type">char*</span> output, <span class="d2rl-type">uint32_t</span> outputSize, <span class="d2rl-type">uint32_t*</span> requiredSize )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>After load</span><span>API v0.4.0</span><span>D2RLPlugin/item.h</span></div>
 
-<p>Check ItemServicePreviewTooltipFieldEnd before calling this optional member. The preview is destroyed before return. Unspecified rolls use example values. Affix IDs are one-based within MagicPrefix or MagicSuffix. Inferior quality is not accepted. Stat overrides set exact modifier totals in native units after the native properties are applied. ItemPreviewShowStatRanges requests ranges for an identified preview, where available. Ctrl, controller input, and the player's range setting do not select ranges for a preview.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasItemServiceField(service, ItemServicePreviewTooltipFieldEnd)</code> is true.</p>
+
+<p>D2RLoader destroys the preview before it returns. Unspecified rolls use example values. Affix IDs are one-based within MagicPrefix or MagicSuffix. Inferior quality is not accepted. Stat overrides set exact modifier totals in native units after the native properties are applied. ItemPreviewShowStatRanges requests ranges for an identified preview, where available. Ctrl, controller input, and the player's range setting do not select ranges for a preview.</p>
 
 <h2>Arguments</h2>
 
