@@ -4,7 +4,7 @@ description: >-
   Describes one gameplay listener. Register one structure per event kind during
   D2RLoaderLoadPlugin. D2RLoader removes the listeners when the plugin unloads.
 published: true
-date: '2026-12-07T01:02:03.965Z'
+date: '2026-12-07T01:37:59.310Z'
 tags:
   - sdk-generated
 editor: markdown
