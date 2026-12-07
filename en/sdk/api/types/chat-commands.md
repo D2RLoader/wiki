@@ -2,7 +2,7 @@
 title: Types of chat_commands.h
 description: 'The types of D2RLPlugin/chat_commands.h: 1 enum, 1 callback type.'
 published: true
-date: '2026-12-07T01:00:28.620Z'
+date: '2026-12-07T01:37:33.493Z'
 tags:
   - sdk-generated
 editor: markdown
