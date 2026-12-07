@@ -2,7 +2,7 @@
 title: Inventory::Result
 description: Reports the outcome of a call to the inventory service.
 published: true
-date: '2026-12-07T01:01:33.026Z'
+date: '2026-12-07T01:37:51.840Z'
 tags:
   - sdk-generated
 editor: markdown
