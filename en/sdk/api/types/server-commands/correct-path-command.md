@@ -4,14 +4,14 @@ description: >-
   Tells the client how to correct the local player's path. The command always
   has 206 bytes.
 published: true
-date: '2026-12-06T23:09:14.596Z'
+date: '2026-12-07T01:02:51.264Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:14.596Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/server_commands.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>API v0.4.0</span><span>D2RLPlugin/server_commands.h</span></div>
 
 <p>A wrapper sees the command before D2RLoader checks pointCount. Validate the count before reading points. Example: with pointCount 3, the path uses points[0] through points[2] and ends at points[2].</p>
 
