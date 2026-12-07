@@ -4,7 +4,7 @@ description: >-
   Wraps a client command on the sending thread before the next layer can send it
   to the host.
 published: true
-date: '2026-12-06T23:09:05.186Z'
+date: '2026-12-07T01:02:23.649Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:09:05.186Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/network/outgoing-client-command-outcome">OutgoingClientCommandOutcome</a> Network::OutgoingClientCommandWrapper( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/network/outgoing-client-command-request">const OutgoingClientCommandRequest*</a> request, <span class="d2rl-type">void*</span> userData )</div>
 
-<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Called on the game thread</span><span>D2RLoader</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span>Callback type</span><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Called on the game thread</span><span>D2RLoader</span><span>API v0.5.0</span><span>D2RLPlugin/network.h</span></div>
 
 <p>The callback may call unwrapOutgoingClientCommand for its own handle. Do not keep the request or use callNext after this call.</p>
 
