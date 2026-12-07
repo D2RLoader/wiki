@@ -2,14 +2,14 @@
 title: ServerCommands::PathPoint
 description: Holds one tile position that the host sends as part of a path correction.
 published: true
-date: '2026-12-06T23:09:14.753Z'
+date: '2026-12-07T01:02:51.646Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:14.753Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/server_commands.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>Native (D2R)</span><span>API v0.4.0</span><span>D2RLPlugin/server_commands.h</span></div>
 
 <h2>Fields</h2>
 
