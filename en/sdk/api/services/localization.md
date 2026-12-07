@@ -2,7 +2,7 @@
 title: LocalizationService
 description: The 2 functions of LocalizationService, declared in D2RLPlugin/localization.h.
 published: true
-date: '2026-12-07T00:59:42.213Z'
+date: '2026-12-07T01:37:19.860Z'
 tags:
   - sdk-generated
 editor: markdown
