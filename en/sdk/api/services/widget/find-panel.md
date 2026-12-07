@@ -2,7 +2,7 @@
 title: WidgetService.findPanel
 description: Finds a panel by its name.
 published: true
-date: '2026-12-07T01:00:18.267Z'
+date: '2026-12-07T01:37:30.490Z'
 tags:
   - sdk-generated
 editor: markdown
