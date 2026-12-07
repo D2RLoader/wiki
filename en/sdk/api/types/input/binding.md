@@ -4,14 +4,14 @@ description: >-
   Holds a keyboard shortcut. The plugin supplies defaults, and D2RLoader reports
   the current bindings.
 published: true
-date: '2026-12-06T23:08:45.200Z'
+date: '2026-12-07T01:01:18.801Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:45.200Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/input.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/input.h</span></div>
 
 <h2>Fields</h2>
 
