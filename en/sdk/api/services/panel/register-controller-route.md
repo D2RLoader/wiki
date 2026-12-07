@@ -2,7 +2,7 @@
 title: PanelService.registerControllerRoute
 description: Registers a panel as a tab of the controller UI switcher.
 published: true
-date: '2026-12-06T23:08:18.389Z'
+date: '2026-12-07T01:00:02.657Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,9 @@ dateCreated: '2026-12-06T23:08:18.389Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/panels/result">Result</a> registerControllerRoute( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/panels/controller-route-registration">const ControllerRouteRegistration*</a> registration, <a class="d2rl-type" href="/en/sdk/api/types/panels">ControllerRouteHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Load only</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/panels.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>UI thread</span><span>Load only</span><span>API v0.2.0</span><span>D2RLPlugin/panels.h</span></div>
 
-<p>Call while the plugin loads, on the thread that registered the staged panel. If the service has already recorded a panel thread, use that thread. Routes with the same placement keep their registration order. If a mod's layout has no stock tab at that placement, the route has no tab. PairWithPlayerInventory opens the panel on the left and stock inventory on the right. With flags set to None, D2RLoader opens and focuses only the plugin panel. That panel cannot use GameplayLeftSlot.</p>
+<p>Call on the thread that registered the staged panel. If the service has already recorded a panel thread, use that thread. Routes with the same placement keep their registration order. If a mod's layout has no stock tab at that placement, the route has no tab. PairWithPlayerInventory opens the panel on the left and stock inventory on the right. With flags set to None, D2RLoader opens and focuses only the plugin panel. That panel cannot use GameplayLeftSlot.</p>
 
 <h2>Arguments</h2>
 
