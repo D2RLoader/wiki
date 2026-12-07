@@ -5,7 +5,7 @@ description: >-
   its handle, saved identity, or seeds. It can also consume all or part of a
   separate payment item.
 published: true
-date: '2026-12-06T23:08:08.523Z'
+date: '2026-12-07T00:59:33.462Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -14,9 +14,11 @@ dateCreated: '2026-12-06T23:08:08.523Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/item/result">Result</a> augmentItemAffix( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/item/affix-augment-request">const AffixAugmentRequest*</a> request, <a class="d2rl-type" href="/en/sdk/api/types/item/affix-augment-result">AffixAugmentResult*</a> result )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>API v0.3.0</span><span>D2RLPlugin/item.h</span></div>
 
-<p>Check ItemServiceAffixAugmentFieldEnd and the AffixAugment capability before calling this optional member. Both items must be stored in the player's own inventory or on the cursor. Shared stash is not supported. Leave the payment handle invalid and the payment quantity zero for a free operation. Use zero limits for D2R's limits, or lower limits for a custom rule. RandomEligible requires affixId zero. ExplicitId requires a nonzero combined affix ID and the exact side.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasItemServiceField(service, ItemServiceAffixAugmentFieldEnd)</code> is true.</p>
+
+<p>Check the AffixAugment capability before the call. Both items must be stored in the player's own inventory or on the cursor. Shared stash is not supported. Leave the payment handle invalid and the payment quantity zero for a free operation. Use zero limits for D2R's limits, or lower limits for a custom rule. RandomEligible requires affixId zero. ExplicitId requires a nonzero combined affix ID and the exact side.</p>
 
 <p>Check result.failure for the reason. RollbackFailed means the state may have changed and D2RLoader blocks more affix changes until the next game session.</p>
 
