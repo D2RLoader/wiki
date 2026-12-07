@@ -4,7 +4,7 @@ description: >-
   Selects which carried pages can activate charm bonuses. The plugin sets this
   value in the charm policy.
 published: true
-date: '2026-12-07T01:01:29.893Z'
+date: '2026-12-07T01:37:51.045Z'
 tags:
   - sdk-generated
 editor: markdown
