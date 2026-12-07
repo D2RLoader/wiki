@@ -4,7 +4,7 @@ description: >-
   Spawns a test encounter near the player in a Terror Zone with an active Herald
   tier.
 published: true
-date: '2026-12-06T23:08:02.920Z'
+date: '2026-12-07T00:59:18.197Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:02.920Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/encounters/result">Result</a> runTestSpawn( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <span class="d2rl-type">D2R::Game::Client*</span> client, <a class="d2rl-type" href="/en/sdk/api/types/encounters/test-spawn-request">const TestSpawnRequest*</a> request, <a class="d2rl-type" href="/en/sdk/api/types/encounters/test-spawn-result">TestSpawnResult*</a> result )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/encounters.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/encounters.h</span></div>
 
 <p>HeraldReplacement asks decideHerald for a replacement. An act of zero uses the act of the player's area. BossClones spawns a group without calling decideBoss. HeraldBossGroup asks decideBoss for a modifier policy. For both group actions, count is the number of clones to attempt after the first monster spawns. The count from the request takes precedence over the clone count from the provider.</p>
 
