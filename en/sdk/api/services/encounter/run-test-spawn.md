@@ -4,7 +4,7 @@ description: >-
   Spawns a test encounter near the player in a Terror Zone with an active Herald
   tier.
 published: true
-date: '2026-12-07T00:59:18.197Z'
+date: '2026-12-07T01:37:12.651Z'
 tags:
   - sdk-generated
 editor: markdown
