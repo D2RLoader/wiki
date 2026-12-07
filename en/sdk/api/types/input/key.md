@@ -5,7 +5,7 @@ description: >-
   for action bindings. D2R's private modifier encoding is not part of the plugin
   ABI.
 published: true
-date: '2026-12-07T01:01:19.980Z'
+date: '2026-12-07T01:37:48.532Z'
 tags:
   - sdk-generated
 editor: markdown
