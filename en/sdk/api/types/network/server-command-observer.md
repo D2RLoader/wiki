@@ -4,7 +4,7 @@ description: >-
   Observes a server command after the client finishes processing and counting
   it.
 published: true
-date: '2026-12-07T01:02:27.413Z'
+date: '2026-12-07T01:38:04.883Z'
 tags:
   - sdk-generated
 editor: markdown
