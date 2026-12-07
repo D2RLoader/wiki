@@ -4,7 +4,7 @@ description: >-
   Holds the data and API table for one plugin. D2RLoader fills it and passes it
   to the plugin during load.
 published: true
-date: '2026-12-07T01:00:49.708Z'
+date: '2026-12-07T01:37:40.796Z'
 tags:
   - sdk-generated
 editor: markdown
