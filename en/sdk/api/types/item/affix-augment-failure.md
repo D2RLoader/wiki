@@ -4,7 +4,7 @@ description: >-
   Gives a more specific reason for a failure from augmentItemAffix when
   D2RLoader can report one.
 published: true
-date: '2026-12-07T01:01:34.032Z'
+date: '2026-12-07T01:37:52.076Z'
 tags:
   - sdk-generated
 editor: markdown
