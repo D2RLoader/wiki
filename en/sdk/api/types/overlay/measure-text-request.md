@@ -2,7 +2,7 @@
 title: Overlay::MeasureTextRequest
 description: Describes the text that the plugin passes to measureText.
 published: true
-date: '2026-12-07T01:02:34.278Z'
+date: '2026-12-07T01:38:06.618Z'
 tags:
   - sdk-generated
 editor: markdown
