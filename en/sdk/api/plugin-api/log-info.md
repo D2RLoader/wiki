@@ -2,7 +2,7 @@
 title: PluginApi.logInfo
 description: Writes an informational entry to the plugin log.
 published: true
-date: '2026-12-07T00:59:01.580Z'
+date: '2026-12-07T01:37:07.457Z'
 tags:
   - sdk-generated
 editor: markdown
