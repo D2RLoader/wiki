@@ -4,7 +4,7 @@ description: >-
   Identifies whether an affix is a prefix or suffix, or allows either when
   choosing a random affix.
 published: true
-date: '2026-12-07T01:01:35.377Z'
+date: '2026-12-07T01:37:52.417Z'
 tags:
   - sdk-generated
 editor: markdown
