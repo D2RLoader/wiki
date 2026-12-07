@@ -4,7 +4,7 @@ description: >-
   Picks up one ground item for a player. D2R moves it and sends the same item
   packets as for a click.
 published: true
-date: '2026-12-06T23:08:10.127Z'
+date: '2026-12-07T00:59:37.857Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,9 +13,11 @@ dateCreated: '2026-12-06T23:08:10.127Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/item/result">Result</a> pickUpGroundItem( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/item/ground-pickup-request">const GroundPickupRequest*</a> request, <a class="d2rl-type" href="/en/sdk/api/types/item/ground-pickup-result">GroundPickupResult*</a> result )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>Game thread</span><span>After load</span><span>API v0.5.0</span><span>D2RLPlugin/item.h</span></div>
 
-<p>Check ItemServiceGroundPickupFieldEnd before calling this optional member. Get the item handle from InventoryService::forEachGroundItem. The cursor must be empty for both placement modes. Automatic uses normal pickup rules, such as placing a scroll in a tome or a potion in the belt. Cursor places the item on the cursor.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasItemServiceField(service, ItemServiceGroundPickupFieldEnd)</code> is true.</p>
+
+<p>Get the item handle from InventoryService::forEachGroundItem. The cursor must be empty for both placement modes. Automatic uses normal pickup rules, such as placing a scroll in a tome or a potion in the belt. Cursor places the item on the cursor.</p>
 
 <h2>Arguments</h2>
 
