@@ -2,7 +2,7 @@
 title: WidgetService
 description: The 26 functions of WidgetService, declared in D2RLPlugin/widgets.h.
 published: true
-date: '2026-12-07T01:00:17.077Z'
+date: '2026-12-07T01:37:30.097Z'
 tags:
   - sdk-generated
 editor: markdown
