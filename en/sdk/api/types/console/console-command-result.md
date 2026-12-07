@@ -4,7 +4,7 @@ description: >-
   Reports how a console command ran. The plugin returns one of these values from
   its callback.
 published: true
-date: '2026-12-07T01:00:47.164Z'
+date: '2026-12-07T01:37:40.050Z'
 tags:
   - sdk-generated
 editor: markdown
