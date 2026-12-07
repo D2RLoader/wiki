@@ -2,7 +2,7 @@
 title: Items::AffixSelection
 description: Selects whether the plugin requests a random affix or specifies its ID.
 published: true
-date: '2026-12-07T01:01:35.806Z'
+date: '2026-12-07T01:37:52.528Z'
 tags:
   - sdk-generated
 editor: markdown
