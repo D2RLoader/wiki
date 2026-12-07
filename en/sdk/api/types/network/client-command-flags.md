@@ -2,7 +2,7 @@
 title: Network::ClientCommandFlags
 description: Describes what happened to an incoming client command.
 published: true
-date: '2026-12-07T01:02:16.209Z'
+date: '2026-12-07T01:38:02.088Z'
 tags:
   - sdk-generated
 editor: markdown
