@@ -2,7 +2,7 @@
 title: InventoryService.configurePlayerPageItemPolicy
 description: Sets or clears the callback that decides which items can enter a custom page.
 published: true
-date: '2026-12-07T00:59:27.061Z'
+date: '2026-12-07T01:37:15.294Z'
 tags:
   - sdk-generated
 editor: markdown
