@@ -5,7 +5,7 @@ description: >-
   D2RLoader fills the structure. The panel and its handle remain owned by
   D2RLoader.
 published: true
-date: '2026-12-07T01:02:41.540Z'
+date: '2026-12-07T01:38:08.805Z'
 tags:
   - sdk-generated
 editor: markdown
