@@ -2,7 +2,7 @@
 title: Types of threads.h
 description: 'The types of D2RLPlugin/threads.h: 1 enum, 1 callback type.'
 published: true
-date: '2026-12-07T01:03:04.350Z'
+date: '2026-12-07T01:38:15.753Z'
 tags:
   - sdk-generated
 editor: markdown
