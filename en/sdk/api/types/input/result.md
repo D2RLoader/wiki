@@ -4,7 +4,7 @@ description: >-
   Reports the outcome of an InputService call. D2RLoader returns one of these
   values.
 published: true
-date: '2026-12-07T01:01:23.193Z'
+date: '2026-12-07T01:37:49.328Z'
 tags:
   - sdk-generated
 editor: markdown
