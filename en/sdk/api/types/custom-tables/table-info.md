@@ -4,7 +4,7 @@ description: >-
   Describes one exact table bank. D2RLoader fills this structure when
   getTableInfo succeeds.
 published: true
-date: '2026-12-07T01:00:52.496Z'
+date: '2026-12-07T01:37:41.767Z'
 tags:
   - sdk-generated
 editor: markdown
