@@ -2,7 +2,7 @@
 title: PluginApi.logError
 description: Writes an error entry to the plugin log.
 published: true
-date: '2026-12-07T00:59:01.192Z'
+date: '2026-12-07T01:37:07.320Z'
 tags:
   - sdk-generated
 editor: markdown
