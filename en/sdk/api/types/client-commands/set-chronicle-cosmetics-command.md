@@ -2,7 +2,7 @@
 title: ClientCommands::SetChronicleCosmeticsCommand
 description: Requests that the host turn one Chronicle reward cosmetic on or off.
 published: true
-date: '2026-12-07T01:00:32.151Z'
+date: '2026-12-07T01:37:34.627Z'
 tags:
   - sdk-generated
 editor: markdown
