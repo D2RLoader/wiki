@@ -4,7 +4,7 @@ description: >-
   Copies the UTF-8 text of an InputTextBoxWidget or a derived widget, with the
   trailing null byte.
 published: true
-date: '2026-12-07T01:00:19.876Z'
+date: '2026-12-07T01:37:30.990Z'
 tags:
   - sdk-generated
 editor: markdown
