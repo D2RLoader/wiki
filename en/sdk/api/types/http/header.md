@@ -2,14 +2,14 @@
 title: Http::Header
 description: Holds the name and value of one HTTP header as null-terminated UTF-8 strings.
 published: true
-date: '2026-12-06T23:08:43.422Z'
+date: '2026-12-07T01:01:12.301Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:43.422Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/http.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/http.h</span></div>
 
 <p>The plugin supplies request headers. D2RLoader copies their strings before send returns. D2RLoader supplies response headers. Their strings are valid only during the response callback.</p>
 
