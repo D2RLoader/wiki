@@ -4,7 +4,7 @@ description: >-
   Describes a ground item that the plugin wants the player to pick up as with a
   click. The line to the item must be clear.
 published: true
-date: '2026-12-07T01:01:40.168Z'
+date: '2026-12-07T01:37:53.651Z'
 tags:
   - sdk-generated
 editor: markdown
