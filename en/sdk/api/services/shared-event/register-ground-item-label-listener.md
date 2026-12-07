@@ -2,7 +2,7 @@
 title: SharedEventService.registerGroundItemLabelListener
 description: Registers a listener that edits the name or color on a ground item label.
 published: true
-date: '2026-12-06T23:08:20.910Z'
+date: '2026-12-07T01:00:10.156Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,9 +11,11 @@ dateCreated: '2026-12-06T23:08:20.910Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/shared-events/result">Result</a> registerGroundItemLabelListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/shared-events/ground-item-label-listener">const GroundItemLabelListener*</a> listener, <a class="d2rl-type" href="/en/sdk/api/types/shared-events">ListenerHandle*</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/shared_events.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-client" title="Client"></span>Client</span><span>Any thread</span><span>Any time</span><span>API v0.5.0</span><span>D2RLPlugin/shared_events.h</span></div>
 
-<p>Check HasSharedEventServiceField with SharedEventServiceGroundItemLabelFieldEnd before calling. On the UI thread, before D2R measures the label, the callback receives the localized name without its outer color marker, the quality, the ethereal flag, the actual socket count, and the palette index. The item handle belongs to the receiving plugin. The edit does not change loot filtering or inventory names.</p>
+<p class="d2rl-check">An older D2RLoader can give a shorter table without this function. Call it only when <code>HasSharedEventServiceField(service, SharedEventServiceGroundItemLabelFieldEnd)</code> is true.</p>
+
+<p>On the UI thread, before D2R measures the label, the callback receives the localized name without its outer color marker, the quality, the ethereal flag, the actual socket count, and the palette index. The item handle belongs to the receiving plugin. The edit does not change loot filtering or inventory names.</p>
 
 <p>Write null-terminated UTF-8 to replacement. Set replacementLength to the byte count before the final null byte. replacementCapacity includes that byte. Leave replacementLength at zero to keep the name. To change only the color, set palette to a value from 0 to 38. The retained name must be valid UTF-8 and fit, including its final null byte. The text and replacement pointers are valid only during the callback.</p>
 
