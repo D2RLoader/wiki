@@ -2,14 +2,14 @@
 title: Input::ActionEvent
 description: Holds an action press or release. D2RLoader fills it for the action callback.
 published: true
-date: '2026-12-06T23:08:44.646Z'
+date: '2026-12-07T01:01:16.656Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:44.646Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/input.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.2.0</span><span>D2RLPlugin/input.h</span></div>
 
 <p>The event is valid only during the callback.</p>
 
