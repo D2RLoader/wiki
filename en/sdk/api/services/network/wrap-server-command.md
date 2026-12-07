@@ -4,7 +4,7 @@ description: >-
   Adds a wrapper to one server command on the game client. The wrapper can run
   the next layer or stop the handler.
 published: true
-date: '2026-12-07T00:59:55.002Z'
+date: '2026-12-07T01:37:23.510Z'
 tags:
   - sdk-generated
 editor: markdown
