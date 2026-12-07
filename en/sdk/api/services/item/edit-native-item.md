@@ -4,7 +4,7 @@ description: >-
   Gives a synchronous callback a native pointer to an existing item on the game
   thread.
 published: true
-date: '2026-12-07T00:59:35.045Z'
+date: '2026-12-07T01:37:17.709Z'
 tags:
   - sdk-generated
 editor: markdown
