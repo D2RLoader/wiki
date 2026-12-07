@@ -4,7 +4,7 @@ description: >-
   Describes one client command that reached the host. D2RLoader builds this
   event on the stack for each observer call.
 published: true
-date: '2026-12-07T01:02:15.722Z'
+date: '2026-12-07T01:38:01.974Z'
 tags:
   - sdk-generated
 editor: markdown
