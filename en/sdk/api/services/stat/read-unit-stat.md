@@ -2,7 +2,7 @@
 title: StatService.readUnitStat
 description: Reads one stat layer from a game unit, including a client copy.
 published: true
-date: '2026-12-07T01:00:13.774Z'
+date: '2026-12-07T01:37:29.074Z'
 tags:
   - sdk-generated
 editor: markdown
