@@ -2,7 +2,7 @@
 title: ItemService.getItemInfo
 description: Copies the current identity, location, and basic properties of a live item.
 published: true
-date: '2026-12-07T00:59:36.682Z'
+date: '2026-12-07T01:37:18.193Z'
 tags:
   - sdk-generated
 editor: markdown
