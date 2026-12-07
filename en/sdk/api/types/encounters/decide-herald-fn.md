@@ -4,7 +4,7 @@ description: >-
   Chooses whether to replace a Herald when the host processes a queued Herald
   spawn. The host also calls it for HeraldReplacement tests.
 published: true
-date: '2026-12-07T01:01:03.012Z'
+date: '2026-12-07T01:37:44.807Z'
 tags:
   - sdk-generated
 editor: markdown
