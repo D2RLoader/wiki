@@ -4,7 +4,7 @@ description: >-
   Runs the next host-side wrapper layer or the base handler. D2RLoader lets each
   wrapper do this once per command.
 published: true
-date: '2026-12-07T01:02:15.203Z'
+date: '2026-12-07T01:38:01.863Z'
 tags:
   - sdk-generated
 editor: markdown
