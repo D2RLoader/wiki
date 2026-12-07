@@ -2,7 +2,7 @@
 title: LifecycleService.registerDataTablesLoadedListener
 description: Registers a listener for each completed data-table load, including reloads.
 published: true
-date: '2026-12-07T00:59:39.437Z'
+date: '2026-12-07T01:37:19.018Z'
 tags:
   - sdk-generated
 editor: markdown
