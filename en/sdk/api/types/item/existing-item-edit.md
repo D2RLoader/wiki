@@ -4,7 +4,7 @@ description: >-
   Describes reversible changes that the plugin requests in an existing item
   transaction. Use Debit to change quantity.
 published: true
-date: '2026-12-07T01:01:37.076Z'
+date: '2026-12-07T01:37:52.857Z'
 tags:
   - sdk-generated
 editor: markdown
