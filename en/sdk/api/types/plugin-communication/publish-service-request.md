@@ -4,14 +4,14 @@ description: >-
   Describes a service table that a plugin wants to publish. The calling plugin
   fills this request and owns the table.
 published: true
-date: '2026-12-06T23:09:13.227Z'
+date: '2026-12-07T01:02:47.828Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:09:13.227Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.3.0</span><span>D2RLPlugin/plugin_communication.h</span></div>
 
 <p>D2RLoader uses the calling plugin as the provider. Other providers can publish their own tables with the same name. If the provider publishes during loading, consumers can acquire the table only after the provider becomes active.</p>
 
