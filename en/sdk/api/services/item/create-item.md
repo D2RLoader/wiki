@@ -2,7 +2,7 @@
 title: ItemService.createItem
 description: Creates an item for a player and places it at the requested destination.
 published: true
-date: '2026-12-07T00:59:33.860Z'
+date: '2026-12-07T01:37:17.354Z'
 tags:
   - sdk-generated
 editor: markdown
