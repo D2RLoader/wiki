@@ -5,7 +5,7 @@ description: >-
   event before the game applies the damage. The listener can change resultFlags,
   damage, and duration.
 published: true
-date: '2026-12-07T01:00:40.417Z'
+date: '2026-12-07T01:37:37.836Z'
 tags:
   - sdk-generated
 editor: markdown
