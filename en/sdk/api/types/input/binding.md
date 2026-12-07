@@ -4,7 +4,7 @@ description: >-
   Holds a keyboard shortcut. The plugin supplies defaults, and D2RLoader reports
   the current bindings.
 published: true
-date: '2026-12-07T01:01:18.801Z'
+date: '2026-12-07T01:37:48.301Z'
 tags:
   - sdk-generated
 editor: markdown
