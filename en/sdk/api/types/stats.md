@@ -4,7 +4,7 @@ description: >-
   The types of D2RLPlugin/stats.h: 2 structs, 2 enums, 1 callback type, 1
   handle.
 published: true
-date: '2026-12-07T01:03:02.066Z'
+date: '2026-12-07T01:38:15.053Z'
 tags:
   - sdk-generated
 editor: markdown
