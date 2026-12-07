@@ -2,7 +2,7 @@
 title: NetworkService.sendToClient
 description: Sends one plugin message from the host to a connected peer.
 published: true
-date: '2026-12-06T23:08:14.383Z'
+date: '2026-12-07T00:59:50.233Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,11 +11,11 @@ dateCreated: '2026-12-06T23:08:14.383Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/network/result">Result</a> sendToClient( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/network">ChannelHandle</a> handle, <a class="d2rl-type" href="/en/sdk/api/types/network">PeerHandle</a> peer, <span class="d2rl-type">uint16_t</span> messageId, <span class="d2rl-type">const void*</span> data, <span class="d2rl-type">uint32_t</span> size )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>UI or game thread</span><span>After load</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/network.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-server" title="Server (host)"></span>Server (host)</span><span>UI or game thread</span><span>After load</span><span>API v0.2.0</span><span>D2RLPlugin/network.h</span></div>
 
-<p>D2RLoader copies the payload before the call returns. A remote message uses one packet. The local client's callback can run before the call returns. D2RLoader defers a reply to the remote sender from that sender's host message callback on the same channel until after callback dispatch.</p>
+<p>D2RLoader copies the payload before the call returns. A remote message uses one packet. The local client's callback can run before the call returns. A reply to a remote sender from its host message callback on the same channel waits until the callback dispatch ends.</p>
 
-<p>Call on the UI thread or the game thread. D2RLoader does not check the calling thread. The packet functions of the game have no lock, and the game may end the process when a different thread calls them.</p>
+<p>D2RLoader does not check the calling thread. The packet functions of the game have no lock, and the game may end the process when another thread calls them.</p>
 
 <h2>Arguments</h2>
 
