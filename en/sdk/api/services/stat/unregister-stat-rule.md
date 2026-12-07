@@ -4,7 +4,7 @@ description: >-
   Removes a stat rule. The game uses the remaining rules the next time it
   calculates the stat.
 published: true
-date: '2026-12-06T23:08:22.742Z'
+date: '2026-12-07T01:00:15.412Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -13,7 +13,7 @@ dateCreated: '2026-12-06T23:08:22.742Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/stats/result">Result</a> unregisterStatRule( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/stats">RuleHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.4.0</span><span>D2RLPlugin/stats.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.4.0</span><span>D2RLPlugin/stats.h</span></div>
 
 <p>A rule can remove itself from its callback. Otherwise, this call waits for running callbacks of that rule to finish.</p>
 
