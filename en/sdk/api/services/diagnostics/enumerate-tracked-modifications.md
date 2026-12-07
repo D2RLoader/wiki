@@ -2,7 +2,7 @@
 title: DiagnosticsService.enumerateTrackedModifications
 description: Lists all plugin patches and inline hooks that D2RLoader currently tracks.
 published: true
-date: '2026-12-07T00:59:16.608Z'
+date: '2026-12-07T01:37:12.180Z'
 tags:
   - sdk-generated
 editor: markdown
