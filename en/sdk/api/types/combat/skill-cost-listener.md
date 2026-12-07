@@ -4,7 +4,7 @@ description: >-
   Registers a listener for player skill costs. The plugin fills this structure
   for registerSkillCostListener.
 published: true
-date: '2026-12-07T01:00:42.739Z'
+date: '2026-12-07T01:37:38.734Z'
 tags:
   - sdk-generated
 editor: markdown
