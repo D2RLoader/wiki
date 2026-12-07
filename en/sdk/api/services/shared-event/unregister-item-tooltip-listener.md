@@ -2,7 +2,7 @@
 title: SharedEventService.unregisterItemTooltipListener
 description: Removes a listener that adds text to item tooltips.
 published: true
-date: '2026-12-06T23:08:21.782Z'
+date: '2026-12-07T01:00:12.551Z'
 tags:
   - sdk-generated
 editor: markdown
@@ -11,7 +11,7 @@ dateCreated: '2026-12-06T23:08:21.782Z'
 
 <div class="d2rl-signature"><a class="d2rl-type" href="/en/sdk/api/types/shared-events/result">Result</a> unregisterItemTooltipListener( <a class="d2rl-type" href="/en/sdk/api/types/context/plugin-context">const PluginContext*</a> context, <a class="d2rl-type" href="/en/sdk/api/types/shared-events">ListenerHandle</a> handle )</div>
 
-<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>Since SDK 0.2.0</span><span>D2RLPlugin/shared_events.h</span></div>
+<div class="d2rl-tags"><span><span class="d2rl-mark d2rl-shared" title="Shared"></span>Shared</span><span>Any thread</span><span>Any time</span><span>API v0.2.0</span><span>D2RLPlugin/shared_events.h</span></div>
 
 <p>A listener can remove itself. Otherwise this call waits for any running callback of that listener to finish.</p>
 
