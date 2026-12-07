@@ -4,14 +4,14 @@ description: >-
   Describes a ground item that the plugin wants the player to pick up as with a
   click. The line to the item must be clear.
 published: true
-date: '2026-12-06T23:08:52.125Z'
+date: '2026-12-07T01:01:40.168Z'
 tags:
   - sdk-generated
 editor: markdown
 dateCreated: '2026-12-06T23:08:52.125Z'
 ---
 
-<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>Since SDK 0.5.0</span><span>D2RLPlugin/item.h</span></div>
+<div class="d2rl-tags"><span>Struct</span><span>D2RLoader</span><span>API v0.5.0</span><span>D2RLPlugin/item.h</span></div>
 
 <h2>Fields</h2>
 
