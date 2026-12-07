@@ -2,7 +2,7 @@
 title: Items::TransactionInput
 description: Describes one item that the plugin wants to consume in an exchange.
 published: true
-date: '2026-12-07T01:01:50.550Z'
+date: '2026-12-07T01:37:56.293Z'
 tags:
   - sdk-generated
 editor: markdown
